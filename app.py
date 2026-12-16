@@ -3,11 +3,14 @@
 Responsibilities of this file are limited to presentation:
     * page layout, branding and styling
     * collecting the user's search inputs
-    * rendering results (or the current "not yet connected" notice)
+    * rendering retrieved passages with their sources
 
-It deliberately contains no embedding, retrieval or API logic. When the
-retrieval layer (src/retrieval) is implemented, `handle_search` is the single
-place where the UI will call into it.
+It deliberately contains no embedding, ranking or API logic. `handle_search`
+is the single place where the UI calls the retrieval layer (src/retrieval).
+The index is loaded once per server process (st.cache_resource) and never
+rebuilt or re-embedded by the app; only the question is embedded per search.
+Passages are shown exactly as stored in the index: never translated,
+summarised or rewritten.
 
 Colours, fonts and corner radius come from .streamlit/config.toml; the CSS
 below only adds layout and card styling that the theme cannot express.
@@ -15,11 +18,17 @@ below only adds layout and card styling that the theme cannot express.
 Run with:  streamlit run app.py
 """
 
+import re
+from dataclasses import dataclass
 from html import escape
 
 import streamlit as st
 
 from config import settings
+from src.retrieval.catalog import build_catalog
+from src.retrieval.crops import detect_crops
+from src.retrieval.search import Param2Error, Retriever, SearchResponse, SearchResult, load_retriever
+from src.retrieval.vector_store import VectorStore, VectorStoreError
 
 ALL_TOPICS = "all"
 
@@ -71,6 +80,127 @@ TOPIC_CARDS = {
     "irrigation": ("Irrigation Practices", "Watering schedules, drip and sprinkler systems.", "droplets"),
     "weather_advisory": ("Weather Advisories", "Farming guidance for rainfall, temperature and the season.", "cloud_sun"),
 }
+
+# ---------------------------------------------------------------------------
+# Search context indicator: what this search was run with, shown above the
+# results in the question's language. Presentation only: it reuses the crop
+# word list the retriever uses (crops.py) and the user's own selections, and
+# never changes what is retrieved. Nothing is guessed: an uncertain value is
+# left out. The Hindi and Marathi wording below has not been reviewed by a
+# native speaker.
+# ---------------------------------------------------------------------------
+CONTEXT_TEXT = {
+    "en": {"title": "Search context", "language": "Language", "crop": "Crop", "crops": "Crops",
+           "topic": "Topic", "selected": "selected filter",
+           "note": "From your question and filters. Not every passage is necessarily about these."},
+    "hi": {"title": "खोज का संदर्भ", "language": "भाषा", "crop": "फसल", "crops": "फसलें",
+           "topic": "विषय", "selected": "चुना गया फ़िल्टर",
+           "note": "आपके प्रश्न और चुने गए फ़िल्टर के आधार पर। ज़रूरी नहीं कि हर अंश इन्हीं के बारे में हो।"},
+    "mr": {"title": "शोध संदर्भ", "language": "भाषा", "crop": "पीक", "crops": "पिके",
+           "topic": "विषय", "selected": "निवडलेला फिल्टर",
+           "note": "तुमच्या प्रश्नावर व निवडलेल्या फिल्टरवर आधारित. प्रत्येक उतारा याच विषयाशी संबंधित असेलच असे नाही."},
+}
+CONTEXT_LANGUAGE_NAMES = {
+    "en": {"en": "English", "hi": "Hindi", "mr": "Marathi"},
+    "hi": {"en": "अंग्रेज़ी", "hi": "हिन्दी", "mr": "मराठी"},
+    "mr": {"en": "इंग्रजी", "hi": "हिंदी", "mr": "मराठी"},
+}
+# Topic names per display language; English uses topic_label().
+CONTEXT_TOPIC_NAMES = {
+    "hi": {"crop_cultivation": "फसल की खेती", "pest_disease": "कीट एवं रोग प्रबंधन",
+           "fertilizer_nutrient": "उर्वरक एवं पोषक तत्व", "irrigation": "सिंचाई",
+           "weather_advisory": "मौसम आधारित सलाह"},
+    "mr": {"crop_cultivation": "पीक लागवड", "pest_disease": "कीड व रोग व्यवस्थापन",
+           "fertilizer_nutrient": "खते व अन्नद्रव्ये", "irrigation": "सिंचन",
+           "weather_advisory": "हवामान आधारित सल्ला"},
+}
+# Crop names (keys = crops.py tags) per display language. A crop missing here is
+# shown with its English name rather than an uncertain translation.
+CONTEXT_CROP_NAMES = {
+    "hi": {"Cotton": "कपास", "Rice": "धान", "Chickpea": "चना", "Groundnut": "मूंगफली", "Brinjal": "बैंगन",
+           "Soybean": "सोयाबीन", "Pearl millet": "बाजरा", "Sorghum": "ज्वार", "Finger millet": "रागी",
+           "Foxtail millet": "कंगनी", "Little millet": "कुटकी", "Kodo millet": "कोदो", "Barnyard millet": "सांवा",
+           "Sugarcane": "गन्ना", "Wheat": "गेहूं", "Maize": "मक्का", "Onion": "प्याज", "Tomato": "टमाटर",
+           "Pigeonpea": "अरहर", "Green gram": "मूंग", "Black gram": "उड़द"},
+    "mr": {"Cotton": "कापूस", "Rice": "भात", "Chickpea": "हरभरा", "Groundnut": "भुईमूग", "Brinjal": "वांगी",
+           "Soybean": "सोयाबीन", "Pearl millet": "बाजरी", "Sorghum": "ज्वारी", "Finger millet": "नाचणी",
+           "Kodo millet": "कोद्रा", "Sugarcane": "ऊस", "Wheat": "गहू", "Maize": "मका", "Onion": "कांदा",
+           "Tomato": "टोमॅटो",
+           "Pigeonpea": "तूर", "Green gram": "मूग", "Black gram": "उडीद"},
+}
+# Which question languages each script can confirm. Devanagari cannot tell
+# Hindi from Marathi, so for those the selected language is used once the
+# script agrees with it.
+_SCRIPT_LANGUAGES = {"latin": {"en"}, "devanagari": {"hi", "mr"}}
+_SCRIPT_SHARE = 0.75  # A script must make up at least this share of the question's letters
+
+
+def query_script(query: str) -> str | None:
+    """'latin' or 'devanagari' if one clearly dominates the question's letters, else None."""
+    devanagari = len(re.findall(r"[ऀ-ॿ]", query))
+    latin = len(re.findall(r"[A-Za-z]", query))
+    total = devanagari + latin
+    if not total:
+        return None
+    if devanagari >= _SCRIPT_SHARE * total:
+        return "devanagari"
+    if latin >= _SCRIPT_SHARE * total:
+        return "latin"
+    return None
+
+
+def confirmed_query_language(query: str, selected_language: str) -> str | None:
+    """The selected question language if the question's script agrees with it, else None (uncertain)."""
+    script = query_script(query)
+    if script and selected_language in _SCRIPT_LANGUAGES[script]:
+        return selected_language
+    return None
+
+
+@dataclass(frozen=True)
+class SearchContext:
+    display_language: str  # Language of the indicator's labels (English if the query language is uncertain)
+    language: str | None  # Confirmed question language, or None if uncertain (then not shown)
+    crops: tuple[str, ...]  # Crops named in the question (crops.py), sorted; empty if none
+    selected_topic: str | None  # Topic chosen in the Topic filter; None for All topics (no topic is inferred)
+
+
+def search_context(query: str, selected_language: str, topic: str) -> SearchContext:
+    """Context for one search, computed from this search's inputs only (nothing kept between searches)."""
+    language = confirmed_query_language(query, selected_language)
+    return SearchContext(
+        display_language=language or "en",
+        language=language,
+        crops=tuple(sorted(detect_crops(query))),
+        selected_topic=None if topic == ALL_TOPICS else topic,
+    )
+
+
+def search_context_html(context: SearchContext) -> str:
+    """The indicator's markup, or "" if there is nothing confirmed to show."""
+    lang = context.display_language
+    text = CONTEXT_TEXT[lang]
+    chips = []
+    if context.language:
+        name = CONTEXT_LANGUAGE_NAMES[lang][context.language]
+        chips.append(f'<span class="ks-chip">{text["language"]}: <b>{escape(name)}</b></span>')
+    if context.crops:
+        names = ", ".join(CONTEXT_CROP_NAMES.get(lang, {}).get(c, c) for c in context.crops)
+        label = text["crops"] if len(context.crops) > 1 else text["crop"]
+        chips.append(f'<span class="ks-chip">{label}: <b>{escape(names)}</b></span>')
+    if context.selected_topic:
+        key = context.selected_topic
+        name = CONTEXT_TOPIC_NAMES.get(lang, {}).get(key) or topic_label(key)
+        chips.append(f'<span class="ks-chip">{text["topic"]}: <b>{escape(name)}</b> ({text["selected"]})</span>')
+    if not chips:
+        return ""
+    return (
+        f'<div class="ks-context" lang="{lang}">'
+        f'<span class="ks-context-title">{text["title"]}</span>{"".join(chips)}'
+        f'<div class="ks-context-note">{text["note"]}</div>'
+        "</div>"
+    )
+
 
 CUSTOM_CSS = """
 <style>
@@ -155,6 +285,43 @@ CUSTOM_CSS = """
 .ks-chip { background: var(--ks-sand); border-radius: 999px; padding: 0.3rem 0.8rem; font-size: 0.86rem; color: var(--ks-ink-2); }
 .ks-chip b { color: var(--ks-ink); font-weight: 600; }
 
+/* Search context indicator (above the results) */
+.ks-context { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; margin-bottom: 0.6rem; }
+.ks-context-title { font-size: 0.78rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase;
+                    color: var(--ks-green-600); margin-right: 0.15rem; }
+.ks-context .ks-chip { background: var(--ks-green-50); border: 1px solid var(--ks-green-100); }
+.ks-context-note { flex-basis: 100%; font-size: 0.8rem; color: var(--ks-muted); }
+
+/* Result cards */
+.ks-summary { margin-bottom: 1rem; }
+.ks-summary .ks-chips { margin-top: 0; }
+.ks-result { background: var(--ks-surface); border: 1px solid var(--ks-line); border-radius: 16px;
+             padding: 1.25rem 1.5rem; margin-bottom: 1rem; }
+.ks-result-head { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; margin-bottom: 0.85rem; }
+.ks-rank { width: 30px; height: 30px; border-radius: 999px; background: var(--ks-green); color: #fff;
+           display: grid; place-items: center; font-weight: 700; font-size: 0.9rem; flex-shrink: 0; }
+.ks-tag { background: var(--ks-sand); border-radius: 999px; padding: 0.25rem 0.75rem; font-size: 0.84rem; color: var(--ks-ink-2); }
+.ks-tag b { color: var(--ks-ink); font-weight: 600; }
+.ks-tag-cross { background: var(--ks-green-50); color: var(--ks-green); border: 1px solid var(--ks-green-100); }
+.ks-passage { font-size: 1.02rem; line-height: 1.7; color: var(--ks-ink); border-left: 3px solid var(--ks-green-100);
+              padding: 0.1rem 0 0.1rem 1rem; overflow-wrap: anywhere; }
+.ks-result-warn { display: flex; gap: 0.5rem; align-items: flex-start; background: var(--ks-amber-50); color: var(--ks-amber);
+                  border-radius: 10px; padding: 0.6rem 0.8rem; margin-top: 0.9rem; font-size: 0.88rem; line-height: 1.5; }
+.ks-result-warn svg { width: 16px; height: 16px; flex-shrink: 0; margin-top: 0.15rem; }
+.ks-source { background: var(--ks-sand); border-radius: 12px; padding: 0.85rem 1rem; margin-top: 0.9rem; font-size: 0.9rem;
+             color: var(--ks-ink-2); line-height: 1.55; }
+.ks-source-label { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ks-green-600); }
+.ks-source-title { font-weight: 650; color: var(--ks-ink); margin: 0.15rem 0 0.2rem; }
+.ks-source a { color: var(--ks-green) !important; font-weight: 600; }
+.ks-topic-count { font-size: 0.8rem; font-weight: 600; color: var(--ks-green-600); margin-top: 0.5rem; }
+.ks-topic-count-none { color: var(--ks-amber); }
+
+/* Library coverage */
+.ks-coverage { background: var(--ks-surface); border: 1px solid var(--ks-line); border-radius: 16px; padding: 1.25rem 1.5rem; }
+.ks-coverage-row { color: var(--ks-ink-2); line-height: 1.6; margin-bottom: 0.6rem; }
+.ks-coverage-row b { color: var(--ks-ink); }
+.ks-doc-list { margin: 0.25rem 0 0; padding-left: 1.1rem; color: var(--ks-ink-2); line-height: 1.6; font-size: 0.92rem; }
+
 /* Footer */
 .ks-footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem 2rem;
              border-top: 1px solid var(--ks-line); margin-top: 3.5rem; padding-top: 1.5rem; }
@@ -168,6 +335,7 @@ CUSTOM_CSS = """
   .st-key-ks_search { padding: 1.1rem 1rem 1rem; }
   .ks-section-head { margin-top: 2.5rem; }
   .ks-notice { padding: 1.1rem; }
+  .ks-result { padding: 1rem; }
   .ks-topic-title, .ks-topic-desc { min-height: 0; }
 }
 </style>
@@ -187,6 +355,52 @@ def topic_label(key: str) -> str:
     if key == ALL_TOPICS:
         return "All topics"
     return TOPIC_CARDS.get(key, (settings.CATEGORIES[key],))[0]
+
+
+def language_label(code: str | None) -> str:
+    if not code:
+        return "Not recorded"
+    return settings.SUPPORTED_LANGUAGES.get(code, code)
+
+
+def plural(n: int, word: str) -> str:
+    return f"{n} {word}" if n == 1 else f"{n} {word}s"
+
+
+# ---------------------------------------------------------------------------
+# Index and retriever: loaded once per server process, shared by all sessions.
+# Nothing here embeds passages; vectors come from the persisted index.
+# Failures are not cached, so a fixed index or API key is picked up on retry.
+# ---------------------------------------------------------------------------
+@st.cache_resource(show_spinner="Loading the document library...")
+def get_store() -> VectorStore:
+    return VectorStore.load(settings.INDEX_DIR)
+
+
+@st.cache_resource(show_spinner=False)
+def get_catalog() -> dict:
+    return build_catalog(get_store().records)
+
+
+@st.cache_resource(show_spinner=False)
+def get_retriever() -> Retriever:
+    return load_retriever(store=get_store())
+
+
+def catalog_or_none() -> dict | None:
+    """The dataset catalog, or None if the index is not available."""
+    try:
+        return get_catalog()
+    except VectorStoreError:
+        return None
+
+
+def topic_option_label(key: str) -> str:
+    label = topic_label(key)
+    catalog = catalog_or_none()
+    if key != ALL_TOPICS and catalog is not None and catalog["topics"].get(key, 0) == 0:
+        return f"{label} (no sources yet)"
+    return label
 
 
 # ---------------------------------------------------------------------------
@@ -295,7 +509,7 @@ def render_search() -> tuple[bool, str, str, str]:
                 topic = st.selectbox(
                     "Topic",
                     options=[ALL_TOPICS, *settings.CATEGORIES],
-                    format_func=topic_label,
+                    format_func=topic_option_label,
                     key="topic",
                 )
 
@@ -309,15 +523,22 @@ def render_topics() -> None:
           <div class="ks-section-title">What do you need help with?</div>
         </div>
     """)
+    catalog = catalog_or_none()
     columns = st.columns(len(settings.CATEGORIES))
     for column, key in zip(columns, settings.CATEGORIES):
         title, description, icon_name = TOPIC_CARDS.get(key, (settings.CATEGORIES[key], "", "leaf"))
         selected = st.session_state.topic == key
+        count = ""
+        if catalog is not None:
+            n = catalog["topics"].get(key, 0)
+            count = (f'<div class="ks-topic-count">{plural(n, "passage")} in the library</div>' if n
+                     else '<div class="ks-topic-count ks-topic-count-none">No sources in the library yet</div>')
         with column, st.container(key=f"ks_topicsel_{key}" if selected else f"ks_topic_{key}"):
             html(f"""
                 <div class="ks-icon">{icon(icon_name)}</div>
                 <div class="ks-topic-title">{title}</div>
                 <div class="ks-topic-desc">{description}</div>
+                {count}
             """)
             st.button(
                 "Selected" if selected else "Choose topic",
@@ -344,34 +565,150 @@ def notice(kind: str, icon_name: str, title: str, body: str, chips: str = "") ->
     """)
 
 
-def handle_search(query: str, language: str, topic: str) -> None:
-    """Respond to a search request.
+def search_chips(query: str, language: str, topic: str, extra: str = "") -> str:
+    return (
+        '<div class="ks-chips">'
+        f'<span class="ks-chip">Question: <b>{escape(query)}</b></span>'
+        f'<span class="ks-chip">Language: <b>{escape(language_label(language))}</b></span>'
+        f'<span class="ks-chip">Topic: <b>{escape(topic_label(topic))}</b></span>'
+        f"{extra}"
+        "</div>"
+    )
 
-    Retrieval is not connected yet. This function is the integration point:
-    it will call the retrieval layer and render the returned passages.
-    Until then it reports the status honestly and shows no results.
+
+def result_card(result: SearchResult, query_language: str) -> str:
+    """One retrieved passage with its source. Every value is escaped; the
+    passage is shown verbatim (line breaks kept), never translated."""
+    tags = [f'<span class="ks-tag">Original language: <b>{escape(language_label(result.language))}</b></span>']
+    if result.language and result.language != query_language:
+        tags.append('<span class="ks-tag ks-tag-cross">Found across languages</span>')
+    if result.categories:
+        topics = ", ".join(topic_label(k) if k in settings.CATEGORIES else k for k in result.categories)
+        tags.append(f'<span class="ks-tag">Topic: <b>{escape(topics)}</b></span>')
+
+    passage = escape(result.text).replace("\n", "<br>")
+    warning = ""
+    if result.extraction_note:
+        warning = (
+            f'<div class="ks-result-warn">{icon("alert")}<div><b>Text may contain errors.</b> '
+            f"{escape(result.extraction_note)} Please check the original PDF page before acting on it.</div></div>"
+        )
+
+    meta = [escape(result.institution or "Institution not recorded")]
+    if result.publication_year:
+        meta.append(f"Published {result.publication_year}")
+    if result.page:
+        meta.append(f"PDF page {result.page}")
+    details = []
+    if result.section:
+        details.append(f"<div>Section in the document: <b>{escape(result.section)}</b></div>")
+    if result.file_name:
+        details.append(f"<div>File: {escape(result.file_name)}</div>")
+    url = result.source_url or ""
+    if url.startswith(("https://", "http://")):
+        details.append(f'<div><a href="{escape(url, quote=True)}" target="_blank" rel="noopener">Open the original source</a></div>')
+
+    return f"""
+        <div class="ks-result">
+          <div class="ks-result-head"><span class="ks-rank">{result.rank}</span>{"".join(tags)}</div>
+          <div class="ks-passage" lang="{escape(result.language or "", quote=True)}">{passage}</div>
+          {warning}
+          <div class="ks-source">
+            <div class="ks-source-label">Source</div>
+            <div class="ks-source-title">{escape(result.title or "Title not recorded")}</div>
+            <div>{" · ".join(meta)}</div>
+            {"".join(details)}
+          </div>
+        </div>
     """
+
+
+def render_ranking_details(response: SearchResponse) -> None:
+    """Scores for reviewers. They order this one search; they are not confidence."""
+    with st.expander("How these results were ranked"):
+        st.caption(
+            "Param 2 similarity compares the meaning of your question and of the passage. "
+            + ("Keyword match counts shared words, for passages in your question's language only. "
+               "Ranking score combines the two. " if response.keyword_matching else
+               "No passages in your question's language are indexed, so ranking uses Param 2 similarity only. ")
+            + "These numbers only compare passages within this search. They are not a measure "
+            "of confidence or correctness."
+        )
+        st.table([
+            {
+                "Rank": r.rank,
+                "Document": r.title or r.doc_id,
+                "PDF page": r.page,
+                "Language": language_label(r.language),
+                "Param 2 similarity": f"{r.similarity:.3f}",
+                "Keyword match": "-" if r.keyword_score is None else f"{r.keyword_score:.2f}",
+                "Ranking score": f"{r.score:.3f}",
+            }
+            for r in response.results
+        ])
+
+
+def handle_search(query: str, language: str, topic: str) -> None:
+    """Respond to a search request: the UI's single call into retrieval."""
     if not query:
         notice("warn", "alert", "Please type your question",
                "Write your farming question in the search box above, then press Search.")
         return
 
-    chips = (
-        '<div class="ks-chips">'
-        f'<span class="ks-chip">Question: <b>{escape(query)}</b></span>'
-        f'<span class="ks-chip">Language: <b>{escape(settings.SUPPORTED_LANGUAGES[language])}</b></span>'
-        f'<span class="ks-chip">Topic: <b>{escape(topic_label(topic))}</b></span>'
-        "</div>"
-    )
-    notice(
-        "info",
-        "clock",
-        "Search is coming soon",
-        "KisanSetu's search is powered by BharatGen Param 2 and will be switched on "
-        "once the official hackathon service is connected. Until then, no results are "
-        "shown. KisanSetu only ever shows passages found in real sources.",
-        chips,
-    )
+    try:
+        catalog = get_catalog()
+    except VectorStoreError:
+        notice("warn", "alert", "The document library is not ready",
+               "The search index has not been built on this computer, so there is nothing to search yet. "
+               "Build it with <b>python scripts/build_index.py</b>, then search again.",
+               search_chips(query, language, topic))
+        return
+
+    topic_key = None if topic == ALL_TOPICS else topic
+    if topic_key and catalog["topics"].get(topic_key, 0) == 0:
+        notice("warn", "alert", "No sources for this topic yet",
+               f"The library does not contain any documents about {escape(topic_label(topic_key))} yet, "
+               "so KisanSetu has no passages to show. Choose <b>All topics</b> to search every document.",
+               search_chips(query, language, topic))
+        return
+
+    try:
+        with st.spinner("Searching trusted sources..."):
+            response = get_retriever().search(query, top_k=settings.TOP_K, language=language, topic=topic_key)
+    except Param2Error:
+        notice("warn", "alert", "The search service is not responding",
+               "KisanSetu could not reach the BharatGen Param 2 service that understands your question. "
+               "Please try again in a minute.",
+               search_chips(query, language, topic))
+        return
+    except ValueError as exc:
+        notice("warn", "alert", "This search could not be run", escape(str(exc)), search_chips(query, language, topic))
+        return
+
+    context = search_context_html(search_context(query, language, topic))
+    if context:
+        html(context)
+
+    seconds = response.total_latency_ms / 1000
+    timing = (f'<span class="ks-chip">Search time: <b>{seconds:.2f} s</b> '
+              f"(Param 2 {response.embedding_latency_ms:.0f} ms, ranking {response.search_latency_ms:.0f} ms)</span>")
+    html(f'<div class="ks-summary">{search_chips(query, language, topic, timing)}</div>')
+
+    if catalog["languages"].get(language, 0) == 0:
+        name = escape(language_label(language))
+        notice("info", "book", f"No {name} documents in the library yet",
+               f"Your question was matched by meaning to passages in other languages. "
+               "They are shown in their original language, without translation.")
+        html('<div style="height:1rem"></div>')
+
+    if not response.results:
+        notice("warn", "alert", "No passages found",
+               "No indexed passage matched this search. Try other words or choose All topics.")
+        return
+
+    for result in response.results:
+        html(result_card(result, language))
+    render_ranking_details(response)
 
 
 def render_results(submitted: bool, query: str, language: str, topic: str) -> None:
@@ -393,6 +730,46 @@ def render_results(submitted: bool, query: str, language: str, topic: str) -> No
             Ask a question above. Each result is a passage from a published source,
             shown with the organisation and document it came from.
           </div>
+        </div>
+    """)
+
+
+def render_coverage() -> None:
+    """What the library actually contains, derived from the loaded index."""
+    catalog = catalog_or_none()
+    if catalog is None:
+        return
+    docs = catalog["documents"]
+    languages = []
+    for code, n in catalog["languages"].items():
+        n_docs = sum(1 for d in docs if d["language"] == code)
+        label = escape(language_label(code))
+        languages.append(f"<b>{label}</b>: {plural(n_docs, 'document')}, {plural(n, 'passage')}" if n
+                         else f"<b>{label}</b>: no documents yet (questions are matched to other languages)")
+    topics = [f"{escape(topic_label(k))}: {n if n else 'none yet'}" for k, n in catalog["topics"].items()]
+    topics.append(f"No topic: {catalog['untagged_chunks']}")
+    crops = ", ".join(escape(c) for c in catalog["crops"]) or "none"
+    general = sum(1 for d in docs if not d["crops"])
+    def doc_item(d: dict) -> str:
+        parts = [f"<b>{escape(d['title'] or d['doc_id'])}</b>", escape(d["institution"] or "Institution not recorded")]
+        if d["publication_year"]:
+            parts.append(str(d["publication_year"]))
+        parts += [escape(language_label(d["language"])), plural(d["chunks"], "passage")]
+        return f"<li>{' · '.join(parts)}</li>"
+
+    doc_items = "".join(doc_item(d) for d in docs)
+    html(f"""
+        <div id="library" class="ks-section-head">
+          <div class="ks-kicker">What we search</div>
+          <div class="ks-section-title">The document library</div>
+        </div>
+        <div class="ks-coverage">
+          <div class="ks-coverage-row">{plural(len(docs), 'document')}, {plural(catalog['chunk_count'], 'passage')}.</div>
+          <div class="ks-coverage-row">Document languages: {" · ".join(languages)}</div>
+          <div class="ks-coverage-row">Passages per topic: {" · ".join(topics)}</div>
+          <div class="ks-coverage-row">Crop-specific guides: <b>{crops}</b>{
+              f". {plural(general, 'other document')} cover many crops and are not tagged by crop" if general else ""}.</div>
+          <ul class="ks-doc-list">{doc_items}</ul>
         </div>
     """)
 
@@ -432,6 +809,7 @@ def main() -> None:
     # without scrolling past the topic cards.
     render_results(submitted, query, language, topic)
     render_topics()
+    render_coverage()
     render_footer()
 
 

@@ -1,0 +1,413 @@
+{
+  "_about": "Labelled retrieval evaluation set for KisanSetu. Relevance is defined per topic as (doc_id, pages, regex) rules rather than chunk IDs, so labels survive re-chunking. A retrieved chunk is relevant if it matches ANY rule of its query's topic: same doc_id, page in 'pages' (null = any page), and text matching 'pattern' (case-insensitive). Rules were written by reading the indexed text on 2026-12-16. Marathi rules use words that survive the garbled extraction. Hindi and Marathi queries were written by the development assistant and should be reviewed by a native speaker.",
+  "topics": {
+    "soybean_girdle_beetle": [
+      {
+        "doc_id": "ppqs_soybean_ipm",
+        "pages": [
+          22,
+          23,
+          25,
+          27,
+          28,
+          29
+        ],
+        "pattern": "girdle beetle"
+      }
+    ],
+    "soybean_rust": [
+      {
+        "doc_id": "ppqs_soybean_ipm",
+        "pages": [
+          24,
+          26,
+          27
+        ],
+        "pattern": "rust"
+      }
+    ],
+    "soybean_yellow_mosaic": [
+      {
+        "doc_id": "ppqs_soybean_ipm",
+        "pages": [
+          23,
+          26,
+          27
+        ],
+        "pattern": "yellow mosaic|YMV"
+      }
+    ],
+    "soybean_stem_fly": [
+      {
+        "doc_id": "ppqs_soybean_ipm",
+        "pages": [
+          22,
+          25,
+          27,
+          29
+        ],
+        "pattern": "stem fly"
+      }
+    ],
+    "soybean_pheromone_traps": [
+      {
+        "doc_id": "ppqs_soybean_ipm",
+        "pages": null,
+        "pattern": "pheromone trap"
+      }
+    ],
+    "sugarcane_weed_control": [
+      {
+        "doc_id": "mpkv_recommendations_2026_en",
+        "pages": [
+          1
+        ],
+        "pattern": "Metribuzin"
+      },
+      {
+        "doc_id": "mpkv_recommendations_2026_mr",
+        "pages": [
+          1
+        ],
+        "pattern": "ऊसातील"
+      }
+    ],
+    "sesame_fertilizer": [
+      {
+        "doc_id": "mpkv_recommendations_2026_en",
+        "pages": [
+          2
+        ],
+        "pattern": "sesame"
+      },
+      {
+        "doc_id": "mpkv_recommendations_2026_mr",
+        "pages": [
+          2
+        ],
+        "pattern": "तीळ"
+      }
+    ],
+    "okra_sucking_pests_borer": [
+      {
+        "doc_id": "mpkv_recommendations_2026_en",
+        "pages": [
+          5
+        ],
+        "pattern": "okra"
+      },
+      {
+        "doc_id": "mpkv_recommendations_2026_mr",
+        "pages": [
+          8
+        ],
+        "pattern": "भेंडी"
+      }
+    ],
+    "chickpea_pod_borer": [
+      {
+        "doc_id": "mpkv_recommendations_2026_en",
+        "pages": [
+          5,
+          9,
+          10
+        ],
+        "pattern": "pod borer"
+      },
+      {
+        "doc_id": "mpkv_recommendations_2026_mr",
+        "pages": [
+          8,
+          15
+        ],
+        "pattern": "घाटे"
+      }
+    ],
+    "garlic_water_requirement": [
+      {
+        "doc_id": "mpkv_recommendations_2026_en",
+        "pages": [
+          7
+        ],
+        "pattern": "garlic"
+      },
+      {
+        "doc_id": "mpkv_recommendations_2026_mr",
+        "pages": [
+          12
+        ],
+        "pattern": "लसूण"
+      }
+    ],
+    "wheat_powdery_mildew": [
+      {
+        "doc_id": "mpkv_recommendations_2026_en",
+        "pages": [
+          6
+        ],
+        "pattern": "powdery mildew"
+      },
+      {
+        "doc_id": "mpkv_recommendations_2026_mr",
+        "pages": [
+          10
+        ],
+        "pattern": "भुरी"
+      }
+    ],
+    "banana_pseudostem_compost": [
+      {
+        "doc_id": "mpkv_recommendations_2026_en",
+        "pages": [
+          3
+        ],
+        "pattern": "pseudostem"
+      },
+      {
+        "doc_id": "mpkv_recommendations_2026_mr",
+        "pages": [
+          5
+        ],
+        "pattern": "केळी"
+      }
+    ],
+    "fig_high_density_planting": [
+      {
+        "doc_id": "mpkv_recommendations_2026_en",
+        "pages": [
+          4
+        ],
+        "pattern": "\\bfig\\b"
+      },
+      {
+        "doc_id": "mpkv_recommendations_2026_mr",
+        "pages": [
+          6
+        ],
+        "pattern": "अंजीर"
+      }
+    ]
+  },
+  "queries": [
+    {
+      "id": "en03",
+      "language": "en",
+      "topic": "soybean_girdle_beetle",
+      "query": "Girdle beetle control in soybean"
+    },
+    {
+      "id": "en04",
+      "language": "en",
+      "topic": "soybean_rust",
+      "query": "Which fungicide should I spray for soybean rust?"
+    },
+    {
+      "id": "en05",
+      "language": "en",
+      "topic": "soybean_yellow_mosaic",
+      "query": "How to prevent yellow mosaic virus in soybean?"
+    },
+    {
+      "id": "en06",
+      "language": "en",
+      "topic": "soybean_stem_fly",
+      "query": "Stem fly is killing my soybean seedlings, what should I do?"
+    },
+    {
+      "id": "en07",
+      "language": "en",
+      "topic": "soybean_pheromone_traps",
+      "query": "How many pheromone traps per hectare in soybean?"
+    },
+    {
+      "id": "en08",
+      "language": "en",
+      "topic": "sugarcane_weed_control",
+      "query": "Herbicide for weed control in sugarcane after planting"
+    },
+    {
+      "id": "en09",
+      "language": "en",
+      "topic": "sesame_fertilizer",
+      "query": "Fertilizer dose for kharif sesame"
+    },
+    {
+      "id": "en10",
+      "language": "en",
+      "topic": "okra_sucking_pests_borer",
+      "query": "Spray schedule for aphids and fruit borer on okra"
+    },
+    {
+      "id": "en11",
+      "language": "en",
+      "topic": "chickpea_pod_borer",
+      "query": "Drone spraying to control pod borer in chickpea"
+    },
+    {
+      "id": "en12",
+      "language": "en",
+      "topic": "garlic_water_requirement",
+      "query": "Water requirement of garlic crop"
+    },
+    {
+      "id": "en13",
+      "language": "en",
+      "topic": "wheat_powdery_mildew",
+      "query": "Powdery mildew disease in wheat treatment"
+    },
+    {
+      "id": "en14",
+      "language": "en",
+      "topic": "banana_pseudostem_compost",
+      "query": "How to make compost from banana stems after harvest?"
+    },
+    {
+      "id": "en15",
+      "language": "en",
+      "topic": "fig_high_density_planting",
+      "query": "Spacing for high density planting of fig"
+    },
+    {
+      "id": "hi01",
+      "language": "hi",
+      "topic": "soybean_stem_fly",
+      "query": "सोयाबीन में तना मक्खी का नियंत्रण कैसे करें?"
+    },
+    {
+      "id": "hi03",
+      "language": "hi",
+      "topic": "soybean_rust",
+      "query": "सोयाबीन में गेरुआ रोग के लिए कौन सी दवा छिड़कें?"
+    },
+    {
+      "id": "hi05",
+      "language": "hi",
+      "topic": "sugarcane_weed_control",
+      "query": "गन्ने में खरपतवार नियंत्रण के लिए कौन सा खरपतवारनाशी डालें?"
+    },
+    {
+      "id": "hi06",
+      "language": "hi",
+      "topic": "chickpea_pod_borer",
+      "query": "चने में फली छेदक के लिए ड्रोन से छिड़काव"
+    },
+    {
+      "id": "mr01",
+      "language": "mr",
+      "topic": "sugarcane_weed_control",
+      "query": "ऊसातील तण नियंत्रणासाठी कोणते तणनाशक वापरावे?"
+    },
+    {
+      "id": "mr02",
+      "language": "mr",
+      "topic": "soybean_stem_fly",
+      "query": "सोयाबीनवरील खोडमाशीचे नियंत्रण कसे करावे?"
+    },
+    {
+      "id": "mr04",
+      "language": "mr",
+      "topic": "okra_sucking_pests_borer",
+      "query": "भेंडीवरील मावा, तुडतुडे आणि फळ पोखरणारी अळी यांचे नियंत्रण"
+    },
+    {
+      "id": "mr05",
+      "language": "mr",
+      "topic": "banana_pseudostem_compost",
+      "query": "केळीच्या खोडापासून कंपोस्ट खत कसे तयार करावे?"
+    },
+    {
+      "id": "mr06",
+      "language": "mr",
+      "topic": "wheat_powdery_mildew",
+      "query": "गव्हावरील भुरी रोगाचे नियंत्रण"
+    },
+    {
+      "id": "mr07",
+      "language": "mr",
+      "topic": "chickpea_pod_borer",
+      "query": "हरभऱ्यावरील घाटेअळीचे नियंत्रण कसे करावे?"
+    }
+  ],
+  "retired": {
+    "_about": "Questions and topics no longer scored. Not read by scripts/evaluate_retrieval.py. Each keeps its original text and rules.",
+    "reason": "Retired 2026-12-16: every relevant passage was in ppqs_tomato_ipm (NIPHM Tomato-R, 'For internal circulation only. Not for sale.'), withdrawn from the index. Kept unchanged for history; reinstate with new rules if a permitted tomato source covering these questions is indexed.",
+    "last_scored": "Index of 440 chunks (2026-12-16, results in data/eval/results/2026-12-16_after.json); rank of the first relevant passage.",
+    "topics": {
+      "tomato_fruit_borer": [
+        {
+          "doc_id": "ppqs_tomato_ipm",
+          "pages": [
+            26,
+            30,
+            56
+          ],
+          "pattern": "Helicoverpa|pod borer|HaNPV"
+        }
+      ],
+      "tomato_leaf_curl": [
+        {
+          "doc_id": "ppqs_tomato_ipm",
+          "pages": [
+            26,
+            28,
+            29,
+            31
+          ],
+          "pattern": "leaf curl"
+        }
+      ]
+    },
+    "queries": [
+      {
+        "id": "en01",
+        "language": "en",
+        "topic": "tomato_fruit_borer",
+        "query": "How to control fruit borer in tomato?",
+        "last_rank": {
+          "semantic": 10,
+          "hybrid": 3
+        }
+      },
+      {
+        "id": "en02",
+        "language": "en",
+        "topic": "tomato_leaf_curl",
+        "query": "How to manage tomato leaf curl virus?",
+        "last_rank": {
+          "semantic": 1,
+          "hybrid": 1
+        }
+      },
+      {
+        "id": "hi02",
+        "language": "hi",
+        "topic": "tomato_fruit_borer",
+        "query": "टमाटर में फल छेदक कीट का नियंत्रण कैसे करें?",
+        "last_rank": {
+          "semantic": 4,
+          "hybrid": 4
+        }
+      },
+      {
+        "id": "hi04",
+        "language": "hi",
+        "topic": "tomato_leaf_curl",
+        "query": "टमाटर में पत्ती मोड़क रोग का प्रबंधन",
+        "last_rank": {
+          "semantic": 2,
+          "hybrid": 2
+        }
+      },
+      {
+        "id": "mr03",
+        "language": "mr",
+        "topic": "tomato_fruit_borer",
+        "query": "टोमॅटोवरील फळ पोखरणाऱ्या अळीचे नियंत्रण",
+        "last_rank": {
+          "semantic": 4,
+          "hybrid": 7
+        }
+      }
+    ]
+  }
+}

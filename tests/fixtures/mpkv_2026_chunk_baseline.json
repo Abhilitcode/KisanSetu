@@ -1,0 +1,715 @@
+{
+ "_about": "Hashes of the MPKV 2026 chunk output before the 2026-12-17 chunker changes (A-E). Each hash is SHA-256 of json.dumps(record, ensure_ascii=False, sort_keys=True) for Chunk.to_record(); 'all' hashes the whole list the same way. tests/test_chunk_regression.py requires the current output to match exactly. Full records: data/processed/baselines/2026-12-17_pre_chunker_changes/ (not in git).",
+ "documents": {
+  "mpkv_recommendations_2026_en": {
+   "file_sha256": "bc3ac87b7d9f87c3cbcd224a6769056531698d036188900cd694c1b7121aa734",
+   "chunks": 85,
+   "all": "3d33fc0d306d33c04a4b924318de06b981b21473d8b469814bff00e7d7eb62a5",
+   "records": [
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p1:c0",
+     "hash": "912dff276772c2022f66afbb91393a068adb475d38a559984df06f1ed5138486"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p1:c1",
+     "hash": "011433bc1b3e138e802a8b72bb492b5945143c365e05275baa66f5cbc5e8cdd5"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p1:c2",
+     "hash": "b376561b4f2658d26a5fb7cdd2134f0f275f6a7edcbe3feb23161937c61bd0a7"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p1:c3",
+     "hash": "bdd7d8293fb939da9569a9d63fdc9260bc61b18b73368f8cea2a73e687fec248"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p1:c4",
+     "hash": "3eb1311788b3906dc420bd2545d1f8c25a6480fdd81bd534be026d7df97bbfdc"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p1:c5",
+     "hash": "e171419ee67d414784dce987e4d2175514f0fe2782e040955aa2368b57abfe5d"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p2:c6",
+     "hash": "6a34c54e195a30a7112d1f7cc955b9d6d3448cca75442326e69fa1b9cd2a9d20"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p2:c7",
+     "hash": "ae806a30a9ea75091ad10d89cb41fcf7687993480dd8d4cfcf21f92630dce71d"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p2:c8",
+     "hash": "3af7d941994d2d61ad326dc3c4b681f02b3e8e9ea235a70a6959b331f983aad3"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p2:c9",
+     "hash": "56b10865fa6ad53ed77acb93cfbaa78b7468a57267ed33c44863760a75ac43e8"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p2:c10",
+     "hash": "ed82e0dddb7a2e0a60f89a0dc8c509a61438cf7fb3fdf789b2ef9e88a26c8d91"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p2:c11",
+     "hash": "6dd8c9f5d0cb609b753bd3d0634e89235ca4754a80cdea914360c315fb7845a3"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p2:c12",
+     "hash": "444263ed77f0be339aed5de6011378981580c8ce4eb027adaad0b023643e1f3d"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p3:c13",
+     "hash": "0751f78490e009b259b756bee608c618d8ea152559b2c097649f7da7559f7ea7"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p3:c14",
+     "hash": "54af6f0fc1f6c914ffe60a5e322d0d54799a5cbef55339e18446a088ea573fca"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p3:c15",
+     "hash": "e11bd22588b47c296a7ee972b3a73f711433d146816e78b2b21e182a7d4e79e9"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p3:c16",
+     "hash": "6744b8dd95313fc2b6df9ac4bd7fbf58027520fd91d2f53e5d4a78cdbde2b002"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p3:c17",
+     "hash": "a45354dc7120c2e03de0f468bdb1b5fcd26f25e8dcad4bc6df42872cabf96baf"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p3:c18",
+     "hash": "c2bf8c6abe57abccb94a9baf5c9a6c6de8d9bf6d869342c8b72a1b9924e0d20a"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p3:c19",
+     "hash": "66d42f824b96778cb6209f4f8ec13fb63ea2a9668c8a781943b2a4c6f956bf09"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p3:c20",
+     "hash": "3c7b551d8d3708c47fa175a5e112af897074067a65914b24399afa31f227d098"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p4:c21",
+     "hash": "da7dc69e79c6b1a70dc0df62657006836daf257fcf1581057e0de1bc7e77690e"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p4:c22",
+     "hash": "6ac886e0ac660daa0c05df7a7a0b55e90eceef8440212d968fa34094d207356d"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p4:c23",
+     "hash": "0f08cfb305400a0eacb9cc9c7d1a462b44d0a4d06cf8342744c1b96e5103bc2d"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p4:c24",
+     "hash": "d1c1ae4488308c37cd2527972463e9231d135a33a8f8cfd6a40857a19a252926"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p4:c25",
+     "hash": "e4e1679c700bad582a7e0bd9c29be7d706c3586b7857271862c8944656ef2dcb"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p4:c26",
+     "hash": "5e912220be544a0a8ef92ff087727470916407a81a5dc000723d7b694e5bf5e5"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p4:c27",
+     "hash": "ec5e22ba00bf7c585f6c57f2a1b975ec557bb95867bde8b9cdf8dd5d079183ef"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p4:c28",
+     "hash": "e8443abe8855d9318703d0cc3e0a2f841398b67193abc86aaeccc813d7568192"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p5:c29",
+     "hash": "c256fbabf8b20631f66559624bfee134406e508eb6abe29ffbc9eaeea2aef4e5"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p5:c30",
+     "hash": "62b9293a2e64a711f4affc81b939c96fd0a28f72c0ed116e43839049c4b4f86f"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p5:c31",
+     "hash": "652ffbb4621fdece3c3d71157179268cd886268346eb8f4e4991f81f9413881b"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p5:c32",
+     "hash": "f645af98295de7611be5690de22b3b5f393297dd08895896cc39d5a9836aeecd"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p5:c33",
+     "hash": "613846c178d8a8daeb312fab5ed43d3ff82481e5818470bd8b659d5a1c4310ed"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p5:c34",
+     "hash": "7d90208fbc566e023c9b88f43818b4872e135c7acc76aee33cdbdceb6e5b5c21"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p5:c35",
+     "hash": "929173be718088e38d7ec743e04447df0f6d55532061bfc0c7eb10d3515a162e"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p5:c36",
+     "hash": "032b9943d1843977a6721235255d930148cc63049876c73c0ee80a6b55ad5dd9"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p5:c37",
+     "hash": "d731a2ed27e5b909fbe748170c1cff93f2cc6ca6bcb06c2d221b06c97a62f04c"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p5:c38",
+     "hash": "a60a1fcd65a6fd32f7423954720fd8b8d21ffd61445842fab2e55587b18caf2b"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p6:c39",
+     "hash": "209580f0c66c87b7c960d9862a82fcbb4ae04689d289d4544e476f0ee08ceb6e"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p6:c40",
+     "hash": "4c832f1caebf709754d986f4b38a0869ac64bb870ec7ba2775dd0ea3b33b11d6"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p6:c41",
+     "hash": "5760646553ee3afaecb0fe7c506ef888af0be986472b1e2f142606592652d171"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p6:c42",
+     "hash": "73fd5eed1076075cec2d2e6a8d4c9a17f0908fc24e11efd49f9d794131bb6c55"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p6:c43",
+     "hash": "db6b60cbd8ac69b31e1149588533c245ffd2bb508a902b7b66d2745015ec1877"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p6:c44",
+     "hash": "2e13f09067d0d5c3a3bd76851d3376d1a999e57b4af29d4311dc3a84a65b2076"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p6:c45",
+     "hash": "7740e3b93ab0c9d2c33d367f9e190f11ff7a6a4a3e0c4aa9ebd801ff88c7c140"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p6:c46",
+     "hash": "813ed75d104b91136b0f1206a8c503b1813194052ac1aec2e9fad1af150d65a6"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p6:c47",
+     "hash": "7838fcd96d431fe4da0933c7c62934d2927191c92e35b57431de59b3b57d2c5e"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p6:c48",
+     "hash": "96feea4e54494ea7c68c21dd202ff8750a3a82857285ee0cab3dad6c1b677bf1"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p6:c49",
+     "hash": "e1efa745a9d2a8f3feaed802b88ae046ad65d2dfb5cd985ff419912e0d0d6f1c"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p7:c50",
+     "hash": "310e44a59d241ec93df2a265c9f3b66842ce17bc75eb4b45f62fe16cb2a08917"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p7:c51",
+     "hash": "6e612af3685619ae55f7753abd2b0d0acdb390000d6fb3c15d33d54638440e46"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p7:c52",
+     "hash": "40bbd4a5a77e800094500d5207bffbde9fd768451dcfa6ec19f7ee6fdcfd312a"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p7:c53",
+     "hash": "a481fe6547b881df9c776c2f4df1062fcedb3b4e392eef6263d61f8290857627"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p7:c54",
+     "hash": "80fa08067acff9c59f958140b48c61b5acf2975b16e2460a59dde066efb78ff9"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p8:c55",
+     "hash": "2cbf638868867a9b1258369bb0963616418242ebfd170d419fdb1df2ace1385f"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p8:c56",
+     "hash": "767380bce984eb25d442703a1989d9ff4f6471412092b90a79becdfab5fe95b3"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p8:c57",
+     "hash": "26964e34ceb5bc98366362dfef39b3d56a1754c9bc65f90dbfa389be971c4fff"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p9:c58",
+     "hash": "e9c7cd529eda3bb92f5392fedc6dcbacc9adebd75dfb199e4a9764b47da80e92"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p9:c59",
+     "hash": "f379ce85ce3912301e9b930a96220cfb6663c41a399cde38ae1edff4c9cb95a5"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p9:c60",
+     "hash": "e197c8cd9c8a12cff5693b8bf780e1c4a1fd1ccc9e89bdd086d3520dabb99877"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p9:c61",
+     "hash": "77cc99f05c303601cc685c0214e472c15ae9d6df43a680f73f027c8f708a5ac9"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p9:c62",
+     "hash": "351675b90dea227f86d319f92ae7e240d576147b7b88b3a2b0c473fb9091c707"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p9:c63",
+     "hash": "f5863b8df17d811117eab750025f0e95a582407d22d816f6e9b042e47de6a6b8"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p9:c64",
+     "hash": "bd967c14cccd9ff54c9a701d47efd324ca72932611f937df3cc08b6cf9f7b7df"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p9:c65",
+     "hash": "37f4b042090e9af13542f00bf0402e2ad90f9e8fe27dbdd370a51f8230788f87"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p9:c66",
+     "hash": "4651c5e721f7af931ded8a343e032ebf2472317000afdce981c7a54c1439ac72"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p10:c67",
+     "hash": "0d5ae85bc27581a110e4f8ffa45777e99237945653d21e4e584791fca88b5045"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p10:c68",
+     "hash": "e6cecbb3075ea4a252ad0db8547f7c8c1e4f13c3d4c2d5bf69f7177bf41d2789"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p10:c69",
+     "hash": "28e819e54fa8bea91989d771774b36d2f69b16f4eb8e25d41a5d3f76a1f67aff"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p10:c70",
+     "hash": "23ef5ce5224e266fe7f5249e3e5be0a9df3d4783661de930188aa64131676247"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p10:c71",
+     "hash": "df87d8fca2459258af8fc213006aa535d901abf363b2b180b81f908ef52d7982"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p10:c72",
+     "hash": "af088d63fd16128e19e71f84d9127f4ff6d3274a4fd96019bbf9807b5c1fc930"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p10:c73",
+     "hash": "9541d393c1c338106b06e932dac21dff04378f0df5d9e5a5769d305180de9271"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p11:c74",
+     "hash": "67b8c0cf0c4ec6c604da769bb89f4799df55a2fb71cbd9e6518942abd149d74a"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p11:c75",
+     "hash": "b7b1fdab812dca173280d33b60bb8f4e6f92ff42f4c4b03058453a9a56a8fddf"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p11:c76",
+     "hash": "8fc700e240d62092c50b3cdce70774e65d8afe91f1d7f1f945a313d852108e56"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p11:c77",
+     "hash": "5bffa12fd35c9caf964b7d66ef500470b021a9a1dfec2db2a776ff34a84b3158"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p11:c78",
+     "hash": "bec33fb949287b89edc4ce1144b7a4466b89d2b9e59d14049c783bc9b741efa4"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p11:c79",
+     "hash": "4945c587b88bb1c266cdbc73dd88ca0e2db5eb1b9175db6a03cfe0eb17532823"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p11:c80",
+     "hash": "ee9158cb9d6b58bb4459eb504fc150bb1f4bb87bbdcb4771d92d2475b950349e"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p12:c81",
+     "hash": "9db0346cfcf0641bdc700d270b3b045cf48f3d89afc1092f4d9789caca85d638"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p12:c82",
+     "hash": "c07e99191b77e74b860ea6f4d35f5fffc081ed436296a792f6d8e1dd0f0191fb"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p12:c83",
+     "hash": "82f2e83a91ef961240658f8dfca3def4519e1d747d6919c7315a71d2b9aa31ac"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_en:p12:c84",
+     "hash": "1f8eda5286e6dc2365783c5943ea9e1193a6502639e26ca6936ef3f7853cb174"
+    }
+   ]
+  },
+  "mpkv_recommendations_2026_mr": {
+   "file_sha256": "e369ea97948214f4bb413aa81826a7236d433b96bfc4271a8270375eacd38de5",
+   "chunks": 89,
+   "all": "cad6927ed961e31c1a5d50475b8d3435b230c70a61ce622245f3ff48a925f241",
+   "records": [
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p1:c0",
+     "hash": "5a72aeac6272168fbef28aa321da13dd369498bd9f4063929e51129bffe5db72"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p1:c1",
+     "hash": "ba7cd96740d08e3237c1301f12c0d576d8c4efdacb32cdb0d8126a5b010b1428"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p1:c2",
+     "hash": "3ec13b5cde3e43a94aa1c7efe71b35a8e634341b9e6f8962559b162c85e7ea0a"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p1:c3",
+     "hash": "a15f639a1eaf1bd8cd58abfd01a76cc63282a5e606ac09ba4ca0180928c34ee0"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p1:c4",
+     "hash": "3992cbc697ec11de22cb7f6e919b1f0b3cab1e7363c079170676136b8a46d2fa"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p1:c5",
+     "hash": "0599a59ed90333eeb2cf17ea481e46e4ec7119a212c6a97972f2fa737344b757"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p2:c6",
+     "hash": "d5c6cc25eeb3805445cf322a3db2d01d494351b0e1b40d94e0bfe69e744f0184"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p2:c7",
+     "hash": "387956c07d6eb0f9fba02f3e8b56a935b2eb79803cfa02850496f9c60541df9f"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p2:c8",
+     "hash": "3c467e34549b7e7ed2d13346ea237d58831b1a4fca8711203ebdf8423dbe7e40"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p2:c9",
+     "hash": "6375244b8e6b6f98e9ed97a3f04fb9453d9939a495aa8376de08678034aa89bb"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p2:c10",
+     "hash": "aa6b1fbd72dd0fca393104394a09f2bfd9ca00515ff3e64565cb16f565e2d01c"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p3:c11",
+     "hash": "40f35bf23087034af535b68a2270e463a76959a6770df37cf2d11415f740405e"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p3:c12",
+     "hash": "52d094fefdb000e2e3a6135cbfece602c893b4d71a17b328b61026e7df4dd1cf"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p3:c13",
+     "hash": "876a4e422821ef4f1fdeab9072f60c69effd53f632555afc83f813255979b9c2"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p3:c14",
+     "hash": "b1c376f1143b356783e844fa2b02f00a5951a2ac12f0136b14891dd55e7891f7"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p4:c15",
+     "hash": "1ae6b545af82eb2df5d3ea54503eb119871ef45065fcbeedbdc5ffdbc8aedead"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p4:c16",
+     "hash": "af4124af7434b1826341c1b139531fea6006c87380e70e213fa0f5fb5373454e"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p4:c17",
+     "hash": "8fa4e41de38b42675c789f7a418e2c630c5a3e6511c800c504ed29f0a5f168ab"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p4:c18",
+     "hash": "32b3842a4dcea225aaf65241fba99651f83a5c5c1ecaf21fd0f758c12ae36341"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p5:c19",
+     "hash": "5307f4ea88bfd11306fa87253ef6f93f35980b354fec863d69f78d5991087ec3"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p5:c20",
+     "hash": "ee54f0ba1bd1b19876206877220dacd628046b6c16115b11e9ecb43acf5880e3"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p5:c21",
+     "hash": "42171a991687734469a12eb40ce3b641c1568385ed60d73e2035baedfbf98630"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p5:c22",
+     "hash": "378b09b3c5df3ebf29a4ccc52e9385cc8b23e536de3ff2b5a9bc53f10093540f"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p5:c23",
+     "hash": "849fe649d8322601e1fa53749318a3350a2519777284978f883c8174724c271a"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p6:c24",
+     "hash": "6d223994d1c09d44fea01f5209e2582574cb358ab02940cffef2c60241908fa5"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p6:c25",
+     "hash": "10be7692090a2b8d7e80ef46450878edddd8a5ec4da1f8a4646618ed9ec9d300"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p6:c26",
+     "hash": "e6427ba8816ae98305ae45187d250c31959168c2e4f788eefa3e03bdd87a6c5d"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p6:c27",
+     "hash": "b61b505d8c123b5e88fb762232cfcbdcfca2dd9f54fbb85699b5abf75c97ab8d"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p7:c28",
+     "hash": "517ceefa13fb9a96778ca95e8b105b7bbe27e13134b46a2a9d3af3b23b303de6"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p7:c29",
+     "hash": "6d574a25d8618fab3ffb7ef6eb9d979415de79b7f7dc906ee7301a01dc73539f"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p7:c30",
+     "hash": "40de3e58850912c7e190339c4ad07f7f8b348da7430bd27018ef413385a35c7f"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p7:c31",
+     "hash": "72e90da4964e7dd2beb918cc1329d948ed6051ba5c0f67e72ca22c193f858fc4"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p7:c32",
+     "hash": "affdb2c1197c9475a9bff0388e57df648abb69c4cdc010f7470af5af888b5ff5"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p8:c33",
+     "hash": "eb933a6e76764a805d418da96aa05cf7b17cd1681a6b896cf251614d7de8804e"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p8:c34",
+     "hash": "73b17dce5177ac818a096c934f6e41dfffe98bb1377a64e16134c80561cacdce"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p8:c35",
+     "hash": "72710b5ffc55e8b60cb5699200cba695f9e2868bc7e066912b1c84e6873db763"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p8:c36",
+     "hash": "86671318ba9174ec097ea77ef94b8526a3447ddef13be18e49983e0001d1593d"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p8:c37",
+     "hash": "dbf32fb96e6be427aced3809883c357ebcae83ac03482c345a56a459bf2753fc"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p9:c38",
+     "hash": "64a05bdc00cd751c407b8204bcc9102b709569bc6cf0052de1c03b042868e85a"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p9:c39",
+     "hash": "54844a7b2549cb6ce618958f29d3a057ed6d5fbe055ef330885b36856f291098"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p9:c40",
+     "hash": "97a8741eb161d1d55765f2630a188f73a38d22940b50e4b4c603e25c41fb06bb"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p9:c41",
+     "hash": "15d3ce53a82209e9fd89371ee5a22fb90e4a1c6ab9eb00424cd1f271677a5b44"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p9:c42",
+     "hash": "482cbb0e1a67b1bb7dd879d7c40dcc19d426fc98b7282837d7bbd5d679d5fa4d"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p9:c43",
+     "hash": "13dc370e0ae4bae5dee883c7e2ba4a5dde0641842a3659702ee5509be68059fc"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p9:c44",
+     "hash": "7241743f2b3df4bd459400ab81b3d1d498683f9adc1209973bc54ad1ed4d3335"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p10:c45",
+     "hash": "e359498bf104c7eb283c1f109b0ebfdbe120fcf699928b73aa2f304a70203a1d"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p10:c46",
+     "hash": "17f46f466f7095e0c8a0f8afad397c979a0ad8f714f86d385580a0f5109ea711"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p10:c47",
+     "hash": "5b5d6a7fe2a95ed895f7e6885544d99109a14f5e4d4edc129c58cc8b759148e6"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p10:c48",
+     "hash": "8fdcf05af4155371f054733661c65d078f135dd2c14e3f874346cea6a812043b"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p10:c49",
+     "hash": "2844dd71c3937c023a386605ce42f549b23d88d3d153b529a2209708a90d893d"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p10:c50",
+     "hash": "434c3fab3b8da2fe630467e41cf978a0aaf42ff7b3bb5e4b0c9618d99f2c93d0"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p10:c51",
+     "hash": "c0f064a0d354e8a24ad757e6bb00c7d1c955226475c397ced4d4bb9be2c20241"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p11:c52",
+     "hash": "151ad68dc54f477dfe1a425f22d10d82c6aca097beade36bb15633b071e11144"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p11:c53",
+     "hash": "fb4b20335226d324c37e65af1e6b7e7ba2cee20290170629d3b42f50f85a7a2c"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p11:c54",
+     "hash": "60d8f8750a98db45cb325cf08fdf2f5c40ad9998d51e04fbfdf6bfe2730ffb1c"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p11:c55",
+     "hash": "a7b662dbbc5772d3cd305586ff7d61d69a0150ba105f87e3bdfa7009f1921d6a"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p12:c56",
+     "hash": "ef7f94c1748c1ab42724312b806a15c4af494a926a3a0caa3d8ca1fe6744b575"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p12:c57",
+     "hash": "953daab21d8c1fd99577f12053492ea1eb7a73070c8f59fc2765dc1cf74834fa"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p12:c58",
+     "hash": "ecc4622a2d7562b38df3eb35d007e657c08c2ddc43d9d8b11b9d36fa18e18f96"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p12:c59",
+     "hash": "a959bd6ef9aaf1304a030b81b0a28668370db57f5eed811381c763bf25b5f5e1"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p13:c60",
+     "hash": "868ef4c33269855d9423f154716e49255b736428e733c4df5511569c439c7cd0"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p13:c61",
+     "hash": "00bf381f396c0894a521bfb0a2a0fac9f54cf683ee954ebda980a64a32906708"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p14:c62",
+     "hash": "2e6d46f90811f471b70ef5840d562ff5da2936f8969d9e7142579a47e8a04d02"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p14:c63",
+     "hash": "7da1ea4d81572d91a98ae3a08b3f9a28ffd89ddf852cdd7fd5c5637418a3261c"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p14:c64",
+     "hash": "1396d0e4ceb1a406e61eb912d762496f50110e060f8c795be4bcafee230f9245"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p14:c65",
+     "hash": "59791b00f8c1be39c0bc2a4d093e7b5fb47caff264969e69f79ef4bb1fcf2041"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p14:c66",
+     "hash": "486bda08d79ceefc2554b0b10cf15256bfc4f3a0b70677bb5986109a5ff806fd"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p15:c67",
+     "hash": "3d030fb9c475e77d82da4ad2b045d0e532119c17a05a229fa85e561d782dd85c"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p15:c68",
+     "hash": "7800fd34cf4540396acc0ee34ca79d68b355e3a1305422a497f59cb9f5b289c1"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p15:c69",
+     "hash": "990784fe72883b94dc5f40922552c136e22b2f0289baa738ac1bd6ed30eaaff6"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p15:c70",
+     "hash": "b4ca759676a99eb42c0052e2e75ba63067ebba241981c679fb0ce477d37d5eee"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p15:c71",
+     "hash": "05c61f3ba47d996c8235427aa6d6791ae18dbf2a26e6beb44a01b3401dc0cc72"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p15:c72",
+     "hash": "d0bcc996d53de6825bf9ce1e355e13fa177624b7a728cf484e4e7edaf3aad69b"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p16:c73",
+     "hash": "cc1a88e8ae58645bcee5a6f613599aa9bfa5938b946fe00de4e140cf895f8fe2"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p16:c74",
+     "hash": "00ecfcc91250d861be75c73030eb48e212c0ae50f439cd8b5b7364cca44f856b"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p16:c75",
+     "hash": "d4fdbd1f5ebfdef05f2bf1bef3ec004d6318f807df1c92913caf5881e5d62295"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p16:c76",
+     "hash": "c4cf0605a886faa946b2173cc079e201ee573186aa4b379d4983c6100d15ed09"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p16:c77",
+     "hash": "498851e7a42122c5eeb9dfecf77269bc81e4efe9fd768e2ebe8dfe801f64f8f3"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p17:c78",
+     "hash": "7ec2d26ac17dbb1a698de9f6382b56c26b01e5aafc979319d127592ab80bf60d"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p17:c79",
+     "hash": "7955a3bbc2542914e5d80159320a0a10ff3edd38e13c35a1a3c4f6bbd99b21e7"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p17:c80",
+     "hash": "7133e23c256e3ff0e3f827bf935e48d3ec4a1d6fb60b6a66085487e40fe2553a"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p17:c81",
+     "hash": "36a08fd84b3ce915a158db58d2004374feb1b3dc5e2d32bc0733d6eab9ef52fb"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p17:c82",
+     "hash": "b7cb6aafe9389f302468c837e45fd7e7b7d84501ef11497b40fb220e4dce5c0f"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p18:c83",
+     "hash": "634f181369ef99b80c0c72b4959be9e1deb583cc6bd923c47b5a94b41549664b"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p18:c84",
+     "hash": "cad45c5ee06066bd01697c754caf29ea56a44f2c0ffe312c4b598de1e074ba51"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p18:c85",
+     "hash": "abefbcd84df7138028740910ec35f01e010966f5cfa69c10d9908b461db4f88d"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p18:c86",
+     "hash": "8b221ac3a081c49cf6a3140df2d95e73aa5327a65c95fb285c41f1b9eef4f7aa"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p18:c87",
+     "hash": "56387fa06da3c222f45bbf4e78fd1920cd190930e10faee2e9a2c82cc453d3c6"
+    },
+    {
+     "chunk_id": "mpkv_recommendations_2026_mr:p19:c88",
+     "hash": "6763118ca1e9cf53f308e651140cea083dcf908dfe8bcfc692f6501474ae375e"
+    }
+   ]
+  }
+ }
+}

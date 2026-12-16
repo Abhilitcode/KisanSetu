@@ -1,0 +1,21 @@
+{
+  "_about": "Staging corpus for the retrieval evaluation (owner-approved chunking, 2026-12-17). scripts/prepare_staging.py copies files into data/processed/staging/ (git-ignored); nothing here is read by the production build or the app. 'approved': the 13 owner-approved candidates, keyed by the path they will have under data/raw (their documents.json key) -> file under data/corpus_staging. 'experimental': documents for the separate Hindi experiment only, keyed by their experimental_documents.json key -> file under data/corpus_staging. Staging index 'raw' = every PDF in data/raw + approved. Staging index 'raw_hi' = the same + experimental (compared against 'raw').",
+  "approved": {
+    "mpkv/recommendations_2023/mpkv_recommendations_2023_en.pdf": "en/mpkv/2023-English_20230913025314.pdf",
+    "mpkv/recommendations_2024/mpkv_recommendations_2024_en.pdf": "en/mpkv/2024-English_20241017111319.pdf",
+    "mpkv/recommendations_2025/mpkv_recommendations_2025_en.pdf": "en/mpkv/2025-English_20250808061909.pdf",
+    "pdkv/recommendations_2023/pdkv_recommendations_2023_en.pdf": "en/pdkv/Recom-2023English.pdf",
+    "pdkv/recommendations_2025/pdkv_recommendations_2025_en.pdf": "en/pdkv/Recom-2025English.pdf",
+    "dbskkv/recommendations_2018/dbskkv_recommendations_2018_en.pdf": "en/dbskkv/Joint_Agresco-2018_English_Recomendations.pdf",
+    "ppqs/ipm_packages/cotton_ipm_package.pdf": "en/niphm/Cotton.pdf",
+    "ppqs/ipm_packages/rice_ipm_package.pdf": "en/niphm/Rice.pdf",
+    "ppqs/ipm_packages/chickpea_ipm_package.pdf": "en/niphm/Chickpea.pdf",
+    "ppqs/ipm_packages/groundnut_ipm_package.pdf": "en/niphm/Groundnut.pdf",
+    "ppqs/ipm_packages/brinjal_ipm_package.pdf": "en/niphm/Brinjal.pdf",
+    "icar/iimr/millets_gap_manual_en.pdf": "en/icar_iimr/GAP-English.pdf",
+    "icar/cicr/cotton_guide_north_zone_en.pdf": "en/icar_cicr/An-Illustrative-Guide-to-Cotton-Cultivation-in-the-North-Zone-of-India-12-03-2026-2.pdf"
+  },
+  "experimental": {
+    "hi/icar_iimr/Millets-hi-book.pdf": "hi/icar_iimr/Millets-hi-book.pdf"
+  }
+}

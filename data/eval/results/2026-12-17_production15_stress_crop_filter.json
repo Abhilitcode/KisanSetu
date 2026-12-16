@@ -1,0 +1,1098 @@
+{
+  "index_dir": "D:\\KisanSetu\\data\\processed\\index",
+  "queries_file": "data\\eval\\crop_stress_queries.json",
+  "chunk_count": 1790,
+  "index_built_at": "2026-12-16T21:46:44+00:00",
+  "keyword_weight": 0.4,
+  "crop_filter": true,
+  "results": {
+    "semantic": {
+      "mode": "semantic",
+      "per_query": [
+        {
+          "id": "s01",
+          "language": "en",
+          "topic": "rabi_sorghum_variety_irrigated",
+          "query": "Which rabi sorghum variety is recommended for irrigated deep soils in Maharashtra?",
+          "relevant_in_index": 1,
+          "first_relevant_rank": 1,
+          "top1_chunk": "mpkv_recommendations_2024_en:p1:c1",
+          "crops": [
+            "Sorghum"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "s02",
+          "language": "mr",
+          "topic": "rabi_sorghum_variety_irrigated",
+          "query": "बागायती भारी जमिनीसाठी रब्बी ज्वारीचा कोणता वाण शिफारशीत आहे?",
+          "relevant_in_index": 1,
+          "first_relevant_rank": 1,
+          "top1_chunk": "mpkv_recommendations_2024_en:p1:c1",
+          "crops": [
+            "Sorghum"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "s03",
+          "language": "en",
+          "topic": "cotton_high_density_spacing",
+          "query": "What spacing is recommended for high density planting of irrigated Bt cotton?",
+          "relevant_in_index": 1,
+          "first_relevant_rank": 1,
+          "top1_chunk": "mpkv_recommendations_2025_en:p1:c2",
+          "crops": [
+            "Cotton"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "s04",
+          "language": "hi",
+          "topic": "cotton_high_density_spacing",
+          "query": "सिंचित बीटी कपास की सघन रोपण पद्धति में पौधों की दूरी कितनी रखें?",
+          "relevant_in_index": 1,
+          "first_relevant_rank": 1,
+          "top1_chunk": "mpkv_recommendations_2025_en:p1:c2",
+          "crops": [
+            "Cotton"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "s05",
+          "language": "en",
+          "topic": "soybean_pod_blight_drone",
+          "query": "Drone spraying parameters for managing pod blight in soybean",
+          "relevant_in_index": 1,
+          "first_relevant_rank": 1,
+          "top1_chunk": "mpkv_recommendations_2024_en:p8:c53",
+          "crops": [
+            "Soybean"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "s06",
+          "language": "hi",
+          "topic": "soybean_pod_blight_drone",
+          "query": "सोयाबीन में फली झुलसा रोग के लिए ड्रोन से छिड़काव कैसे करें?",
+          "relevant_in_index": 1,
+          "first_relevant_rank": 2,
+          "top1_chunk": "mpkv_recommendations_2025_en:p7:c53",
+          "crops": [
+            "Soybean"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "s07",
+          "language": "mr",
+          "topic": "rice_false_smut",
+          "query": "भात पिकातील खोटी काजळी (फॉल्स स्मट) रोगाचे व्यवस्थापन कसे करावे?",
+          "relevant_in_index": 3,
+          "first_relevant_rank": 2,
+          "top1_chunk": "mpkv_recommendations_2026_mr:p10:c45",
+          "crops": [
+            "Rice"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "s08",
+          "language": "en",
+          "topic": "groundnut_preemergence_herbicide",
+          "query": "Which pre-emergence herbicide controls weeds in kharif groundnut?",
+          "relevant_in_index": 4,
+          "first_relevant_rank": 1,
+          "top1_chunk": "pdkv_recommendations_2025_en:p7:c17",
+          "crops": [
+            "Groundnut"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "s09",
+          "language": "hi",
+          "topic": "chickpea_seed_biopriming",
+          "query": "चने के बीज का राइजोबियम और पीएसबी से बीजोपचार कैसे करें?",
+          "relevant_in_index": 2,
+          "first_relevant_rank": 1,
+          "top1_chunk": "mpkv_recommendations_2023_en:p7:c46",
+          "crops": [
+            "Chickpea"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "s10",
+          "language": "mr",
+          "topic": "chickpea_seed_biopriming",
+          "query": "हरभरा बियाण्याला रायझोबियम आणि पीएसबीची बीजप्रक्रिया कशी करावी?",
+          "relevant_in_index": 2,
+          "first_relevant_rank": 3,
+          "top1_chunk": "mpkv_recommendations_2023_en:p8:c47",
+          "crops": [
+            "Chickpea"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "s11",
+          "language": "en",
+          "topic": "pigeonpea_soybean_intercrop",
+          "query": "What row ratio is recommended for intercropping pigeonpea with soybean?",
+          "relevant_in_index": 2,
+          "first_relevant_rank": 1,
+          "top1_chunk": "mpkv_recommendations_2026_en:p1:c4",
+          "crops": [
+            "Pigeonpea",
+            "Soybean"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "s12",
+          "language": "mr",
+          "topic": "pigeonpea_soybean_intercrop",
+          "query": "तूर आणि सोयाबीन आंतरपीक कोणत्या ओळ प्रमाणात घ्यावे?",
+          "relevant_in_index": 2,
+          "first_relevant_rank": 4,
+          "top1_chunk": "mpkv_recommendations_2026_mr:p1:c4",
+          "crops": [
+            "Pigeonpea",
+            "Soybean"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "s13",
+          "language": "en",
+          "topic": "cotton_greengram_soybean_intercrop",
+          "query": "Can green gram or soybean be grown as an intercrop in paired row Bt cotton?",
+          "relevant_in_index": 2,
+          "first_relevant_rank": 1,
+          "top1_chunk": "mpkv_recommendations_2024_en:p2:c6",
+          "crops": [
+            "Cotton",
+            "Green gram",
+            "Soybean"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "s14",
+          "language": "hi",
+          "topic": "cotton_greengram_soybean_intercrop",
+          "query": "बीटी कपास की जोड़ी पंक्ति में मूंग या सोयाबीन की अंतरफसल कैसे लें?",
+          "relevant_in_index": 2,
+          "first_relevant_rank": 1,
+          "top1_chunk": "mpkv_recommendations_2024_en:p2:c6",
+          "crops": [
+            "Cotton",
+            "Green gram",
+            "Soybean"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "s15",
+          "language": "mr",
+          "topic": "cotton_greengram_soybean_intercrop",
+          "query": "बीटी कापसाच्या जोड ओळीत मूग किंवा सोयाबीन आंतरपीक घेता येते का?",
+          "relevant_in_index": 2,
+          "first_relevant_rank": 1,
+          "top1_chunk": "mpkv_recommendations_2024_en:p2:c6",
+          "crops": [
+            "Cotton",
+            "Green gram",
+            "Soybean"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "s16",
+          "language": "en",
+          "topic": "whitefly_cotton_brinjal",
+          "query": "How to manage whitefly in cotton and brinjal?",
+          "relevant_in_index": 33,
+          "first_relevant_rank": 1,
+          "top1_chunk": "ppqs_cotton_ipm:p48:c126",
+          "crops": [
+            "Brinjal",
+            "Cotton"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "s17",
+          "language": "hi",
+          "topic": "whitefly_cotton_brinjal",
+          "query": "कपास और बैंगन में सफेद मक्खी का प्रबंधन कैसे करें?",
+          "relevant_in_index": 33,
+          "first_relevant_rank": 1,
+          "top1_chunk": "ppqs_cotton_ipm:p48:c126",
+          "crops": [
+            "Brinjal",
+            "Cotton"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "s18",
+          "language": "en",
+          "topic": "soybean_chickpea_system",
+          "query": "Is a soybean followed by chickpea cropping system recommended for soil health?",
+          "relevant_in_index": 1,
+          "first_relevant_rank": 2,
+          "top1_chunk": "mpkv_recommendations_2026_en:p1:c4",
+          "crops": [
+            "Chickpea",
+            "Soybean"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "s19",
+          "language": "mr",
+          "topic": "soybean_chickpea_system",
+          "query": "जमिनीच्या आरोग्यासाठी सोयाबीन-हरभरा पीक पद्धती शिफारशीत आहे का?",
+          "relevant_in_index": 1,
+          "first_relevant_rank": 2,
+          "top1_chunk": "mpkv_recommendations_2026_en:p1:c4",
+          "crops": [
+            "Chickpea",
+            "Soybean"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "s20",
+          "language": "en",
+          "topic": "yellow_sticky_traps",
+          "query": "How many yellow sticky traps per hectare should I use for whitefly in soybean?",
+          "relevant_in_index": 10,
+          "first_relevant_rank": 14,
+          "top1_chunk": "mpkv_recommendations_2024_en:p8:c50",
+          "crops": [
+            "Soybean"
+          ],
+          "relevant_excluded": 8
+        },
+        {
+          "id": "s21",
+          "language": "hi",
+          "topic": "yellow_sticky_traps",
+          "query": "सोयाबीन में सफेद मक्खी के लिए प्रति हेक्टेयर कितने पीले चिपचिपे ट्रैप लगाएं?",
+          "relevant_in_index": 10,
+          "first_relevant_rank": 8,
+          "top1_chunk": "mpkv_recommendations_2024_en:p8:c50",
+          "crops": [
+            "Soybean"
+          ],
+          "relevant_excluded": 8
+        },
+        {
+          "id": "s22",
+          "language": "en",
+          "topic": "bird_perches",
+          "query": "How many bird perches per hectare should I put up in my groundnut field?",
+          "relevant_in_index": 8,
+          "first_relevant_rank": null,
+          "top1_chunk": "mpkv_recommendations_2024_en:p8:c49",
+          "crops": [
+            "Groundnut"
+          ],
+          "relevant_excluded": 8
+        },
+        {
+          "id": "s23",
+          "language": "mr",
+          "topic": "bird_perches",
+          "query": "भुईमूग शेतात हेक्टरी किती पक्षी थांबे उभारावेत?",
+          "relevant_in_index": 8,
+          "first_relevant_rank": null,
+          "top1_chunk": "mpkv_recommendations_2026_mr:p2:c6",
+          "crops": [
+            "Groundnut"
+          ],
+          "relevant_excluded": 8
+        },
+        {
+          "id": "s24",
+          "language": "en",
+          "topic": "trichogramma_cards",
+          "query": "How many Trichogramma egg parasitoid cards should be released per hectare in soybean?",
+          "relevant_in_index": 29,
+          "first_relevant_rank": 43,
+          "top1_chunk": "ppqs_soybean_ipm:p28:c46",
+          "crops": [
+            "Soybean"
+          ],
+          "relevant_excluded": 28
+        },
+        {
+          "id": "s25",
+          "language": "en",
+          "topic": "sugarcane_sett_microbial_slurry",
+          "query": "Sugarcane sett treatment with a slurry of cow dung, jaggery and chana flour",
+          "relevant_in_index": 1,
+          "first_relevant_rank": 1,
+          "top1_chunk": "mpkv_recommendations_2024_en:p9:c58",
+          "crops": [
+            "Chickpea",
+            "Sugarcane"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "s26",
+          "language": "en",
+          "topic": "sorghum_rice_fallow",
+          "query": "Can sorghum be grown without tillage in rice fallows after the paddy harvest?",
+          "relevant_in_index": 7,
+          "first_relevant_rank": 1,
+          "top1_chunk": "iimr_millets_gap_manual_en:p54:c128",
+          "crops": [
+            "Rice",
+            "Sorghum"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "s27",
+          "language": "hi",
+          "topic": "sorghum_rice_fallow",
+          "query": "धान की कटाई के बाद बिना जुताई के ज्वार की खेती कैसे करें?",
+          "relevant_in_index": 7,
+          "first_relevant_rank": 13,
+          "top1_chunk": "pdkv_recommendations_2025_en:p7:c14",
+          "crops": [
+            "Rice",
+            "Sorghum"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "s28",
+          "language": "en",
+          "topic": "sugarcane_white_grub",
+          "query": "How to control white grub in sugarcane?",
+          "relevant_in_index": 3,
+          "first_relevant_rank": 1,
+          "top1_chunk": "mpkv_recommendations_2025_en:p4:c32",
+          "crops": [
+            "Sugarcane"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "s29",
+          "language": "hi",
+          "topic": "sugarcane_white_grub",
+          "query": "गन्ने में सफेद लट (व्हाइट ग्रब) का नियंत्रण कैसे करें?",
+          "relevant_in_index": 3,
+          "first_relevant_rank": 1,
+          "top1_chunk": "mpkv_recommendations_2025_en:p4:c32",
+          "crops": [
+            "Sugarcane"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "s30",
+          "language": "mr",
+          "topic": "sugarcane_white_grub",
+          "query": "उसातील हुमणी किडीचे नियंत्रण कसे करावे?",
+          "relevant_in_index": 3,
+          "first_relevant_rank": 2,
+          "top1_chunk": "dbskkv_recommendations_2018_en:p6:c43",
+          "crops": [
+            "Sugarcane"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "s31",
+          "language": "en",
+          "topic": "adsali_dry_leaf_stripping",
+          "query": "When should dry leaves be stripped in adsali sugarcane?",
+          "relevant_in_index": 2,
+          "first_relevant_rank": 1,
+          "top1_chunk": "mpkv_recommendations_2026_en:p1:c2",
+          "crops": [
+            "Sugarcane"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "s32",
+          "language": "mr",
+          "topic": "adsali_dry_leaf_stripping",
+          "query": "आडसाली उसाची वाळलेली पाने केव्हा काढावीत?",
+          "relevant_in_index": 2,
+          "first_relevant_rank": 1,
+          "top1_chunk": "mpkv_recommendations_2026_en:p1:c2",
+          "crops": [
+            "Sugarcane"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "s33",
+          "language": "hi",
+          "topic": "sugarcane_pokkah_boeng",
+          "query": "गन्ने में पोक्का बोइंग रोग का प्रबंधन कैसे करें?",
+          "relevant_in_index": 2,
+          "first_relevant_rank": 1,
+          "top1_chunk": "mpkv_recommendations_2026_en:p6:c45",
+          "crops": [
+            "Sugarcane"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "s34",
+          "language": "en",
+          "topic": "sugarcane_drone_spraying",
+          "query": "Drone spraying in sugarcane: which nozzle and height are recommended?",
+          "relevant_in_index": 1,
+          "first_relevant_rank": 1,
+          "top1_chunk": "mpkv_recommendations_2024_en:p11:c75",
+          "crops": [
+            "Sugarcane"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "s35",
+          "language": "en",
+          "topic": "groundnut_leaf_miner",
+          "query": "How to manage leaf miner in groundnut?",
+          "relevant_in_index": 19,
+          "first_relevant_rank": 1,
+          "top1_chunk": "ppqs_groundnut_ipm:p31:c52",
+          "crops": [
+            "Groundnut"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "s36",
+          "language": "hi",
+          "topic": "rice_stem_borer",
+          "query": "धान में तना छेदक कीट का प्रबंधन कैसे करें?",
+          "relevant_in_index": 20,
+          "first_relevant_rank": 1,
+          "top1_chunk": "ppqs_rice_ipm:p23:c38",
+          "crops": [
+            "Rice"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "s37",
+          "language": "mr",
+          "topic": "pink_bollworm_pheromone",
+          "query": "कपाशीवरील गुलाबी बोंडअळीसाठी कामगंध सापळे कसे वापरावेत?",
+          "relevant_in_index": 6,
+          "first_relevant_rank": 5,
+          "top1_chunk": "mpkv_recommendations_2026_mr:p9:c43",
+          "crops": [
+            "Cotton"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "s38",
+          "language": "hi",
+          "topic": "pearl_millet_downy_mildew",
+          "query": "बाजरा में मृदुरोमिल आसिता (डाउनी मिल्ड्यू) रोग का नियंत्रण कैसे करें?",
+          "relevant_in_index": 8,
+          "first_relevant_rank": 1,
+          "top1_chunk": "iimr_millets_gap_manual_en:p40:c86",
+          "crops": [
+            "Pearl millet"
+          ],
+          "relevant_excluded": 0
+        }
+      ],
+      "summary": {
+        "all": {
+          "n": 38,
+          "hit@1": 0.632,
+          "hit@3": 0.789,
+          "hit@5": 0.842,
+          "mrr@10": 0.721
+        },
+        "en": {
+          "n": 17,
+          "hit@1": 0.765,
+          "hit@3": 0.824,
+          "hit@5": 0.824,
+          "mrr@10": 0.794
+        },
+        "hi": {
+          "n": 11,
+          "hit@1": 0.727,
+          "hit@3": 0.818,
+          "hit@5": 0.818,
+          "mrr@10": 0.784
+        },
+        "mr": {
+          "n": 10,
+          "hit@1": 0.3,
+          "hit@3": 0.7,
+          "hit@5": 0.9,
+          "mrr@10": 0.528
+        }
+      }
+    },
+    "hybrid": {
+      "mode": "hybrid",
+      "per_query": [
+        {
+          "id": "s01",
+          "language": "en",
+          "topic": "rabi_sorghum_variety_irrigated",
+          "query": "Which rabi sorghum variety is recommended for irrigated deep soils in Maharashtra?",
+          "relevant_in_index": 1,
+          "first_relevant_rank": 1,
+          "top1_chunk": "mpkv_recommendations_2024_en:p1:c1",
+          "crops": [
+            "Sorghum"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "s02",
+          "language": "mr",
+          "topic": "rabi_sorghum_variety_irrigated",
+          "query": "बागायती भारी जमिनीसाठी रब्बी ज्वारीचा कोणता वाण शिफारशीत आहे?",
+          "relevant_in_index": 1,
+          "first_relevant_rank": 2,
+          "top1_chunk": "mpkv_recommendations_2026_mr:p18:c83",
+          "crops": [
+            "Sorghum"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "s03",
+          "language": "en",
+          "topic": "cotton_high_density_spacing",
+          "query": "What spacing is recommended for high density planting of irrigated Bt cotton?",
+          "relevant_in_index": 1,
+          "first_relevant_rank": 1,
+          "top1_chunk": "mpkv_recommendations_2025_en:p1:c2",
+          "crops": [
+            "Cotton"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "s04",
+          "language": "hi",
+          "topic": "cotton_high_density_spacing",
+          "query": "सिंचित बीटी कपास की सघन रोपण पद्धति में पौधों की दूरी कितनी रखें?",
+          "relevant_in_index": 1,
+          "first_relevant_rank": 1,
+          "top1_chunk": "mpkv_recommendations_2025_en:p1:c2",
+          "crops": [
+            "Cotton"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "s05",
+          "language": "en",
+          "topic": "soybean_pod_blight_drone",
+          "query": "Drone spraying parameters for managing pod blight in soybean",
+          "relevant_in_index": 1,
+          "first_relevant_rank": 1,
+          "top1_chunk": "mpkv_recommendations_2024_en:p8:c53",
+          "crops": [
+            "Soybean"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "s06",
+          "language": "hi",
+          "topic": "soybean_pod_blight_drone",
+          "query": "सोयाबीन में फली झुलसा रोग के लिए ड्रोन से छिड़काव कैसे करें?",
+          "relevant_in_index": 1,
+          "first_relevant_rank": 2,
+          "top1_chunk": "mpkv_recommendations_2025_en:p7:c53",
+          "crops": [
+            "Soybean"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "s07",
+          "language": "mr",
+          "topic": "rice_false_smut",
+          "query": "भात पिकातील खोटी काजळी (फॉल्स स्मट) रोगाचे व्यवस्थापन कसे करावे?",
+          "relevant_in_index": 3,
+          "first_relevant_rank": 4,
+          "top1_chunk": "mpkv_recommendations_2026_mr:p10:c45",
+          "crops": [
+            "Rice"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "s08",
+          "language": "en",
+          "topic": "groundnut_preemergence_herbicide",
+          "query": "Which pre-emergence herbicide controls weeds in kharif groundnut?",
+          "relevant_in_index": 4,
+          "first_relevant_rank": 1,
+          "top1_chunk": "pdkv_recommendations_2025_en:p7:c17",
+          "crops": [
+            "Groundnut"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "s09",
+          "language": "hi",
+          "topic": "chickpea_seed_biopriming",
+          "query": "चने के बीज का राइजोबियम और पीएसबी से बीजोपचार कैसे करें?",
+          "relevant_in_index": 2,
+          "first_relevant_rank": 1,
+          "top1_chunk": "mpkv_recommendations_2023_en:p7:c46",
+          "crops": [
+            "Chickpea"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "s10",
+          "language": "mr",
+          "topic": "chickpea_seed_biopriming",
+          "query": "हरभरा बियाण्याला रायझोबियम आणि पीएसबीची बीजप्रक्रिया कशी करावी?",
+          "relevant_in_index": 2,
+          "first_relevant_rank": 8,
+          "top1_chunk": "mpkv_recommendations_2026_mr:p16:c73",
+          "crops": [
+            "Chickpea"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "s11",
+          "language": "en",
+          "topic": "pigeonpea_soybean_intercrop",
+          "query": "What row ratio is recommended for intercropping pigeonpea with soybean?",
+          "relevant_in_index": 2,
+          "first_relevant_rank": 1,
+          "top1_chunk": "mpkv_recommendations_2023_en:p3:c11",
+          "crops": [
+            "Pigeonpea",
+            "Soybean"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "s12",
+          "language": "mr",
+          "topic": "pigeonpea_soybean_intercrop",
+          "query": "तूर आणि सोयाबीन आंतरपीक कोणत्या ओळ प्रमाणात घ्यावे?",
+          "relevant_in_index": 2,
+          "first_relevant_rank": 8,
+          "top1_chunk": "mpkv_recommendations_2026_mr:p1:c4",
+          "crops": [
+            "Pigeonpea",
+            "Soybean"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "s13",
+          "language": "en",
+          "topic": "cotton_greengram_soybean_intercrop",
+          "query": "Can green gram or soybean be grown as an intercrop in paired row Bt cotton?",
+          "relevant_in_index": 2,
+          "first_relevant_rank": 1,
+          "top1_chunk": "mpkv_recommendations_2024_en:p2:c6",
+          "crops": [
+            "Cotton",
+            "Green gram",
+            "Soybean"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "s14",
+          "language": "hi",
+          "topic": "cotton_greengram_soybean_intercrop",
+          "query": "बीटी कपास की जोड़ी पंक्ति में मूंग या सोयाबीन की अंतरफसल कैसे लें?",
+          "relevant_in_index": 2,
+          "first_relevant_rank": 1,
+          "top1_chunk": "mpkv_recommendations_2024_en:p2:c6",
+          "crops": [
+            "Cotton",
+            "Green gram",
+            "Soybean"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "s15",
+          "language": "mr",
+          "topic": "cotton_greengram_soybean_intercrop",
+          "query": "बीटी कापसाच्या जोड ओळीत मूग किंवा सोयाबीन आंतरपीक घेता येते का?",
+          "relevant_in_index": 2,
+          "first_relevant_rank": 2,
+          "top1_chunk": "mpkv_recommendations_2026_mr:p1:c4",
+          "crops": [
+            "Cotton",
+            "Green gram",
+            "Soybean"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "s16",
+          "language": "en",
+          "topic": "whitefly_cotton_brinjal",
+          "query": "How to manage whitefly in cotton and brinjal?",
+          "relevant_in_index": 33,
+          "first_relevant_rank": 2,
+          "top1_chunk": "mpkv_recommendations_2024_en:p1:c2",
+          "crops": [
+            "Brinjal",
+            "Cotton"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "s17",
+          "language": "hi",
+          "topic": "whitefly_cotton_brinjal",
+          "query": "कपास और बैंगन में सफेद मक्खी का प्रबंधन कैसे करें?",
+          "relevant_in_index": 33,
+          "first_relevant_rank": 1,
+          "top1_chunk": "ppqs_cotton_ipm:p48:c126",
+          "crops": [
+            "Brinjal",
+            "Cotton"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "s18",
+          "language": "en",
+          "topic": "soybean_chickpea_system",
+          "query": "Is a soybean followed by chickpea cropping system recommended for soil health?",
+          "relevant_in_index": 1,
+          "first_relevant_rank": 1,
+          "top1_chunk": "mpkv_recommendations_2024_en:p2:c8",
+          "crops": [
+            "Chickpea",
+            "Soybean"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "s19",
+          "language": "mr",
+          "topic": "soybean_chickpea_system",
+          "query": "जमिनीच्या आरोग्यासाठी सोयाबीन-हरभरा पीक पद्धती शिफारशीत आहे का?",
+          "relevant_in_index": 1,
+          "first_relevant_rank": 17,
+          "top1_chunk": "mpkv_recommendations_2026_mr:p2:c9",
+          "crops": [
+            "Chickpea",
+            "Soybean"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "s20",
+          "language": "en",
+          "topic": "yellow_sticky_traps",
+          "query": "How many yellow sticky traps per hectare should I use for whitefly in soybean?",
+          "relevant_in_index": 10,
+          "first_relevant_rank": 2,
+          "top1_chunk": "pdkv_recommendations_2023_en:p4:c6",
+          "crops": [
+            "Soybean"
+          ],
+          "relevant_excluded": 8
+        },
+        {
+          "id": "s21",
+          "language": "hi",
+          "topic": "yellow_sticky_traps",
+          "query": "सोयाबीन में सफेद मक्खी के लिए प्रति हेक्टेयर कितने पीले चिपचिपे ट्रैप लगाएं?",
+          "relevant_in_index": 10,
+          "first_relevant_rank": 8,
+          "top1_chunk": "mpkv_recommendations_2024_en:p8:c50",
+          "crops": [
+            "Soybean"
+          ],
+          "relevant_excluded": 8
+        },
+        {
+          "id": "s22",
+          "language": "en",
+          "topic": "bird_perches",
+          "query": "How many bird perches per hectare should I put up in my groundnut field?",
+          "relevant_in_index": 8,
+          "first_relevant_rank": null,
+          "top1_chunk": "ppqs_groundnut_ipm:p32:c56",
+          "crops": [
+            "Groundnut"
+          ],
+          "relevant_excluded": 8
+        },
+        {
+          "id": "s23",
+          "language": "mr",
+          "topic": "bird_perches",
+          "query": "भुईमूग शेतात हेक्टरी किती पक्षी थांबे उभारावेत?",
+          "relevant_in_index": 8,
+          "first_relevant_rank": null,
+          "top1_chunk": "mpkv_recommendations_2026_mr:p2:c9",
+          "crops": [
+            "Groundnut"
+          ],
+          "relevant_excluded": 8
+        },
+        {
+          "id": "s24",
+          "language": "en",
+          "topic": "trichogramma_cards",
+          "query": "How many Trichogramma egg parasitoid cards should be released per hectare in soybean?",
+          "relevant_in_index": 29,
+          "first_relevant_rank": 12,
+          "top1_chunk": "ppqs_soybean_ipm:p24:c35",
+          "crops": [
+            "Soybean"
+          ],
+          "relevant_excluded": 28
+        },
+        {
+          "id": "s25",
+          "language": "en",
+          "topic": "sugarcane_sett_microbial_slurry",
+          "query": "Sugarcane sett treatment with a slurry of cow dung, jaggery and chana flour",
+          "relevant_in_index": 1,
+          "first_relevant_rank": 1,
+          "top1_chunk": "mpkv_recommendations_2024_en:p9:c58",
+          "crops": [
+            "Chickpea",
+            "Sugarcane"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "s26",
+          "language": "en",
+          "topic": "sorghum_rice_fallow",
+          "query": "Can sorghum be grown without tillage in rice fallows after the paddy harvest?",
+          "relevant_in_index": 7,
+          "first_relevant_rank": 1,
+          "top1_chunk": "iimr_millets_gap_manual_en:p54:c128",
+          "crops": [
+            "Rice",
+            "Sorghum"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "s27",
+          "language": "hi",
+          "topic": "sorghum_rice_fallow",
+          "query": "धान की कटाई के बाद बिना जुताई के ज्वार की खेती कैसे करें?",
+          "relevant_in_index": 7,
+          "first_relevant_rank": 13,
+          "top1_chunk": "pdkv_recommendations_2025_en:p7:c14",
+          "crops": [
+            "Rice",
+            "Sorghum"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "s28",
+          "language": "en",
+          "topic": "sugarcane_white_grub",
+          "query": "How to control white grub in sugarcane?",
+          "relevant_in_index": 3,
+          "first_relevant_rank": 1,
+          "top1_chunk": "mpkv_recommendations_2025_en:p4:c32",
+          "crops": [
+            "Sugarcane"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "s29",
+          "language": "hi",
+          "topic": "sugarcane_white_grub",
+          "query": "गन्ने में सफेद लट (व्हाइट ग्रब) का नियंत्रण कैसे करें?",
+          "relevant_in_index": 3,
+          "first_relevant_rank": 1,
+          "top1_chunk": "mpkv_recommendations_2025_en:p4:c32",
+          "crops": [
+            "Sugarcane"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "s30",
+          "language": "mr",
+          "topic": "sugarcane_white_grub",
+          "query": "उसातील हुमणी किडीचे नियंत्रण कसे करावे?",
+          "relevant_in_index": 3,
+          "first_relevant_rank": 2,
+          "top1_chunk": "dbskkv_recommendations_2018_en:p6:c43",
+          "crops": [
+            "Sugarcane"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "s31",
+          "language": "en",
+          "topic": "adsali_dry_leaf_stripping",
+          "query": "When should dry leaves be stripped in adsali sugarcane?",
+          "relevant_in_index": 2,
+          "first_relevant_rank": 1,
+          "top1_chunk": "mpkv_recommendations_2026_en:p1:c2",
+          "crops": [
+            "Sugarcane"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "s32",
+          "language": "mr",
+          "topic": "adsali_dry_leaf_stripping",
+          "query": "आडसाली उसाची वाळलेली पाने केव्हा काढावीत?",
+          "relevant_in_index": 2,
+          "first_relevant_rank": 2,
+          "top1_chunk": "mpkv_recommendations_2026_mr:p4:c18",
+          "crops": [
+            "Sugarcane"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "s33",
+          "language": "hi",
+          "topic": "sugarcane_pokkah_boeng",
+          "query": "गन्ने में पोक्का बोइंग रोग का प्रबंधन कैसे करें?",
+          "relevant_in_index": 2,
+          "first_relevant_rank": 1,
+          "top1_chunk": "mpkv_recommendations_2026_en:p6:c45",
+          "crops": [
+            "Sugarcane"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "s34",
+          "language": "en",
+          "topic": "sugarcane_drone_spraying",
+          "query": "Drone spraying in sugarcane: which nozzle and height are recommended?",
+          "relevant_in_index": 1,
+          "first_relevant_rank": 1,
+          "top1_chunk": "mpkv_recommendations_2024_en:p11:c75",
+          "crops": [
+            "Sugarcane"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "s35",
+          "language": "en",
+          "topic": "groundnut_leaf_miner",
+          "query": "How to manage leaf miner in groundnut?",
+          "relevant_in_index": 19,
+          "first_relevant_rank": 1,
+          "top1_chunk": "ppqs_groundnut_ipm:p31:c52",
+          "crops": [
+            "Groundnut"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "s36",
+          "language": "hi",
+          "topic": "rice_stem_borer",
+          "query": "धान में तना छेदक कीट का प्रबंधन कैसे करें?",
+          "relevant_in_index": 20,
+          "first_relevant_rank": 1,
+          "top1_chunk": "ppqs_rice_ipm:p23:c38",
+          "crops": [
+            "Rice"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "s37",
+          "language": "mr",
+          "topic": "pink_bollworm_pheromone",
+          "query": "कपाशीवरील गुलाबी बोंडअळीसाठी कामगंध सापळे कसे वापरावेत?",
+          "relevant_in_index": 6,
+          "first_relevant_rank": 6,
+          "top1_chunk": "mpkv_recommendations_2026_mr:p7:c30",
+          "crops": [
+            "Cotton"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "s38",
+          "language": "hi",
+          "topic": "pearl_millet_downy_mildew",
+          "query": "बाजरा में मृदुरोमिल आसिता (डाउनी मिल्ड्यू) रोग का नियंत्रण कैसे करें?",
+          "relevant_in_index": 8,
+          "first_relevant_rank": 1,
+          "top1_chunk": "iimr_millets_gap_manual_en:p40:c86",
+          "crops": [
+            "Pearl millet"
+          ],
+          "relevant_excluded": 0
+        }
+      ],
+      "summary": {
+        "all": {
+          "n": 38,
+          "hit@1": 0.553,
+          "hit@3": 0.737,
+          "hit@5": 0.763,
+          "mrr@10": 0.666
+        },
+        "en": {
+          "n": 17,
+          "hit@1": 0.765,
+          "hit@3": 0.882,
+          "hit@5": 0.882,
+          "mrr@10": 0.824
+        },
+        "hi": {
+          "n": 11,
+          "hit@1": 0.727,
+          "hit@3": 0.818,
+          "hit@5": 0.818,
+          "mrr@10": 0.784
+        },
+        "mr": {
+          "n": 10,
+          "hit@1": 0.0,
+          "hit@3": 0.4,
+          "hit@5": 0.5,
+          "mrr@10": 0.267
+        }
+      }
+    }
+  }
+}

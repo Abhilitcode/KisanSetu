@@ -1,0 +1,71 @@
+{
+  "_about": "Documents that must never be indexed. scripts/build_index.py refuses to build (exit 1, index unchanged) if any PDF under data/raw matches an entry here, by SHA-256 of the file bytes (so renaming the file does not get around it) or by the registry doc_id it would be indexed under. status 'withdrawn' = was in the index and has been removed; 'held' = never indexed, waiting for reuse permission. Each entry records the evidence and where the file is kept. Remove an entry only when permission is established, and record that decision in PROJECT_HANDOFF.md.",
+  "documents": [
+    {
+      "sha256": "86beb3a251bf405a20915e4e3660fc33468f9f6e1fc0090106914c6d63cfaf4b",
+      "doc_ids": ["ppqs_tomato_ipm"],
+      "file_names": ["tomato_ipm_package.pdf", "Tomato-R.pdf"],
+      "title": "AESA based IPM package for Tomato",
+      "institution": "National Institute of Plant Health Management (NIPHM) and Directorate of Plant Protection, Quarantine & Storage (DPPQ&S)",
+      "source_url": "https://niphm.gov.in/IPMPackages/Tomato-R.pdf",
+      "status": "withdrawn",
+      "reason": "Restricted circulation notice.",
+      "evidence": {"page": 4, "text": "For internal circulation only. Not for sale."},
+      "decided": "2026-12-16",
+      "kept_at": "data/corpus_staging/en/niphm/Tomato-R.pdf",
+      "history": "Indexed as data/raw/ppqs/ipm_packages/tomato_ipm_package.pdf (166 passages) until 2026-12-16; withdrawn on the owner's approval. Pre-removal index backed up in data/processed/backups/2026-12-16_pre_tomato_removal/."
+    },
+    {
+      "sha256": "0c1bfe634185444da43ff217c9910eed6dd1a5a356437f81cd16c0668a672609",
+      "doc_ids": [],
+      "file_names": ["Sugarcane.pdf"],
+      "title": "AESA based IPM – Sugarcane",
+      "institution": "National Institute of Plant Health Management (NIPHM) and Directorate of Plant Protection, Quarantine & Storage (DPPQ&S)",
+      "source_url": "https://niphm.gov.in/IPMPackages/Sugarcane.pdf",
+      "status": "held",
+      "reason": "Restricted circulation notice.",
+      "evidence": {"page": 4, "text": "For internal circulation only. Not for sale."},
+      "decided": "2026-12-16",
+      "kept_at": "data/corpus_staging/en/niphm/Sugarcane.pdf"
+    },
+    {
+      "sha256": "c15f0e6c031315c5813b45d59daed225f53dd76f8b0bd6c7fbf0b9fbd08b49dc",
+      "doc_ids": [],
+      "file_names": ["Onion.pdf"],
+      "title": "AESA based IPM – Onion",
+      "institution": "National Institute of Plant Health Management (NIPHM) and Directorate of Plant Protection, Quarantine & Storage (DPPQ&S)",
+      "source_url": "https://niphm.gov.in/IPMPackages/Onion.pdf",
+      "status": "held",
+      "reason": "Restricted circulation notice.",
+      "evidence": {"page": 4, "text": "For internal circulation only. Not for sale."},
+      "decided": "2026-12-16",
+      "kept_at": "data/corpus_staging/en/niphm/Onion.pdf"
+    },
+    {
+      "sha256": "6bb5dfe8568f599df1ce52866c19b2ec2c6653b9168cf52329210997da08509f",
+      "doc_ids": [],
+      "file_names": ["Redgram.pdf"],
+      "title": "AESA based IPM – Redgram",
+      "institution": "National Institute of Plant Health Management (NIPHM) and Directorate of Plant Protection, Quarantine & Storage (DPPQ&S)",
+      "source_url": "https://niphm.gov.in/IPMPackages/Redgram.pdf",
+      "status": "held",
+      "reason": "Restricted circulation notice.",
+      "evidence": {"page": 4, "text": "For internal circulation only. Not for sale."},
+      "decided": "2026-12-16",
+      "kept_at": "data/corpus_staging/en/niphm/Redgram.pdf"
+    },
+    {
+      "sha256": "3d030296a548f2ba13294280bea643e183b67f12af7f2625be392091e6d863cc",
+      "doc_ids": [],
+      "file_names": ["Wheat.pdf"],
+      "title": "AESA based IPM – Wheat",
+      "institution": "National Institute of Plant Health Management (NIPHM) and Directorate of Plant Protection, Quarantine & Storage (DPPQ&S)",
+      "source_url": "https://niphm.gov.in/IPMPackages/Wheat.pdf",
+      "status": "held",
+      "reason": "Restricted circulation notice.",
+      "evidence": {"page": 3, "text": "For internal circulation only. Not for sale."},
+      "decided": "2026-12-16",
+      "kept_at": "data/corpus_staging/en/niphm/Wheat.pdf"
+    }
+  ]
+}

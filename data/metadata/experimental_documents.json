@@ -1,0 +1,24 @@
+{
+  "_about": "EXPERIMENTAL documents only. The production build never reads this file: scripts/build_index.py uses documents.json unless this file is passed explicitly with --registry, and it refuses to write such a build to the production index. Each entry is keyed by its path under data/corpus_staging and has the same fields as documents.json. These documents are evaluated only in the separate staging index data/processed/staging/index_hi (see staging_corpus.json) and are not part of the production corpus unless the owner approves it.",
+  "documents": {
+    "hi/icar_iimr/Millets-hi-book.pdf": {
+      "doc_id": "iimr_millets_book_hi",
+      "title": "नवीनतम श्री अन्न उत्पादन एवं प्रसंस्करण प्रौद्योगिकियां",
+      "institution": "ICAR-Indian Institute of Millets Research (ICAR-IIMR), Hyderabad",
+      "language": "hi",
+      "publication_year": 2025,
+      "source_url": "https://millets.res.in/pub/2025/Millets-hi-book.pdf",
+      "categories": null,
+      "crops": null,
+      "excluded_pages": {
+        "2": "Title page.",
+        "3": "ISBN, year, citation and publisher information.",
+        "4": "Acknowledgements.",
+        "5": "List of contributors.",
+        "6": "Contents page."
+      },
+      "metadata_source": "Title as given in the source manifest (the PDF's own title text extracts with missing letters); authors and year from the citation on PDF page 3 (Chapke R R, Mahesh Kumar and C Tara Satyavathi, 2025). Default chunking for the experiment.",
+      "extraction_note": "The extracted Hindi text has systematic errors (about 20% of words): missing parts of conjunct letters (e.g. ज्ार for ज्वार, श्ी for श्री) and doubled vowel signs (e.g. कोो). The original PDF reads correctly."
+    }
+  }
+}

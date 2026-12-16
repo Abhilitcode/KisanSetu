@@ -1,0 +1,1032 @@
+{
+  "_about": "Source metadata for each PDF under data/raw, keyed by its path relative to data/raw. Values were taken from the documents themselves (title pages and citation pages). Unknown values are null, never guessed. Optional per-document fields: 'chunking' selects a chunking strategy ('numbered_recommendations' = one chunk per numbered recommendation, within one page); 'section_headings' lists the document's section headings exactly as they appear in the extracted text (in garbled form for the Marathi PDF) and maps each to topic keys from config/settings.py CATEGORIES, or null where no topic clearly applies. The mapping is hand-written from the headings alone. 'recommendation_topics' overrides the section's topics for single recommendations (by number; null = no topic) where the content clearly does not match the heading. 'crops' lists the crops a whole document is about, taken from its title; null where a document covers many crops without a crop field. Fields added 2026-12-17 (see src/ingestion/chunking.py and document_loader.py): 'excluded_pages' (page number -> reason; front/back matter such as title, citation, preface, contents, lists of tables/figures, abbreviations, references; listed by hand per document, never removed automatically); 'ignored_text' (exact paragraph texts to drop, e.g. extraction junk); for numbered_recommendations: 'item_markers' ('dot' 12., 'paren' 12), 'none' 12 Text), 'numbering_restart_headings', 'inline_headings' (true = a listed heading is also recognised mid-paragraph directly before the next recommendation number), 'whole_pages' (table pages kept whole); for the 'chapters' strategy: 'chapters' (first_page, title exactly as printed, optional start_text, crops, categories) and 'subsection_headings' (heading -> topics). Topic decisions approved by the owner on 2026-12-17: variety-release sections ('Crop Improvement', 'Varieties released', 'Crop Varieties developed by the University :', 'Field Crops', 'Horticulture crops') -> crop_cultivation; IIMR GAP chapters get their crop and topics from their own subsection headings, grouped as in the manual's preface (agro-ecology and crop establishment -> crop_cultivation; manures and fertilizers -> fertilizer_nutrient; water and moisture management -> irrigation; weed, insect-pest and disease management -> pest_disease; harvest, yield, processing, exports, seed production -> no topic). Entries for documents not yet in data/raw are inert until the file is placed there.",
+  "documents": {
+    "mpkv/recommendations_2026/mpkv_recommendations_2026_en.pdf": {
+      "doc_id": "mpkv_recommendations_2026_en",
+      "title": "Research Recommendations Released during 2026 by Mahatma Phule Krishi Vidyapeeth, Rahuri",
+      "institution": "Mahatma Phule Krishi Vidyapeeth (MPKV), Rahuri",
+      "language": "en",
+      "publication_year": 2026,
+      "source_url": null,
+      "categories": null,
+      "chunking": "numbered_recommendations",
+      "recommendation_topics": {
+        "46": null
+      },
+      "crops": null,
+      "section_headings": {
+        "Natural Resource Management": null,
+        "Agronomy": [
+          "crop_cultivation"
+        ],
+        "Soil Science": [
+          "fertilizer_nutrient"
+        ],
+        "Interfaculty Department of Irrigation Water Management": [
+          "irrigation"
+        ],
+        "Horticulture": [
+          "crop_cultivation"
+        ],
+        "Animal Husbandry and Dairy Science": null,
+        "Basic Science": null,
+        "Plant Protection": [
+          "pest_disease"
+        ],
+        "Entomology": [
+          "pest_disease"
+        ],
+        "Plant Pathology": [
+          "pest_disease"
+        ],
+        "Agril. Engineering": null,
+        "Farm Machinery & Power": null,
+        "Agril. Process Engineering": null,
+        "Irrigation & Drainage Engineering": [
+          "irrigation"
+        ],
+        "Digital Agriculture": null,
+        "Digital Agriculture- 03 (02 Merge in NRM)": null,
+        "Social Sciences": null,
+        "Agricultural Extension Education": null,
+        "Agricultural Economics": null,
+        "Biotic and Abiotic Stress (2)": null
+      },
+      "metadata_source": "Title from page 1 heading; year from the title.",
+      "extraction_note": null
+    },
+    "mpkv/recommendations_2026/mpkv_recommendations_2026_mr.pdf": {
+      "doc_id": "mpkv_recommendations_2026_mr",
+      "title": "Research Recommendations 2026, Mahatma Phule Krishi Vidyapeeth (Marathi edition)",
+      "institution": "Mahatma Phule Krishi Vidyapeeth (MPKV), Rahuri",
+      "language": "mr",
+      "publication_year": 2026,
+      "source_url": null,
+      "categories": null,
+      "chunking": "numbered_recommendations",
+      "recommendation_topics": {
+        "46": null
+      },
+      "crops": null,
+      "section_headings": {
+        "नैिर्गिक िाधनिंपत्ती व्यिस्थापन": null,
+        "कृषिषिद्या": [
+          "crop_cultivation"
+        ],
+        "मृदषिज्ञान": [
+          "fertilizer_nutrient"
+        ],
+        "आंतरषिद्याशाखा जलससचन व्यिस्थापन": [
+          "irrigation"
+        ],
+        "उद्यानषिद्या": [
+          "crop_cultivation"
+        ],
+        "पशु ि ममस्य षिज्ञान": null,
+        "मुलभूत शास्त्रे, अन्नशास्त्र आषण जैि तंत्रज्ञान": null,
+        "जीिरसायनशास्त्र": null,
+        "अन्नशास्त्र आषण तंत्रज्ञान": null,
+        "पीक संरक्षण": [
+          "pest_disease"
+        ],
+        "कृषि कीटकशास्त्र": [
+          "pest_disease"
+        ],
+        "िनस्पती रोगशास्त्र आषण कृषि अनुजीिशास्त्र": [
+          "pest_disease"
+        ],
+        "कृषि अषभयांषत्रकी": null,
+        "कृषि यंत्रे ि शक्ती अषभयांषत्रकी": null,
+        "कृषि प्रषक्रया अषभयांषत्रकी": null,
+        "जलससचन ि षनचरा अषभयांषत्रकी": [
+          "irrigation"
+        ],
+        "मृद ि जलसंधारण अषभयांषत्रकी": null,
+        "षडजीटल शेती तंत्रज्ञान": null,
+        "सामाषजक शास्त्रे": null,
+        "कृषि षिस्तार षशक्षण": null,
+        "कृषि अथयशास्त्र": null,
+        "जैिीक ताण िहन करणारे स्त्रोत (२)": null
+      },
+      "metadata_source": "Marathi counterpart of the English edition; page 1 heading states the year 2026 (२०२६). Title given in English because the PDF text layer does not extract cleanly.",
+      "extraction_note": "The PDF uses legacy DV-Surekh fonts with an incorrect Unicode mapping, so some Devanagari characters in the extracted text are wrong."
+    },
+    "ppqs/ipm_packages/soybean_ipm_package.pdf": {
+      "doc_id": "ppqs_soybean_ipm",
+      "title": "Integrated Pest Management for Soyabean",
+      "crops": [
+        "Soybean"
+      ],
+      "institution": "Directorate of Plant Protection, Quarantine & Storage (DPPQ&S) and National Centre for Integrated Pest Management (NCIPM)",
+      "language": "en",
+      "publication_year": 2014,
+      "source_url": null,
+      "categories": [
+        "pest_disease"
+      ],
+      "metadata_source": "Title, year and institutions from the citation and title pages (PDF pages 3-4).",
+      "extraction_note": null,
+      "excluded_pages": {
+        "3": "Title page (title and author list).",
+        "4": "Copyright, citation and publisher information.",
+        "7": "Preface.",
+        "9": "Contents page."
+      }
+    },
+    "ppqs/ipm_packages/cotton_ipm_package.pdf": {
+      "doc_id": "ppqs_cotton_ipm",
+      "title": "Integrated Pest Management Package for Cotton",
+      "crops": [
+        "Cotton"
+      ],
+      "institution": "Directorate of Plant Protection, Quarantine & Storage (DPPQ&S) and National Centre for Integrated Pest Management (NCIPM)",
+      "language": "en",
+      "publication_year": 2014,
+      "source_url": "https://niphm.gov.in/IPMPackages/Cotton.pdf",
+      "categories": [
+        "pest_disease"
+      ],
+      "excluded_pages": {
+        "2": "Title page (title and author list).",
+        "3": "Copyright, citation and publisher information.",
+        "6": "Preface.",
+        "8": "Contents page.",
+        "9": "Contents page."
+      },
+      "metadata_source": "Title, year and institutions from the citation and publisher lines (PDF page 3).",
+      "extraction_note": null
+    },
+    "ppqs/ipm_packages/rice_ipm_package.pdf": {
+      "doc_id": "ppqs_rice_ipm",
+      "title": "Integrated Pest Management for Rice",
+      "crops": [
+        "Rice"
+      ],
+      "institution": "Directorate of Plant Protection, Quarantine & Storage (DPPQ&S) and National Centre for Integrated Pest Management (NCIPM)",
+      "language": "en",
+      "publication_year": 2014,
+      "source_url": "https://niphm.gov.in/IPMPackages/Rice.pdf",
+      "categories": [
+        "pest_disease"
+      ],
+      "excluded_pages": {
+        "2": "Title page (title and author list).",
+        "3": "Copyright, citation and publisher information.",
+        "6": "Preface.",
+        "8": "Contents page.",
+        "9": "Contents page."
+      },
+      "metadata_source": "Title, year and institutions from the citation and publisher lines (PDF page 3).",
+      "extraction_note": null
+    },
+    "ppqs/ipm_packages/chickpea_ipm_package.pdf": {
+      "doc_id": "ppqs_chickpea_ipm",
+      "title": "Integrated Pest Management for Chickpea",
+      "crops": [
+        "Chickpea"
+      ],
+      "institution": "Directorate of Plant Protection, Quarantine & Storage (DPPQ&S) and National Centre for Integrated Pest Management (NCIPM)",
+      "language": "en",
+      "publication_year": 2014,
+      "source_url": "https://niphm.gov.in/IPMPackages/Chickpea.pdf",
+      "categories": [
+        "pest_disease"
+      ],
+      "excluded_pages": {
+        "3": "Title page (title and author list).",
+        "4": "Copyright, citation and publisher information.",
+        "7": "Preface.",
+        "9": "Contents page.",
+        "10": "Contents page."
+      },
+      "metadata_source": "Title, year and institutions from the citation and publisher lines (PDF page 4).",
+      "extraction_note": null
+    },
+    "ppqs/ipm_packages/groundnut_ipm_package.pdf": {
+      "doc_id": "ppqs_groundnut_ipm",
+      "title": "Integrated Pest Management Package for Groundnut",
+      "crops": [
+        "Groundnut"
+      ],
+      "institution": "Directorate of Plant Protection, Quarantine & Storage (DPPQ&S) and National Centre for Integrated Pest Management (NCIPM)",
+      "language": "en",
+      "publication_year": 2014,
+      "source_url": "https://niphm.gov.in/IPMPackages/Groundnut.pdf",
+      "categories": [
+        "pest_disease"
+      ],
+      "excluded_pages": {
+        "3": "Title page (title and author list).",
+        "4": "Copyright, citation and publisher information.",
+        "7": "Preface.",
+        "9": "Contents page.",
+        "10": "Contents page."
+      },
+      "metadata_source": "Title, year and institutions from the citation and publisher lines (PDF page 4).",
+      "extraction_note": null
+    },
+    "ppqs/ipm_packages/brinjal_ipm_package.pdf": {
+      "doc_id": "niphm_brinjal_ipm",
+      "title": "AESA based IPM – Brinjal",
+      "crops": [
+        "Brinjal"
+      ],
+      "institution": "National Institute of Plant Health Management (NIPHM), Directorate of Plant Protection, Quarantine & Storage (DPPQ&S) and National Centre for Integrated Pest Management (NCIPM)",
+      "language": "en",
+      "publication_year": null,
+      "source_url": "https://niphm.gov.in/IPMPackages/Brinjal.pdf",
+      "categories": [
+        "pest_disease"
+      ],
+      "excluded_pages": {
+        "1": "Cover page (title and institution names).",
+        "2": "List of compilers and contributors.",
+        "6": "Contents page.",
+        "7": "Contents page (continued).",
+        "88": "Reference list (web addresses only)."
+      },
+      "metadata_source": "Title and institutions from the cover (PDF page 1) and the compilers' page (page 2). No publication year is printed.",
+      "extraction_note": null
+    },
+    "mpkv/recommendations_2023/mpkv_recommendations_2023_en.pdf": {
+      "doc_id": "mpkv_recommendations_2023_en",
+      "title": "Research Recommendations Released during 2023 by Mahatma Phule Krishi Vidyapeeth, Rahuri",
+      "institution": "Mahatma Phule Krishi Vidyapeeth (MPKV), Rahuri",
+      "language": "en",
+      "publication_year": 2023,
+      "source_url": "https://mpkv.ac.in/Uploads/Research/2023-English_20230913025314.pdf",
+      "categories": null,
+      "chunking": "numbered_recommendations",
+      "crops": null,
+      "section_headings": {
+        "Natural Resource Management": null,
+        "Agronomy": [
+          "crop_cultivation"
+        ],
+        "Soil Science": [
+          "fertilizer_nutrient"
+        ],
+        "Horticulture": [
+          "crop_cultivation"
+        ],
+        "Animal Science": null,
+        "Basic Sciences, Food Science and Biotechnology": null,
+        "Plant Protection": [
+          "pest_disease"
+        ],
+        "Agril. Entomology": [
+          "pest_disease"
+        ],
+        "Plant Pathology and Agri. Microbiology": [
+          "pest_disease"
+        ],
+        "Agril. Engineering": null,
+        "Agril. Process Engineering": null,
+        "Interfaculty Department of Irrigation Water Management": [
+          "irrigation"
+        ],
+        "Social Sciences": null,
+        "Agril. Economics": null,
+        "Statistics": null,
+        "Farm machinery and power engineering": null,
+        "Soil Water Conservation": null,
+        "Resistant Source for Biotic and Abiotic stress": null
+      },
+      "metadata_source": "Title from page 1 heading; year from the title. Headings verbatim as extracted (publisher typos kept); topics follow the 2026 edition's mapping (D24); 'Crop Improvement' (variety releases) -> crop_cultivation (owner decision 2026-12-17).",
+      "extraction_note": null
+    },
+    "mpkv/recommendations_2024/mpkv_recommendations_2024_en.pdf": {
+      "doc_id": "mpkv_recommendations_2024_en",
+      "title": "Research Recommendations Released during 2024 by Mahatma Phule Krishi Vidyapeeth, Rahuri",
+      "institution": "Mahatma Phule Krishi Vidyapeeth (MPKV), Rahuri",
+      "language": "en",
+      "publication_year": 2024,
+      "source_url": "https://mpkv.ac.in/Uploads/Research/2024-English_20241017111319.pdf",
+      "categories": null,
+      "chunking": "numbered_recommendations",
+      "crops": null,
+      "section_headings": {
+        "Crop Improvement": [
+          "crop_cultivation"
+        ],
+        "Natural Resource Management": null,
+        "Agronomy": [
+          "crop_cultivation"
+        ],
+        "Soil Science": [
+          "fertilizer_nutrient"
+        ],
+        "Interfaculty Department of Irrigation Water Management": [
+          "irrigation"
+        ],
+        "Horticulture": [
+          "crop_cultivation"
+        ],
+        "Animal Husbandary and Dairy Science": null,
+        "Basic Sciences, Food Science and Biotechnology": null,
+        "Plant protection": [
+          "pest_disease"
+        ],
+        "Entomology": [
+          "pest_disease"
+        ],
+        "Plant Pathologyand Microbiology": [
+          "pest_disease"
+        ],
+        "Agril. Engineering": null,
+        "Agril. Process Engineering": null,
+        "Soil and Water Conversation Engineering": null,
+        "Digital Agriculture": null,
+        "Agricultural Economics": null,
+        "Agril. Extension Edication": null,
+        "Agricultural Statistics": null
+      },
+      "metadata_source": "Title from page 1 heading; year from the title. Headings verbatim as extracted (publisher typos kept); topics follow the 2026 edition's mapping (D24); 'Crop Improvement' (variety releases) -> crop_cultivation (owner decision 2026-12-17).",
+      "extraction_note": null
+    },
+    "mpkv/recommendations_2025/mpkv_recommendations_2025_en.pdf": {
+      "doc_id": "mpkv_recommendations_2025_en",
+      "title": "Research Recommendations Released during 2025 by Mahatma Phule Krishi Vidyapeeth, Rahuri",
+      "institution": "Mahatma Phule Krishi Vidyapeeth (MPKV), Rahuri",
+      "language": "en",
+      "publication_year": 2025,
+      "source_url": "https://mpkv.ac.in/Uploads/Research/2025-English_20250808061909.pdf",
+      "categories": null,
+      "chunking": "numbered_recommendations",
+      "crops": null,
+      "section_headings": {
+        "Natural Resource Management": null,
+        "Agronomy": [
+          "crop_cultivation"
+        ],
+        "Soil Science": [
+          "fertilizer_nutrient"
+        ],
+        "Interfaculty Department of Irrigation Water Management": [
+          "irrigation"
+        ],
+        "Plant Physiology/Biotechnology/Biochemistry/ Food Science and Technology": null,
+        "Biochemistry": null,
+        "Biotechnology": null,
+        "Food Science and Technology": null,
+        "Plant protection": [
+          "pest_disease"
+        ],
+        "Entomology": [
+          "pest_disease"
+        ],
+        "Plant Pathology and Microbiology": [
+          "pest_disease"
+        ],
+        "Agril. Engineering": null,
+        "Farm Machinery & Power/ Farm Structure & Rural Electrification": null,
+        "Agril. Process Engineering": null,
+        "Irrigation & Drainage Engineering": [
+          "irrigation"
+        ],
+        "Digital Agriculture": null,
+        "Social Science": null,
+        "Agril. Extension Education": null,
+        "Agricultural Economics/Stastistics": null
+      },
+      "metadata_source": "Title from page 1 heading; year from the title. Headings verbatim as extracted (publisher typos kept); topics follow the 2026 edition's mapping (D24); 'Crop Improvement' (variety releases) -> crop_cultivation (owner decision 2026-12-17).",
+      "extraction_note": null
+    },
+    "pdkv/recommendations_2023/pdkv_recommendations_2023_en.pdf": {
+      "doc_id": "pdkv_recommendations_2023_en",
+      "title": "Research Accomplishments and Recommendations-2023 (Research Recommendations released during the year 2022-2023), Dr. Panjabrao Deshmukh Krishi Vidyapeeth, Akola",
+      "institution": "Dr. Panjabrao Deshmukh Krishi Vidyapeeth (PDKV), Akola",
+      "language": "en",
+      "publication_year": 2023,
+      "source_url": "https://www.pdkv.ac.in/Circulars/Recom-2023English.pdf",
+      "categories": null,
+      "chunking": "numbered_recommendations",
+      "crops": null,
+      "item_markers": [
+        "none"
+      ],
+      "whole_pages": [
+        1,
+        2,
+        3
+      ],
+      "numbering_restart_headings": [
+        "c) Research Recommendations-"
+      ],
+      "section_headings": {
+        "Field Crops": [
+          "crop_cultivation"
+        ],
+        "Horticulture crops": [
+          "crop_cultivation"
+        ],
+        "B) Released farm implements/machineries: Sr.": null,
+        "c) Research Recommendations-": null
+      },
+      "metadata_source": "Title and year from the page 1 heading. Pages 1-3 are the variety and implement tables, kept whole. 'B) Released farm implements/machineries: Sr.' is verbatim: 'Sr.' is the table's column header, joined by extraction. The recommendations have no subject headings, so they get no topic.",
+      "extraction_note": null
+    },
+    "pdkv/recommendations_2025/pdkv_recommendations_2025_en.pdf": {
+      "doc_id": "pdkv_recommendations_2025_en",
+      "title": "Research Recommendations 2024-25 (approved during the Joint Agresco-2025), Dr. Panjabrao Deshmukh Krishi Vidyapeeth, Akola",
+      "institution": "Dr. Panjabrao Deshmukh Krishi Vidyapeeth (PDKV), Akola",
+      "language": "en",
+      "publication_year": 2025,
+      "source_url": "https://www.pdkv.ac.in/Circulars/Recom-2025English.pdf",
+      "categories": null,
+      "chunking": "numbered_recommendations",
+      "crops": null,
+      "item_markers": [
+        "none"
+      ],
+      "whole_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "inline_headings": true,
+      "numbering_restart_headings": [
+        "3) Crop Production Technology Recommendations:"
+      ],
+      "section_headings": {
+        "1) Varieties released": [
+          "crop_cultivation"
+        ],
+        "2) Released Farm implements/machineries S.N. Released": null,
+        "3) Crop Production Technology Recommendations:": null,
+        "A Agricultural Botany": null,
+        "B Natural Resource Management": null,
+        "i Agronomy": [
+          "crop_cultivation"
+        ],
+        "ii Soil Science": [
+          "fertilizer_nutrient"
+        ],
+        "C Horticulture": [
+          "crop_cultivation"
+        ],
+        "i Fruit Science": [
+          "crop_cultivation"
+        ],
+        "ii Vegetable Science": [
+          "crop_cultivation"
+        ],
+        "iii Floriculture": [
+          "crop_cultivation"
+        ],
+        "iv Agroforestry": [
+          "crop_cultivation"
+        ],
+        "D Animal Husbandry & dairy Science.": null,
+        "E Plant Protection": [
+          "pest_disease"
+        ],
+        "i Plant Pathology": [
+          "pest_disease"
+        ],
+        "ii Entomology": [
+          "pest_disease"
+        ],
+        "F Agricultural Engineering & Technology": null,
+        "i Soil Water Conservation Engg.": null,
+        "ii Irrigation & Drainage Engg.": [
+          "irrigation"
+        ],
+        "iii Renewable Energy Engg.": null,
+        "iv Agril. Process Engg.": null,
+        "v Farm Structure Engg.": null,
+        "G Social Science": null,
+        "i Agricultural Extension Education": null,
+        "ii Agricultural Economics": null
+      },
+      "metadata_source": "Title and year from the page 1 heading. Pages 1-7 hold the variety and implement tables, kept whole; on page 7 the table ends at '3) Crop Production Technology Recommendations:', after which recommendations are split normally. Subject headings sit mid-paragraph before the next number (inline_headings). '2) Released Farm implements/machineries S.N. Released' is verbatim: 'S.N. Released' is the table header, joined by extraction. Topics follow the MPKV mapping (D24): Horticulture and its sub-sections -> crop_cultivation.",
+      "extraction_note": null
+    },
+    "dbskkv/recommendations_2018/dbskkv_recommendations_2018_en.pdf": {
+      "doc_id": "dbskkv_recommendations_2018_en",
+      "title": "Research Recommendations of 2018, Dr. Balasaheb Sawant Konkan Krishi Vidyapeeth, Dapoli",
+      "institution": "Dr. Balasaheb Sawant Konkan Krishi Vidyapeeth (DBSKKV), Dapoli",
+      "language": "en",
+      "publication_year": 2018,
+      "source_url": "https://www.dbskkv.org/pdfs/recommendations/Joint%20Agresco-2018%20English%20Recomendations.pdf",
+      "categories": null,
+      "chunking": "numbered_recommendations",
+      "crops": null,
+      "item_markers": [
+        "dot",
+        "paren"
+      ],
+      "whole_pages": [
+        1
+      ],
+      "numbering_restart_headings": [
+        "Soil fertility and plant nutrition-",
+        "Rainfed and dryland field crops-",
+        "Integrated Farming System-",
+        "Micronutrients-",
+        "B) Horticulture:",
+        "C) Animal and Fisheries Sciences :",
+        "Plant, Animal and Fish Biotecnology-",
+        "Agricultural Entomology-",
+        "F) Agricultural Engineering –",
+        "Farm Machinery and Power-",
+        "Agril. Economics-"
+      ],
+      "section_headings": {
+        "Crop Varieties developed by the University :": [
+          "crop_cultivation"
+        ],
+        "Farm Equipments / Implements released :": null,
+        "Recommendations based on crop production technologies:": null,
+        "A) Natural Resource Management:": null,
+        "Soil fertility and plant nutrition-": [
+          "fertilizer_nutrient"
+        ],
+        "Rainfed and dryland field crops-": [
+          "crop_cultivation"
+        ],
+        "Integrated Farming System-": null,
+        "Micronutrients-": [
+          "fertilizer_nutrient"
+        ],
+        "B) Horticulture:": [
+          "crop_cultivation"
+        ],
+        "C) Animal and Fisheries Sciences :": null,
+        "D) Basic Sciences, Biochemical & Biotechnology": null,
+        "Plant, Animal and Fish Biotecnology-": null,
+        "Food Science and Technology-": null,
+        "E) Plant protection": [
+          "pest_disease"
+        ],
+        "Plant pathology-": [
+          "pest_disease"
+        ],
+        "Agricultural Entomology-": [
+          "pest_disease"
+        ],
+        "F) Agricultural Engineering –": null,
+        "Soil and water conservation Engineering-": null,
+        "Farm Machinery and Power-": null,
+        "G) Social Sciences :": null,
+        "Agril. Economics-": null,
+        "Agril Processing Engineering-(Farm Structure and EOS)": null
+      },
+      "metadata_source": "Title and year from the page 1 heading. Page 1 (variety and implement lists) kept whole. Headings verbatim. Numbering restarts under the listed headings and continues under 'Food Science and Technology-' and 'Soil and water conservation Engineering-' (checked in the text).",
+      "extraction_note": null
+    },
+    "icar/cicr/cotton_guide_north_zone_en.pdf": {
+      "doc_id": "cicr_cotton_guide_north_zone",
+      "title": "An Illustrative Guide to Cotton Cultivation in the North Zone of India",
+      "institution": "ICAR-Central Institute for Cotton Research (ICAR-CICR), Nagpur",
+      "language": "en",
+      "publication_year": 2026,
+      "source_url": "https://cicr.org.in/wp-content/uploads/2026/05/An-Illustrative-Guide-to-Cotton-Cultivation-in-the-North-Zone-of-India-12-03-2026-2.pdf",
+      "categories": null,
+      "crops": [
+        "Cotton"
+      ],
+      "chunking": "chapters",
+      "chapters": [
+        {
+          "first_page": 8,
+          "title": "Introduction",
+          "categories": null
+        },
+        {
+          "first_page": 11,
+          "title": "Cultivar Selections for Better Cotton Productivity",
+          "categories": [
+            "crop_cultivation"
+          ]
+        },
+        {
+          "first_page": 13,
+          "title": "Arboreum (Desi) Cotton Cultivar for Species Diversification",
+          "categories": [
+            "crop_cultivation"
+          ]
+        },
+        {
+          "first_page": 15,
+          "title": "Hybrid Seed Production in Desi Cotton",
+          "categories": null
+        },
+        {
+          "first_page": 17,
+          "title": "Quality Seed Production in Cotton",
+          "categories": null
+        },
+        {
+          "first_page": 19,
+          "title": "Prominent Crop Rotations with Cotton",
+          "categories": [
+            "crop_cultivation"
+          ]
+        },
+        {
+          "first_page": 21,
+          "title": "Field Preparation",
+          "categories": [
+            "crop_cultivation"
+          ]
+        },
+        {
+          "first_page": 23,
+          "title": "Seed Treatment in Cotton Crop",
+          "categories": [
+            "crop_cultivation"
+          ]
+        },
+        {
+          "first_page": 25,
+          "title": "Sowing of Cotton Crop",
+          "categories": [
+            "crop_cultivation"
+          ]
+        },
+        {
+          "first_page": 31,
+          "title": "Gap Filling in Cotton Crops to Maintain the Optimum Plant Stand",
+          "categories": [
+            "crop_cultivation"
+          ]
+        },
+        {
+          "first_page": 33,
+          "title": "Nutrient Deficiency Symptoms in Cotton Plant",
+          "categories": [
+            "fertilizer_nutrient"
+          ]
+        },
+        {
+          "first_page": 35,
+          "title": "Nutrient Management in Cotton",
+          "categories": [
+            "fertilizer_nutrient"
+          ]
+        },
+        {
+          "first_page": 37,
+          "title": "Weeds Identification and Management",
+          "categories": [
+            "pest_disease"
+          ]
+        },
+        {
+          "first_page": 41,
+          "title": "Irrigation and Drainage",
+          "categories": [
+            "irrigation"
+          ]
+        },
+        {
+          "first_page": 45,
+          "title": "Canopy Management",
+          "categories": [
+            "crop_cultivation"
+          ]
+        },
+        {
+          "first_page": 49,
+          "title": "Physiological Disorders and Injuries in Cotton",
+          "categories": null
+        },
+        {
+          "first_page": 63,
+          "title": "Precautions Required During Handling and Spraying of Pesticide",
+          "categories": [
+            "pest_disease"
+          ]
+        },
+        {
+          "first_page": 65,
+          "title": "Identification of Sucking Pest and Their Economic Threshold Levels",
+          "categories": [
+            "pest_disease"
+          ]
+        },
+        {
+          "first_page": 77,
+          "title": "Monitoring Methods for Sucking Insect-pests in Cotton",
+          "categories": [
+            "pest_disease"
+          ]
+        },
+        {
+          "first_page": 79,
+          "title": "Identification of Bollworms and Their Economic Threshold Levels",
+          "categories": [
+            "pest_disease"
+          ]
+        },
+        {
+          "first_page": 87,
+          "title": "Monitoring Methods for Bollworm",
+          "categories": [
+            "pest_disease"
+          ]
+        },
+        {
+          "first_page": 89,
+          "title": "Management of Insect-pests of cotton",
+          "categories": [
+            "pest_disease"
+          ]
+        },
+        {
+          "first_page": 95,
+          "title": "Other Cotton Pests and Their Managements",
+          "categories": [
+            "pest_disease"
+          ]
+        },
+        {
+          "first_page": 105,
+          "title": "Natural Enemies Associated with Insect-Pests of Cotton",
+          "categories": [
+            "pest_disease"
+          ]
+        },
+        {
+          "first_page": 109,
+          "title": "Identification, Monitoring of Diseases and Their Disease Rating Scales",
+          "categories": [
+            "pest_disease"
+          ]
+        },
+        {
+          "first_page": 131,
+          "title": "Management of Viral Diseases in Cotton",
+          "categories": [
+            "pest_disease"
+          ]
+        },
+        {
+          "first_page": 132,
+          "title": "Integrated Disease management in Cotton",
+          "categories": [
+            "pest_disease"
+          ],
+          "start_text": "Integrated Disease management in Cotton"
+        },
+        {
+          "first_page": 133,
+          "title": "Defoliation and clean cotton picking",
+          "categories": null
+        },
+        {
+          "first_page": 135,
+          "title": "Cotton stalk management",
+          "categories": null
+        },
+        {
+          "first_page": 139,
+          "title": "Off season monitoring and management of insect pests",
+          "categories": [
+            "pest_disease"
+          ]
+        },
+        {
+          "first_page": 141,
+          "title": "Collateral and Off-Season Survival Hosts of Insect Pests of Cotton",
+          "categories": [
+            "pest_disease"
+          ]
+        },
+        {
+          "first_page": 145,
+          "title": "Annexure - I Window Based Management of Cotton Insect-Pest",
+          "categories": [
+            "pest_disease"
+          ]
+        },
+        {
+          "first_page": 148,
+          "title": "Annexure - II Window Based Management of Cotton Diseases",
+          "categories": [
+            "pest_disease"
+          ]
+        }
+      ],
+      "excluded_pages": {
+        "2": "Title page.",
+        "3": "Publisher, citation and reproduction notice.",
+        "4": "Preface (Deputy Director General).",
+        "5": "Preface (Assistant Director General).",
+        "6": "Preface (Director).",
+        "7": "Contents page.",
+        "150": "List of abbreviations."
+      },
+      "metadata_source": "Title, year and publisher from the citation page (PDF page 3). Chapters from the contents page (PDF page 7: 31 numbered chapters + 2 annexures); titles as printed on each chapter's first page, two-line titles joined with a space. Chapter topics hand-mapped from the titles: seed production, physiological disorders, picking and stalk management -> no topic; weeds -> pest_disease (crop protection, as in the IIMR manual's own grouping).",
+      "extraction_note": null
+    },
+    "icar/iimr/millets_gap_manual_en.pdf": {
+      "doc_id": "iimr_millets_gap_manual_en",
+      "title": "Good Agricultural Practices (GAP) Manual for Sustainable Millets Production in India",
+      "institution": "ICAR-Indian Institute of Millets Research (ICAR-IIMR), Hyderabad",
+      "language": "en",
+      "publication_year": 2025,
+      "source_url": "https://millets.res.in/pub/2026/GAP-English.pdf",
+      "categories": null,
+      "crops": null,
+      "chunking": "chapters",
+      "chapters": [
+        {
+          "first_page": 16,
+          "title": "CHAPTER 1: INTRODUCTION"
+        },
+        {
+          "first_page": 24,
+          "title": "CHAPTER 2: Pearl millet",
+          "crops": [
+            "Pearl millet"
+          ]
+        },
+        {
+          "first_page": 48,
+          "title": "CHAPTER 3. Sorghum",
+          "crops": [
+            "Sorghum"
+          ]
+        },
+        {
+          "first_page": 74,
+          "title": "CHAPTER 4: Finger millet",
+          "crops": [
+            "Finger millet"
+          ]
+        },
+        {
+          "first_page": 88,
+          "title": "CHAPTER 5: Foxtail millet",
+          "crops": [
+            "Foxtail millet"
+          ]
+        },
+        {
+          "first_page": 96,
+          "title": "CHAPTER 6: Little millet",
+          "crops": [
+            "Little millet"
+          ]
+        },
+        {
+          "first_page": 102,
+          "title": "CHAPTER 7: Proso millet",
+          "crops": [
+            "Proso millet"
+          ]
+        },
+        {
+          "first_page": 110,
+          "title": "CHAPTER 8: Kodo millet",
+          "crops": [
+            "Kodo millet"
+          ]
+        },
+        {
+          "first_page": 116,
+          "title": "CHAPTER 9: Barnyard millet",
+          "crops": [
+            "Barnyard millet"
+          ]
+        },
+        {
+          "first_page": 124,
+          "title": "CHAPTER 10: Browntop millet",
+          "crops": [
+            "Browntop millet"
+          ]
+        },
+        {
+          "first_page": 130,
+          "title": "CHAPTER 11: Fonio",
+          "crops": [
+            "Fonio"
+          ]
+        },
+        {
+          "first_page": 134,
+          "title": "CHAPTER 12: Teff",
+          "crops": [
+            "Teff"
+          ]
+        },
+        {
+          "first_page": 138,
+          "title": "CHAPTER 13: Job’s tear",
+          "crops": [
+            "Job’s tear"
+          ]
+        }
+      ],
+      "subsection_headings": {
+        "Climatic requirements": [
+          "crop_cultivation"
+        ],
+        "Soil": [
+          "crop_cultivation"
+        ],
+        "Land preparation": [
+          "crop_cultivation"
+        ],
+        "Varieties": [
+          "crop_cultivation"
+        ],
+        "Sowing windows": [
+          "crop_cultivation"
+        ],
+        "Seed rate and spacing": [
+          "crop_cultivation"
+        ],
+        "Seed rate, spacing and seed treatment": [
+          "crop_cultivation"
+        ],
+        "Nursery raising and transplanting": [
+          "crop_cultivation"
+        ],
+        "Seed treatment": [
+          "crop_cultivation"
+        ],
+        "Thinning and gap filling": [
+          "crop_cultivation"
+        ],
+        "Cropping systems": [
+          "crop_cultivation"
+        ],
+        "Manure and fertilizers": [
+          "fertilizer_nutrient"
+        ],
+        "Water management": [
+          "irrigation"
+        ],
+        "Water and moisture management": [
+          "irrigation"
+        ],
+        "Irrigation and water (moisture) management": [
+          "irrigation"
+        ],
+        "Moisture conservation / management": [
+          "irrigation"
+        ],
+        "Moisture management / conservation": [
+          "irrigation"
+        ],
+        "Water management and moisture conservation": [
+          "irrigation"
+        ],
+        "Irrigation management": [
+          "irrigation"
+        ],
+        "Moisture management": [
+          "irrigation"
+        ],
+        "Weed management": [
+          "pest_disease"
+        ],
+        "Insect pest management": [
+          "pest_disease"
+        ],
+        "Insect-pest management": [
+          "pest_disease"
+        ],
+        "Insect-Pest Management": [
+          "pest_disease"
+        ],
+        "Disease management": [
+          "pest_disease"
+        ],
+        "Harvesting": null,
+        "Harvesting and threshing": null,
+        "Yield": null,
+        "Processing": null,
+        "Exports": null,
+        "Seed production": null
+      },
+      "ignored_text": [
+        "bcvbvbcv"
+      ],
+      "excluded_pages": {
+        "2": "Title page.",
+        "3": "Citation, copyright and publisher information.",
+        "6": "Preface.",
+        "8": "List of abbreviations.",
+        "9": "List of abbreviations (continued).",
+        "10": "List of tables.",
+        "11": "List of figures.",
+        "12": "List of figures (continued).",
+        "14": "Contents page.",
+        "144": "References.",
+        "145": "References (continued).",
+        "146": "References (continued)."
+      },
+      "metadata_source": "Title, year and publisher from the citation page (PDF page 3). 13 chapters from the contents page (PDF page 14): an introduction and 12 crop chapters; titles as printed on each chapter's first page (scientific-name line not included). Subsection headings verbatim (all spelling variants found); topics follow the manual's own chapter structure in its preface (PDF page 6). 'bcvbvbcv' is extraction junk at the top of 11 pages (ignored_text).",
+      "extraction_note": null
+    }
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "_about": "EXPERIMENTAL, staging only: the Hindi millets book with per-chapter crop tags, for the crop-filter experiment (PROJECT_HANDOFF.md §23). Same as experimental_documents.json except 'chunking': 'chapters' and 'chapters'. Built only into data/processed/staging/index_hi_crops. Not part of production.",
+  "documents": {
+    "hi/icar_iimr/Millets-hi-book.pdf": {
+      "doc_id": "iimr_millets_book_hi",
+      "title": "नवीनतम श्री अन्न उत्पादन एवं प्रसंस्करण प्रौद्योगिकियां",
+      "institution": "ICAR-Indian Institute of Millets Research (ICAR-IIMR), Hyderabad",
+      "language": "hi",
+      "publication_year": 2025,
+      "source_url": "https://millets.res.in/pub/2025/Millets-hi-book.pdf",
+      "categories": null,
+      "crops": null,
+      "excluded_pages": {
+        "2": "Title page.",
+        "3": "ISBN, year, citation and publisher information.",
+        "4": "Acknowledgements.",
+        "5": "List of contributors.",
+        "6": "Contents page."
+      },
+      "metadata_source": "Title as given in the source manifest (the PDF's own title text extracts with missing letters); authors and year from the citation on PDF page 3 (Chapke R R, Mahesh Kumar and C Tara Satyavathi, 2025). Default chunking for the experiment. CROP-TAG EXPERIMENT (2026-12-17): chapters from the contents page (PDF p6; physical page = printed page + 7); one crop per crop chapter, none for the two processing chapters.",
+      "extraction_note": "The extracted Hindi text has systematic errors (about 20% of words): missing parts of conjunct letters (e.g. ज्ार for ज्वार, श्ी for श्री) and doubled vowel signs (e.g. कोो). The original PDF reads correctly.",
+      "chunking": "chapters",
+      "chapters": [
+        {
+          "first_page": 8,
+          "title": "1. बाजरा (पर्ल मिलेट)",
+          "crops": [
+            "Pearl millet"
+          ]
+        },
+        {
+          "first_page": 16,
+          "title": "2. वर्षाकालीन (खरीफ) ज्ार (सोोरघम)",
+          "crops": [
+            "Sorghum"
+          ]
+        },
+        {
+          "first_page": 24,
+          "title": "3. वर्षा परवर्ती (रबी) ज्ार (सोोरघम)",
+          "crops": [
+            "Sorghum"
+          ]
+        },
+        {
+          "first_page": 32,
+          "title": "4. चारा ज्ार (फोोरेज सोोरगम)",
+          "crops": [
+            "Sorghum"
+          ]
+        },
+        {
+          "first_page": 40,
+          "title": "5. मीठी ज्ार (स्वीट सोोरगम)",
+          "crops": [
+            "Sorghum"
+          ]
+        },
+        {
+          "first_page": 44,
+          "title": "6. बिना जुताई धान-पड़ती में ज्ार",
+          "crops": [
+            "Sorghum"
+          ]
+        },
+        {
+          "first_page": 48,
+          "title": "7. रागी (फिंगर  मिलेट)",
+          "crops": [
+            "Finger millet"
+          ]
+        },
+        {
+          "first_page": 56,
+          "title": "8. कंगनी (फाॅक्सटेल मिलेट)",
+          "crops": [
+            "Foxtail millet"
+          ]
+        },
+        {
+          "first_page": 62,
+          "title": "9. कुटकी (लिटिल मिलेट)",
+          "crops": [
+            "Little millet"
+          ]
+        },
+        {
+          "first_page": 66,
+          "title": "10. चेना (प्रोोसोो मिलेट)",
+          "crops": [
+            "Proso millet"
+          ]
+        },
+        {
+          "first_page": 70,
+          "title": "11. कोोदोो (कोोदोो मिलेट)",
+          "crops": [
+            "Kodo millet"
+          ]
+        },
+        {
+          "first_page": 74,
+          "title": "12. सावां (बार्नयार्ड मिलेट)",
+          "crops": [
+            "Barnyard millet"
+          ]
+        },
+        {
+          "first_page": 78,
+          "title": "13. छोोटी कंगनी (ब्ॉउन टॉप मिलेट)",
+          "crops": [
+            "Browntop millet"
+          ]
+        },
+        {
+          "first_page": 80,
+          "title": "14. श्ी अन्न हेतु प्राथमिक प्रसंस्करण प्रौद्योगिकी"
+        },
+        {
+          "first_page": 86,
+          "title": "15. श्ी अन्न का द्वितीयक प्रसंस्करण"
+        }
+      ]
+    }
+  }
+}

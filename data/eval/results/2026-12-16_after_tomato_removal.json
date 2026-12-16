@@ -1,0 +1,492 @@
+{
+  "index_dir": "D:\\KisanSetu\\data\\processed\\index",
+  "chunk_count": 274,
+  "index_built_at": "2026-12-16T16:47:33+00:00",
+  "keyword_weight": 0.4,
+  "results": {
+    "semantic": {
+      "mode": "semantic",
+      "per_query": [
+        {
+          "id": "en03",
+          "language": "en",
+          "topic": "soybean_girdle_beetle",
+          "query": "Girdle beetle control in soybean",
+          "relevant_in_index": 8,
+          "first_relevant_rank": 1,
+          "top1_chunk": "ppqs_soybean_ipm:p28:c53"
+        },
+        {
+          "id": "en04",
+          "language": "en",
+          "topic": "soybean_rust",
+          "query": "Which fungicide should I spray for soybean rust?",
+          "relevant_in_index": 4,
+          "first_relevant_rank": 1,
+          "top1_chunk": "ppqs_soybean_ipm:p26:c47"
+        },
+        {
+          "id": "en05",
+          "language": "en",
+          "topic": "soybean_yellow_mosaic",
+          "query": "How to prevent yellow mosaic virus in soybean?",
+          "relevant_in_index": 4,
+          "first_relevant_rank": 4,
+          "top1_chunk": "ppqs_soybean_ipm:p22:c36"
+        },
+        {
+          "id": "en06",
+          "language": "en",
+          "topic": "soybean_stem_fly",
+          "query": "Stem fly is killing my soybean seedlings, what should I do?",
+          "relevant_in_index": 5,
+          "first_relevant_rank": 1,
+          "top1_chunk": "ppqs_soybean_ipm:p29:c58"
+        },
+        {
+          "id": "en07",
+          "language": "en",
+          "topic": "soybean_pheromone_traps",
+          "query": "How many pheromone traps per hectare in soybean?",
+          "relevant_in_index": 7,
+          "first_relevant_rank": 2,
+          "top1_chunk": "ppqs_soybean_ipm:p28:c53"
+        },
+        {
+          "id": "en08",
+          "language": "en",
+          "topic": "sugarcane_weed_control",
+          "query": "Herbicide for weed control in sugarcane after planting",
+          "relevant_in_index": 2,
+          "first_relevant_rank": 1,
+          "top1_chunk": "mpkv_recommendations_2026_en:p1:c1"
+        },
+        {
+          "id": "en09",
+          "language": "en",
+          "topic": "sesame_fertilizer",
+          "query": "Fertilizer dose for kharif sesame",
+          "relevant_in_index": 2,
+          "first_relevant_rank": 1,
+          "top1_chunk": "mpkv_recommendations_2026_en:p2:c7"
+        },
+        {
+          "id": "en10",
+          "language": "en",
+          "topic": "okra_sucking_pests_borer",
+          "query": "Spray schedule for aphids and fruit borer on okra",
+          "relevant_in_index": 2,
+          "first_relevant_rank": 1,
+          "top1_chunk": "mpkv_recommendations_2026_en:p5:c32"
+        },
+        {
+          "id": "en11",
+          "language": "en",
+          "topic": "chickpea_pod_borer",
+          "query": "Drone spraying to control pod borer in chickpea",
+          "relevant_in_index": 8,
+          "first_relevant_rank": 1,
+          "top1_chunk": "mpkv_recommendations_2026_en:p9:c66"
+        },
+        {
+          "id": "en12",
+          "language": "en",
+          "topic": "garlic_water_requirement",
+          "query": "Water requirement of garlic crop",
+          "relevant_in_index": 2,
+          "first_relevant_rank": 1,
+          "top1_chunk": "mpkv_recommendations_2026_en:p7:c54"
+        },
+        {
+          "id": "en13",
+          "language": "en",
+          "topic": "wheat_powdery_mildew",
+          "query": "Powdery mildew disease in wheat treatment",
+          "relevant_in_index": 4,
+          "first_relevant_rank": 1,
+          "top1_chunk": "mpkv_recommendations_2026_en:p6:c42"
+        },
+        {
+          "id": "en14",
+          "language": "en",
+          "topic": "banana_pseudostem_compost",
+          "query": "How to make compost from banana stems after harvest?",
+          "relevant_in_index": 2,
+          "first_relevant_rank": 1,
+          "top1_chunk": "mpkv_recommendations_2026_en:p3:c17"
+        },
+        {
+          "id": "en15",
+          "language": "en",
+          "topic": "fig_high_density_planting",
+          "query": "Spacing for high density planting of fig",
+          "relevant_in_index": 2,
+          "first_relevant_rank": 1,
+          "top1_chunk": "mpkv_recommendations_2026_en:p4:c22"
+        },
+        {
+          "id": "hi01",
+          "language": "hi",
+          "topic": "soybean_stem_fly",
+          "query": "सोयाबीन में तना मक्खी का नियंत्रण कैसे करें?",
+          "relevant_in_index": 5,
+          "first_relevant_rank": 2,
+          "top1_chunk": "ppqs_soybean_ipm:p23:c40"
+        },
+        {
+          "id": "hi03",
+          "language": "hi",
+          "topic": "soybean_rust",
+          "query": "सोयाबीन में गेरुआ रोग के लिए कौन सी दवा छिड़कें?",
+          "relevant_in_index": 4,
+          "first_relevant_rank": 1,
+          "top1_chunk": "ppqs_soybean_ipm:p26:c47"
+        },
+        {
+          "id": "hi05",
+          "language": "hi",
+          "topic": "sugarcane_weed_control",
+          "query": "गन्ने में खरपतवार नियंत्रण के लिए कौन सा खरपतवारनाशी डालें?",
+          "relevant_in_index": 2,
+          "first_relevant_rank": 1,
+          "top1_chunk": "mpkv_recommendations_2026_en:p1:c1"
+        },
+        {
+          "id": "hi06",
+          "language": "hi",
+          "topic": "chickpea_pod_borer",
+          "query": "चने में फली छेदक के लिए ड्रोन से छिड़काव",
+          "relevant_in_index": 8,
+          "first_relevant_rank": 1,
+          "top1_chunk": "mpkv_recommendations_2026_en:p10:c67"
+        },
+        {
+          "id": "mr01",
+          "language": "mr",
+          "topic": "sugarcane_weed_control",
+          "query": "ऊसातील तण नियंत्रणासाठी कोणते तणनाशक वापरावे?",
+          "relevant_in_index": 2,
+          "first_relevant_rank": 11,
+          "top1_chunk": "mpkv_recommendations_2026_mr:p10:c46"
+        },
+        {
+          "id": "mr02",
+          "language": "mr",
+          "topic": "soybean_stem_fly",
+          "query": "सोयाबीनवरील खोडमाशीचे नियंत्रण कसे करावे?",
+          "relevant_in_index": 5,
+          "first_relevant_rank": 4,
+          "top1_chunk": "ppqs_soybean_ipm:p22:c37"
+        },
+        {
+          "id": "mr04",
+          "language": "mr",
+          "topic": "okra_sucking_pests_borer",
+          "query": "भेंडीवरील मावा, तुडतुडे आणि फळ पोखरणारी अळी यांचे नियंत्रण",
+          "relevant_in_index": 2,
+          "first_relevant_rank": 3,
+          "top1_chunk": "ppqs_soybean_ipm:p23:c40"
+        },
+        {
+          "id": "mr05",
+          "language": "mr",
+          "topic": "banana_pseudostem_compost",
+          "query": "केळीच्या खोडापासून कंपोस्ट खत कसे तयार करावे?",
+          "relevant_in_index": 2,
+          "first_relevant_rank": 1,
+          "top1_chunk": "mpkv_recommendations_2026_mr:p5:c19"
+        },
+        {
+          "id": "mr06",
+          "language": "mr",
+          "topic": "wheat_powdery_mildew",
+          "query": "गव्हावरील भुरी रोगाचे नियंत्रण",
+          "relevant_in_index": 4,
+          "first_relevant_rank": 1,
+          "top1_chunk": "mpkv_recommendations_2026_mr:p10:c49"
+        },
+        {
+          "id": "mr07",
+          "language": "mr",
+          "topic": "chickpea_pod_borer",
+          "query": "हरभऱ्यावरील घाटेअळीचे नियंत्रण कसे करावे?",
+          "relevant_in_index": 8,
+          "first_relevant_rank": 2,
+          "top1_chunk": "mpkv_recommendations_2026_mr:p9:c43"
+        }
+      ],
+      "summary": {
+        "all": {
+          "n": 23,
+          "hit@1": 0.696,
+          "hit@3": 0.87,
+          "hit@5": 0.957,
+          "mrr@10": 0.797
+        },
+        "en": {
+          "n": 13,
+          "hit@1": 0.846,
+          "hit@3": 0.923,
+          "hit@5": 1.0,
+          "mrr@10": 0.904
+        },
+        "hi": {
+          "n": 4,
+          "hit@1": 0.75,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "mrr@10": 0.875
+        },
+        "mr": {
+          "n": 6,
+          "hit@1": 0.333,
+          "hit@3": 0.667,
+          "hit@5": 0.833,
+          "mrr@10": 0.514
+        }
+      }
+    },
+    "hybrid": {
+      "mode": "hybrid",
+      "per_query": [
+        {
+          "id": "en03",
+          "language": "en",
+          "topic": "soybean_girdle_beetle",
+          "query": "Girdle beetle control in soybean",
+          "relevant_in_index": 8,
+          "first_relevant_rank": 1,
+          "top1_chunk": "ppqs_soybean_ipm:p27:c51"
+        },
+        {
+          "id": "en04",
+          "language": "en",
+          "topic": "soybean_rust",
+          "query": "Which fungicide should I spray for soybean rust?",
+          "relevant_in_index": 4,
+          "first_relevant_rank": 1,
+          "top1_chunk": "ppqs_soybean_ipm:p26:c47"
+        },
+        {
+          "id": "en05",
+          "language": "en",
+          "topic": "soybean_yellow_mosaic",
+          "query": "How to prevent yellow mosaic virus in soybean?",
+          "relevant_in_index": 4,
+          "first_relevant_rank": 2,
+          "top1_chunk": "ppqs_soybean_ipm:p51:c99"
+        },
+        {
+          "id": "en06",
+          "language": "en",
+          "topic": "soybean_stem_fly",
+          "query": "Stem fly is killing my soybean seedlings, what should I do?",
+          "relevant_in_index": 5,
+          "first_relevant_rank": 1,
+          "top1_chunk": "ppqs_soybean_ipm:p29:c58"
+        },
+        {
+          "id": "en07",
+          "language": "en",
+          "topic": "soybean_pheromone_traps",
+          "query": "How many pheromone traps per hectare in soybean?",
+          "relevant_in_index": 7,
+          "first_relevant_rank": 1,
+          "top1_chunk": "ppqs_soybean_ipm:p16:c23"
+        },
+        {
+          "id": "en08",
+          "language": "en",
+          "topic": "sugarcane_weed_control",
+          "query": "Herbicide for weed control in sugarcane after planting",
+          "relevant_in_index": 2,
+          "first_relevant_rank": 1,
+          "top1_chunk": "mpkv_recommendations_2026_en:p1:c1"
+        },
+        {
+          "id": "en09",
+          "language": "en",
+          "topic": "sesame_fertilizer",
+          "query": "Fertilizer dose for kharif sesame",
+          "relevant_in_index": 2,
+          "first_relevant_rank": 1,
+          "top1_chunk": "mpkv_recommendations_2026_en:p2:c7"
+        },
+        {
+          "id": "en10",
+          "language": "en",
+          "topic": "okra_sucking_pests_borer",
+          "query": "Spray schedule for aphids and fruit borer on okra",
+          "relevant_in_index": 2,
+          "first_relevant_rank": 1,
+          "top1_chunk": "mpkv_recommendations_2026_en:p5:c32"
+        },
+        {
+          "id": "en11",
+          "language": "en",
+          "topic": "chickpea_pod_borer",
+          "query": "Drone spraying to control pod borer in chickpea",
+          "relevant_in_index": 8,
+          "first_relevant_rank": 1,
+          "top1_chunk": "mpkv_recommendations_2026_en:p9:c66"
+        },
+        {
+          "id": "en12",
+          "language": "en",
+          "topic": "garlic_water_requirement",
+          "query": "Water requirement of garlic crop",
+          "relevant_in_index": 2,
+          "first_relevant_rank": 1,
+          "top1_chunk": "mpkv_recommendations_2026_en:p7:c54"
+        },
+        {
+          "id": "en13",
+          "language": "en",
+          "topic": "wheat_powdery_mildew",
+          "query": "Powdery mildew disease in wheat treatment",
+          "relevant_in_index": 4,
+          "first_relevant_rank": 1,
+          "top1_chunk": "mpkv_recommendations_2026_en:p6:c42"
+        },
+        {
+          "id": "en14",
+          "language": "en",
+          "topic": "banana_pseudostem_compost",
+          "query": "How to make compost from banana stems after harvest?",
+          "relevant_in_index": 2,
+          "first_relevant_rank": 1,
+          "top1_chunk": "mpkv_recommendations_2026_en:p3:c17"
+        },
+        {
+          "id": "en15",
+          "language": "en",
+          "topic": "fig_high_density_planting",
+          "query": "Spacing for high density planting of fig",
+          "relevant_in_index": 2,
+          "first_relevant_rank": 1,
+          "top1_chunk": "mpkv_recommendations_2026_en:p4:c22"
+        },
+        {
+          "id": "hi01",
+          "language": "hi",
+          "topic": "soybean_stem_fly",
+          "query": "सोयाबीन में तना मक्खी का नियंत्रण कैसे करें?",
+          "relevant_in_index": 5,
+          "first_relevant_rank": 2,
+          "top1_chunk": "ppqs_soybean_ipm:p23:c40"
+        },
+        {
+          "id": "hi03",
+          "language": "hi",
+          "topic": "soybean_rust",
+          "query": "सोयाबीन में गेरुआ रोग के लिए कौन सी दवा छिड़कें?",
+          "relevant_in_index": 4,
+          "first_relevant_rank": 1,
+          "top1_chunk": "ppqs_soybean_ipm:p26:c47"
+        },
+        {
+          "id": "hi05",
+          "language": "hi",
+          "topic": "sugarcane_weed_control",
+          "query": "गन्ने में खरपतवार नियंत्रण के लिए कौन सा खरपतवारनाशी डालें?",
+          "relevant_in_index": 2,
+          "first_relevant_rank": 1,
+          "top1_chunk": "mpkv_recommendations_2026_en:p1:c1"
+        },
+        {
+          "id": "hi06",
+          "language": "hi",
+          "topic": "chickpea_pod_borer",
+          "query": "चने में फली छेदक के लिए ड्रोन से छिड़काव",
+          "relevant_in_index": 8,
+          "first_relevant_rank": 1,
+          "top1_chunk": "mpkv_recommendations_2026_en:p10:c67"
+        },
+        {
+          "id": "mr01",
+          "language": "mr",
+          "topic": "sugarcane_weed_control",
+          "query": "ऊसातील तण नियंत्रणासाठी कोणते तणनाशक वापरावे?",
+          "relevant_in_index": 2,
+          "first_relevant_rank": 1,
+          "top1_chunk": "mpkv_recommendations_2026_mr:p1:c1"
+        },
+        {
+          "id": "mr02",
+          "language": "mr",
+          "topic": "soybean_stem_fly",
+          "query": "सोयाबीनवरील खोडमाशीचे नियंत्रण कसे करावे?",
+          "relevant_in_index": 5,
+          "first_relevant_rank": 4,
+          "top1_chunk": "ppqs_soybean_ipm:p22:c37"
+        },
+        {
+          "id": "mr04",
+          "language": "mr",
+          "topic": "okra_sucking_pests_borer",
+          "query": "भेंडीवरील मावा, तुडतुडे आणि फळ पोखरणारी अळी यांचे नियंत्रण",
+          "relevant_in_index": 2,
+          "first_relevant_rank": 1,
+          "top1_chunk": "mpkv_recommendations_2026_mr:p8:c35"
+        },
+        {
+          "id": "mr05",
+          "language": "mr",
+          "topic": "banana_pseudostem_compost",
+          "query": "केळीच्या खोडापासून कंपोस्ट खत कसे तयार करावे?",
+          "relevant_in_index": 2,
+          "first_relevant_rank": 1,
+          "top1_chunk": "mpkv_recommendations_2026_mr:p5:c19"
+        },
+        {
+          "id": "mr06",
+          "language": "mr",
+          "topic": "wheat_powdery_mildew",
+          "query": "गव्हावरील भुरी रोगाचे नियंत्रण",
+          "relevant_in_index": 4,
+          "first_relevant_rank": 1,
+          "top1_chunk": "mpkv_recommendations_2026_mr:p10:c45"
+        },
+        {
+          "id": "mr07",
+          "language": "mr",
+          "topic": "chickpea_pod_borer",
+          "query": "हरभऱ्यावरील घाटेअळीचे नियंत्रण कसे करावे?",
+          "relevant_in_index": 8,
+          "first_relevant_rank": 2,
+          "top1_chunk": "mpkv_recommendations_2026_mr:p9:c43"
+        }
+      ],
+      "summary": {
+        "all": {
+          "n": 23,
+          "hit@1": 0.826,
+          "hit@3": 0.957,
+          "hit@5": 1.0,
+          "mrr@10": 0.902
+        },
+        "en": {
+          "n": 13,
+          "hit@1": 0.923,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "mrr@10": 0.962
+        },
+        "hi": {
+          "n": 4,
+          "hit@1": 0.75,
+          "hit@3": 1.0,
+          "hit@5": 1.0,
+          "mrr@10": 0.875
+        },
+        "mr": {
+          "n": 6,
+          "hit@1": 0.667,
+          "hit@3": 0.833,
+          "hit@5": 1.0,
+          "mrr@10": 0.792
+        }
+      }
+    }
+  }
+}
