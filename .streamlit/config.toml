@@ -1,0 +1,19 @@
+# KisanSetu visual theme (light, forest green on warm off-white).
+# Widget colours, radius and fonts come from here so app.py needs less CSS.
+
+[theme]
+base = "light"
+primaryColor = "#1F5132"
+backgroundColor = "#FAF8F3"
+secondaryBackgroundColor = "#F1EEE6"
+textColor = "#18261D"
+borderColor = "#E2DDD0"
+linkColor = "#1F5132"
+greenColor = "#1F5132"
+baseRadius = "0.75rem"
+buttonRadius = "0.75rem"
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap, sans-serif"
+headingFont = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap, sans-serif"
+
+[client]
+toolbarMode = "minimal"
