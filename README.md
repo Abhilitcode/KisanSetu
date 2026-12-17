@@ -16,6 +16,33 @@ KisanSetu is a multilingual agricultural knowledge discovery platform. It uses s
 
 ---
 
+## Screenshots
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="screenshots/01-homepage.jpg"><img src="screenshots/01-homepage.jpg" alt="KisanSetu homepage with search box, question language and topic selectors" width="100%"></a>
+      <br><sub><b>1. Homepage.</b> Ask a farming question in English, Hindi or Marathi, with an optional topic filter.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="screenshots/02-english-search.jpg"><img src="screenshots/02-english-search.jpg" alt="English search result for soybean stem fly showing the original passage and its source" width="100%"></a>
+      <br><sub><b>2. English search.</b> A soybean stem fly question returns the original published passage with institution, document, year and PDF page.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="screenshots/03-hindi-cross-language.jpg"><img src="screenshots/03-hindi-cross-language.jpg" alt="Hindi query retrieving an original English passage, marked Found across languages" width="100%"></a>
+      <br><sub><b>3. Cross-language retrieval.</b> A Hindi question retrieves the original English passage, marked "Found across languages".</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="screenshots/04-ranking-transparency.jpg"><img src="screenshots/04-ranking-transparency.jpg" alt="Ranking explanation table with Param 2 similarity, keyword match and ranking score" width="100%"></a>
+      <br><sub><b>4. Ranking transparency.</b> Each result's Param 2 similarity, keyword match and combined ranking score.</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
 ## Contents
 
 - [The problem](#the-problem)
