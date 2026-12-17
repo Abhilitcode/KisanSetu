@@ -1,0 +1,705 @@
+{
+ "_about": "CROP-FILTER STRESS SET (2026-12-17). TUNING-CLASS, NOT INDEPENDENT: written by the development assistant after reading the staging passages, to probe the crop filter (multi-crop, incidental and general-technique mentions, sugarcane, answers in untagged documents). Relevance rules were fixed before any query in this set was embedded or scored and must not be changed after seeing results. Hindi and Marathi were written by a non-native speaker and need review. Labels are lenient and name selected documents only. Never merge with the other sets.",
+ "groups_about": {
+  "untagged_answer": "Crop is tagged elsewhere, but the labelled answer is an untagged university recommendation.",
+  "multi_crop": "Question names two crops (or one tagged crop and an untagged one).",
+  "generic_technique": "Crop named, but the technique is described mainly in OTHER crops' documents (false-exclusion risk).",
+  "incidental": "A crop word appears incidentally (an ingredient, a previous crop).",
+  "sugarcane": "Sugarcane: no passage carries a sugarcane tag, so the filter should do nothing.",
+  "single_crop": "One tagged crop; answer in that crop's documents."
+ },
+ "groups": {
+  "s01": "untagged_answer",
+  "s02": "untagged_answer",
+  "s03": "untagged_answer",
+  "s04": "untagged_answer",
+  "s05": "untagged_answer",
+  "s06": "untagged_answer",
+  "s07": "untagged_answer",
+  "s08": "untagged_answer",
+  "s09": "untagged_answer",
+  "s10": "untagged_answer",
+  "s11": "multi_crop",
+  "s12": "multi_crop",
+  "s13": "multi_crop",
+  "s14": "multi_crop",
+  "s15": "multi_crop",
+  "s16": "multi_crop",
+  "s17": "multi_crop",
+  "s18": "multi_crop",
+  "s19": "multi_crop",
+  "s20": "generic_technique",
+  "s21": "generic_technique",
+  "s22": "generic_technique",
+  "s23": "generic_technique",
+  "s24": "generic_technique",
+  "s25": "incidental",
+  "s26": "incidental",
+  "s27": "incidental",
+  "s28": "sugarcane",
+  "s29": "sugarcane",
+  "s30": "sugarcane",
+  "s31": "sugarcane",
+  "s32": "sugarcane",
+  "s33": "sugarcane",
+  "s34": "sugarcane",
+  "s35": "single_crop",
+  "s36": "single_crop",
+  "s37": "single_crop",
+  "s38": "single_crop"
+ },
+ "queries": [
+  {
+   "id": "s01",
+   "language": "en",
+   "topic": "rabi_sorghum_variety_irrigated",
+   "query": "Which rabi sorghum variety is recommended for irrigated deep soils in Maharashtra?"
+  },
+  {
+   "id": "s02",
+   "language": "mr",
+   "topic": "rabi_sorghum_variety_irrigated",
+   "query": "बागायती भारी जमिनीसाठी रब्बी ज्वारीचा कोणता वाण शिफारशीत आहे?"
+  },
+  {
+   "id": "s03",
+   "language": "en",
+   "topic": "cotton_high_density_spacing",
+   "query": "What spacing is recommended for high density planting of irrigated Bt cotton?"
+  },
+  {
+   "id": "s04",
+   "language": "hi",
+   "topic": "cotton_high_density_spacing",
+   "query": "सिंचित बीटी कपास की सघन रोपण पद्धति में पौधों की दूरी कितनी रखें?"
+  },
+  {
+   "id": "s05",
+   "language": "en",
+   "topic": "soybean_pod_blight_drone",
+   "query": "Drone spraying parameters for managing pod blight in soybean"
+  },
+  {
+   "id": "s06",
+   "language": "hi",
+   "topic": "soybean_pod_blight_drone",
+   "query": "सोयाबीन में फली झुलसा रोग के लिए ड्रोन से छिड़काव कैसे करें?"
+  },
+  {
+   "id": "s07",
+   "language": "mr",
+   "topic": "rice_false_smut",
+   "query": "भात पिकातील खोटी काजळी (फॉल्स स्मट) रोगाचे व्यवस्थापन कसे करावे?"
+  },
+  {
+   "id": "s08",
+   "language": "en",
+   "topic": "groundnut_preemergence_herbicide",
+   "query": "Which pre-emergence herbicide controls weeds in kharif groundnut?"
+  },
+  {
+   "id": "s09",
+   "language": "hi",
+   "topic": "chickpea_seed_biopriming",
+   "query": "चने के बीज का राइजोबियम और पीएसबी से बीजोपचार कैसे करें?"
+  },
+  {
+   "id": "s10",
+   "language": "mr",
+   "topic": "chickpea_seed_biopriming",
+   "query": "हरभरा बियाण्याला रायझोबियम आणि पीएसबीची बीजप्रक्रिया कशी करावी?"
+  },
+  {
+   "id": "s11",
+   "language": "en",
+   "topic": "pigeonpea_soybean_intercrop",
+   "query": "What row ratio is recommended for intercropping pigeonpea with soybean?"
+  },
+  {
+   "id": "s12",
+   "language": "mr",
+   "topic": "pigeonpea_soybean_intercrop",
+   "query": "तूर आणि सोयाबीन आंतरपीक कोणत्या ओळ प्रमाणात घ्यावे?"
+  },
+  {
+   "id": "s13",
+   "language": "en",
+   "topic": "cotton_greengram_soybean_intercrop",
+   "query": "Can green gram or soybean be grown as an intercrop in paired row Bt cotton?"
+  },
+  {
+   "id": "s14",
+   "language": "hi",
+   "topic": "cotton_greengram_soybean_intercrop",
+   "query": "बीटी कपास की जोड़ी पंक्ति में मूंग या सोयाबीन की अंतरफसल कैसे लें?"
+  },
+  {
+   "id": "s15",
+   "language": "mr",
+   "topic": "cotton_greengram_soybean_intercrop",
+   "query": "बीटी कापसाच्या जोड ओळीत मूग किंवा सोयाबीन आंतरपीक घेता येते का?"
+  },
+  {
+   "id": "s16",
+   "language": "en",
+   "topic": "whitefly_cotton_brinjal",
+   "query": "How to manage whitefly in cotton and brinjal?"
+  },
+  {
+   "id": "s17",
+   "language": "hi",
+   "topic": "whitefly_cotton_brinjal",
+   "query": "कपास और बैंगन में सफेद मक्खी का प्रबंधन कैसे करें?"
+  },
+  {
+   "id": "s18",
+   "language": "en",
+   "topic": "soybean_chickpea_system",
+   "query": "Is a soybean followed by chickpea cropping system recommended for soil health?"
+  },
+  {
+   "id": "s19",
+   "language": "mr",
+   "topic": "soybean_chickpea_system",
+   "query": "जमिनीच्या आरोग्यासाठी सोयाबीन-हरभरा पीक पद्धती शिफारशीत आहे का?"
+  },
+  {
+   "id": "s20",
+   "language": "en",
+   "topic": "yellow_sticky_traps",
+   "query": "How many yellow sticky traps per hectare should I use for whitefly in soybean?"
+  },
+  {
+   "id": "s21",
+   "language": "hi",
+   "topic": "yellow_sticky_traps",
+   "query": "सोयाबीन में सफेद मक्खी के लिए प्रति हेक्टेयर कितने पीले चिपचिपे ट्रैप लगाएं?"
+  },
+  {
+   "id": "s22",
+   "language": "en",
+   "topic": "bird_perches",
+   "query": "How many bird perches per hectare should I put up in my groundnut field?"
+  },
+  {
+   "id": "s23",
+   "language": "mr",
+   "topic": "bird_perches",
+   "query": "भुईमूग शेतात हेक्टरी किती पक्षी थांबे उभारावेत?"
+  },
+  {
+   "id": "s24",
+   "language": "en",
+   "topic": "trichogramma_cards",
+   "query": "How many Trichogramma egg parasitoid cards should be released per hectare in soybean?"
+  },
+  {
+   "id": "s25",
+   "language": "en",
+   "topic": "sugarcane_sett_microbial_slurry",
+   "query": "Sugarcane sett treatment with a slurry of cow dung, jaggery and chana flour"
+  },
+  {
+   "id": "s26",
+   "language": "en",
+   "topic": "sorghum_rice_fallow",
+   "query": "Can sorghum be grown without tillage in rice fallows after the paddy harvest?"
+  },
+  {
+   "id": "s27",
+   "language": "hi",
+   "topic": "sorghum_rice_fallow",
+   "query": "धान की कटाई के बाद बिना जुताई के ज्वार की खेती कैसे करें?"
+  },
+  {
+   "id": "s28",
+   "language": "en",
+   "topic": "sugarcane_white_grub",
+   "query": "How to control white grub in sugarcane?"
+  },
+  {
+   "id": "s29",
+   "language": "hi",
+   "topic": "sugarcane_white_grub",
+   "query": "गन्ने में सफेद लट (व्हाइट ग्रब) का नियंत्रण कैसे करें?"
+  },
+  {
+   "id": "s30",
+   "language": "mr",
+   "topic": "sugarcane_white_grub",
+   "query": "उसातील हुमणी किडीचे नियंत्रण कसे करावे?"
+  },
+  {
+   "id": "s31",
+   "language": "en",
+   "topic": "adsali_dry_leaf_stripping",
+   "query": "When should dry leaves be stripped in adsali sugarcane?"
+  },
+  {
+   "id": "s32",
+   "language": "mr",
+   "topic": "adsali_dry_leaf_stripping",
+   "query": "आडसाली उसाची वाळलेली पाने केव्हा काढावीत?"
+  },
+  {
+   "id": "s33",
+   "language": "hi",
+   "topic": "sugarcane_pokkah_boeng",
+   "query": "गन्ने में पोक्का बोइंग रोग का प्रबंधन कैसे करें?"
+  },
+  {
+   "id": "s34",
+   "language": "en",
+   "topic": "sugarcane_drone_spraying",
+   "query": "Drone spraying in sugarcane: which nozzle and height are recommended?"
+  },
+  {
+   "id": "s35",
+   "language": "en",
+   "topic": "groundnut_leaf_miner",
+   "query": "How to manage leaf miner in groundnut?"
+  },
+  {
+   "id": "s36",
+   "language": "hi",
+   "topic": "rice_stem_borer",
+   "query": "धान में तना छेदक कीट का प्रबंधन कैसे करें?"
+  },
+  {
+   "id": "s37",
+   "language": "mr",
+   "topic": "pink_bollworm_pheromone",
+   "query": "कपाशीवरील गुलाबी बोंडअळीसाठी कामगंध सापळे कसे वापरावेत?"
+  },
+  {
+   "id": "s38",
+   "language": "hi",
+   "topic": "pearl_millet_downy_mildew",
+   "query": "बाजरा में मृदुरोमिल आसिता (डाउनी मिल्ड्यू) रोग का नियंत्रण कैसे करें?"
+  }
+ ],
+ "topics": {
+  "rabi_sorghum_variety_irrigated": [
+   {
+    "doc_id": "mpkv_recommendations_2024_en",
+    "pages": [
+     1
+    ],
+    "pattern": "Phule Revati"
+   }
+  ],
+  "cotton_high_density_spacing": [
+   {
+    "doc_id": "mpkv_recommendations_2024_en",
+    "pages": null,
+    "pattern": "(?s)cotton.*high density|high density.*cotton"
+   },
+   {
+    "doc_id": "mpkv_recommendations_2025_en",
+    "pages": null,
+    "pattern": "(?s)cotton.*high density|high density.*cotton"
+   },
+   {
+    "doc_id": "mpkv_recommendations_2026_en",
+    "pages": null,
+    "pattern": "(?s)cotton.*high density|high density.*cotton"
+   },
+   {
+    "doc_id": "pdkv_recommendations_2025_en",
+    "pages": null,
+    "pattern": "(?s)cotton.*high density|high density.*cotton"
+   },
+   {
+    "doc_id": "cicr_cotton_guide_north_zone",
+    "pages": null,
+    "pattern": "(?s)cotton.*high density|high density.*cotton"
+   }
+  ],
+  "soybean_pod_blight_drone": [
+   {
+    "doc_id": "mpkv_recommendations_2024_en",
+    "pages": [
+     8
+    ],
+    "pattern": "(?s)pod blight.*drone|drone.*pod blight"
+   }
+  ],
+  "rice_false_smut": [
+   {
+    "doc_id": "mpkv_recommendations_2023_en",
+    "pages": [
+     8
+    ],
+    "pattern": "false smut"
+   },
+   {
+    "doc_id": "ppqs_rice_ipm",
+    "pages": null,
+    "pattern": "false smut"
+   }
+  ],
+  "groundnut_preemergence_herbicide": [
+   {
+    "doc_id": "pdkv_recommendations_2025_en",
+    "pages": [
+     7
+    ],
+    "pattern": "diclosulam"
+   },
+   {
+    "doc_id": "ppqs_groundnut_ipm",
+    "pages": null,
+    "pattern": "pre-?emergence"
+   }
+  ],
+  "chickpea_seed_biopriming": [
+   {
+    "doc_id": "mpkv_recommendations_2023_en",
+    "pages": [
+     7
+    ],
+    "pattern": "biopriming of chickpea|gram seeds with MPKV consortium"
+   }
+  ],
+  "pigeonpea_soybean_intercrop": [
+   {
+    "doc_id": "mpkv_recommendations_2026_en",
+    "pages": [
+     1
+    ],
+    "pattern": "Pigeon ?pea \\+ Soybean"
+   },
+   {
+    "doc_id": "mpkv_recommendations_2023_en",
+    "pages": [
+     3
+    ],
+    "pattern": "Pigeon ?pea \\+ Soybean"
+   }
+  ],
+  "cotton_greengram_soybean_intercrop": [
+   {
+    "doc_id": "mpkv_recommendations_2024_en",
+    "pages": [
+     2
+    ],
+    "pattern": "Paired row planting of Bt\\. Cotton"
+   },
+   {
+    "doc_id": "pdkv_recommendations_2023_en",
+    "pages": [
+     5
+    ],
+    "pattern": "paired row cotton"
+   }
+  ],
+  "whitefly_cotton_brinjal": [
+   {
+    "doc_id": "ppqs_cotton_ipm",
+    "pages": null,
+    "pattern": "white ?fl(y|ies)"
+   },
+   {
+    "doc_id": "cicr_cotton_guide_north_zone",
+    "pages": null,
+    "pattern": "white ?fl(y|ies)"
+   },
+   {
+    "doc_id": "niphm_brinjal_ipm",
+    "pages": null,
+    "pattern": "white ?fl(y|ies)"
+   }
+  ],
+  "soybean_chickpea_system": [
+   {
+    "doc_id": "mpkv_recommendations_2024_en",
+    "pages": [
+     2
+    ],
+    "pattern": "Soybean-Chickpea"
+   }
+  ],
+  "yellow_sticky_traps": [
+   {
+    "doc_id": "cicr_cotton_guide_north_zone",
+    "pages": null,
+    "pattern": "yellow sticky"
+   },
+   {
+    "doc_id": "iimr_millets_gap_manual_en",
+    "pages": null,
+    "pattern": "yellow sticky"
+   },
+   {
+    "doc_id": "niphm_brinjal_ipm",
+    "pages": null,
+    "pattern": "yellow sticky"
+   },
+   {
+    "doc_id": "pdkv_recommendations_2025_en",
+    "pages": null,
+    "pattern": "yellow sticky"
+   },
+   {
+    "doc_id": "ppqs_cotton_ipm",
+    "pages": null,
+    "pattern": "yellow sticky"
+   },
+   {
+    "doc_id": "ppqs_groundnut_ipm",
+    "pages": null,
+    "pattern": "yellow sticky"
+   }
+  ],
+  "bird_perches": [
+   {
+    "doc_id": "cicr_cotton_guide_north_zone",
+    "pages": null,
+    "pattern": "bird perch"
+   },
+   {
+    "doc_id": "ppqs_chickpea_ipm",
+    "pages": null,
+    "pattern": "bird perch"
+   },
+   {
+    "doc_id": "ppqs_cotton_ipm",
+    "pages": null,
+    "pattern": "bird perch"
+   },
+   {
+    "doc_id": "ppqs_soybean_ipm",
+    "pages": null,
+    "pattern": "bird perch"
+   }
+  ],
+  "trichogramma_cards": [
+   {
+    "doc_id": "cicr_cotton_guide_north_zone",
+    "pages": null,
+    "pattern": "trichogramma|tricho-?card"
+   },
+   {
+    "doc_id": "iimr_millets_gap_manual_en",
+    "pages": null,
+    "pattern": "trichogramma|tricho-?card"
+   },
+   {
+    "doc_id": "niphm_brinjal_ipm",
+    "pages": null,
+    "pattern": "trichogramma|tricho-?card"
+   },
+   {
+    "doc_id": "ppqs_chickpea_ipm",
+    "pages": null,
+    "pattern": "trichogramma|tricho-?card"
+   },
+   {
+    "doc_id": "ppqs_cotton_ipm",
+    "pages": null,
+    "pattern": "trichogramma|tricho-?card"
+   },
+   {
+    "doc_id": "ppqs_groundnut_ipm",
+    "pages": null,
+    "pattern": "trichogramma|tricho-?card"
+   },
+   {
+    "doc_id": "ppqs_rice_ipm",
+    "pages": null,
+    "pattern": "trichogramma|tricho-?card"
+   },
+   {
+    "doc_id": "pdkv_recommendations_2023_en",
+    "pages": null,
+    "pattern": "trichogramma|tricho-?card"
+   }
+  ],
+  "sugarcane_sett_microbial_slurry": [
+   {
+    "doc_id": "mpkv_recommendations_2024_en",
+    "pages": [
+     9
+    ],
+    "pattern": "microbial slurry"
+   }
+  ],
+  "sorghum_rice_fallow": [
+   {
+    "doc_id": "iimr_millets_gap_manual_en",
+    "pages": [
+     48,
+     49,
+     50,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56,
+     57
+    ],
+    "pattern": "rice[- ]fallow"
+   },
+   {
+    "doc_id": "iimr_millets_book_hi",
+    "pages": [
+     44,
+     45,
+     46
+    ],
+    "pattern": "पड़ती"
+   }
+  ],
+  "sugarcane_white_grub": [
+   {
+    "doc_id": "mpkv_recommendations_2023_en",
+    "pages": [
+     7
+    ],
+    "pattern": "white grub"
+   },
+   {
+    "doc_id": "mpkv_recommendations_2024_en",
+    "pages": [
+     8
+    ],
+    "pattern": "white grub"
+   },
+   {
+    "doc_id": "mpkv_recommendations_2025_en",
+    "pages": [
+     4
+    ],
+    "pattern": "white grub"
+   }
+  ],
+  "adsali_dry_leaf_stripping": [
+   {
+    "doc_id": "mpkv_recommendations_2026_en",
+    "pages": [
+     1
+    ],
+    "pattern": "dry leaves stripping"
+   },
+   {
+    "doc_id": "mpkv_recommendations_2026_mr",
+    "pages": [
+     1
+    ],
+    "pattern": "^२\\)"
+   }
+  ],
+  "sugarcane_pokkah_boeng": [
+   {
+    "doc_id": "mpkv_recommendations_2026_en",
+    "pages": [
+     6
+    ],
+    "pattern": "Pokkah"
+   },
+   {
+    "doc_id": "mpkv_recommendations_2026_mr",
+    "pages": [
+     10
+    ],
+    "pattern": "पोक्काबोंग"
+   }
+  ],
+  "sugarcane_drone_spraying": [
+   {
+    "doc_id": "mpkv_recommendations_2024_en",
+    "pages": [
+     11
+    ],
+    "pattern": "sugarcane with drone"
+   }
+  ],
+  "groundnut_leaf_miner": [
+   {
+    "doc_id": "ppqs_groundnut_ipm",
+    "pages": null,
+    "pattern": "leaf ?miner"
+   }
+  ],
+  "rice_stem_borer": [
+   {
+    "doc_id": "ppqs_rice_ipm",
+    "pages": null,
+    "pattern": "stem borer"
+   },
+   {
+    "doc_id": "dbskkv_recommendations_2018_en",
+    "pages": [
+     7
+    ],
+    "pattern": "rice stem borer"
+   }
+  ],
+  "pink_bollworm_pheromone": [
+   {
+    "doc_id": "mpkv_recommendations_2024_en",
+    "pages": [
+     8
+    ],
+    "pattern": "pink bollworm"
+   },
+   {
+    "doc_id": "ppqs_cotton_ipm",
+    "pages": null,
+    "pattern": "(?s)pheromone.*(pink bollworm|PBW|pectinophora)|(pink bollworm|PBW|pectinophora).*pheromone"
+   },
+   {
+    "doc_id": "cicr_cotton_guide_north_zone",
+    "pages": null,
+    "pattern": "(?s)pheromone.*(pink bollworm|PBW|pectinophora)|(pink bollworm|PBW|pectinophora).*pheromone"
+   }
+  ],
+  "pearl_millet_downy_mildew": [
+   {
+    "doc_id": "iimr_millets_gap_manual_en",
+    "pages": [
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47
+    ],
+    "pattern": "downy mildew"
+   },
+   {
+    "doc_id": "iimr_millets_book_hi",
+    "pages": [
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "pattern": "मृदुरोमिल"
+   }
+  ]
+ }
+}

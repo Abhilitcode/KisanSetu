@@ -1,0 +1,6 @@
+{
+  "_about": "HELD-OUT query set for the staging retrieval evaluation. Empty until questions are written by someone who has NOT read the extracted passages (see heldout_instructions.md). Hindi questions must be written, or at least reviewed, by an independent Hindi speaker. Relevance rules are added afterwards in the same format as retrieval_queries.json, before any results are seen; questions and rules are then frozen. Never tune settings on this set and never merge it with tuning_queries.json or retrieval_queries.json.",
+  "authors": [],
+  "topics": {},
+  "queries": []
+}

@@ -1,0 +1,1322 @@
+{
+  "index_dir": "D:\\KisanSetu\\data\\processed\\index",
+  "queries_file": "data\\eval\\tuning_queries.json",
+  "chunk_count": 1790,
+  "index_built_at": "2026-12-16T21:46:44+00:00",
+  "keyword_weight": 0.4,
+  "crop_filter": true,
+  "results": {
+    "semantic": {
+      "mode": "semantic",
+      "per_query": [
+        {
+          "id": "t01",
+          "language": "en",
+          "topic": "brinjal_shoot_fruit_borer",
+          "query": "How to manage shoot and fruit borer in brinjal?",
+          "relevant_in_index": 6,
+          "first_relevant_rank": 3,
+          "top1_chunk": "niphm_brinjal_ipm:p32:c49",
+          "crops": [
+            "Brinjal"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t02",
+          "language": "en",
+          "topic": "chickpea_pod_borer",
+          "query": "Integrated management of pod borer in chickpea",
+          "relevant_in_index": 15,
+          "first_relevant_rank": 6,
+          "top1_chunk": "ppqs_chickpea_ipm:p22:c29",
+          "crops": [
+            "Chickpea"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t03",
+          "language": "en",
+          "topic": "chickpea_wilt",
+          "query": "How can wilt disease of chickpea be managed?",
+          "relevant_in_index": 11,
+          "first_relevant_rank": 2,
+          "top1_chunk": "mpkv_recommendations_2026_en:p6:c43",
+          "crops": [
+            "Chickpea"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t04",
+          "language": "en",
+          "topic": "groundnut_leaf_miner",
+          "query": "Control measures for leaf miner in groundnut",
+          "relevant_in_index": 19,
+          "first_relevant_rank": 1,
+          "top1_chunk": "ppqs_groundnut_ipm:p31:c52",
+          "crops": [
+            "Groundnut"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t05",
+          "language": "en",
+          "topic": "groundnut_leaf_spot",
+          "query": "Early and late leaf spot (tikka) disease of groundnut",
+          "relevant_in_index": 16,
+          "first_relevant_rank": 1,
+          "top1_chunk": "ppqs_groundnut_ipm:p57:c106",
+          "crops": [
+            "Groundnut"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t06",
+          "language": "en",
+          "topic": "rice_blast",
+          "query": "How to control blast disease in paddy?",
+          "relevant_in_index": 10,
+          "first_relevant_rank": 6,
+          "top1_chunk": "mpkv_recommendations_2025_en:p4:c33",
+          "crops": [
+            "Rice"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t07",
+          "language": "en",
+          "topic": "rice_brown_planthopper",
+          "query": "Brown planthopper management in rice",
+          "relevant_in_index": 9,
+          "first_relevant_rank": 1,
+          "top1_chunk": "ppqs_rice_ipm:p21:c33",
+          "crops": [
+            "Rice"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t08",
+          "language": "en",
+          "topic": "rice_stem_borer",
+          "query": "Granular insecticide for rice stem borer",
+          "relevant_in_index": 20,
+          "first_relevant_rank": 1,
+          "top1_chunk": "dbskkv_recommendations_2018_en:p7:c44",
+          "crops": [
+            "Rice"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t09",
+          "language": "en",
+          "topic": "cotton_pink_bollworm",
+          "query": "Pink bollworm management in Bt cotton",
+          "relevant_in_index": 18,
+          "first_relevant_rank": 1,
+          "top1_chunk": "mpkv_recommendations_2024_en:p8:c50",
+          "crops": [
+            "Cotton"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t10",
+          "language": "en",
+          "topic": "cotton_whitefly",
+          "query": "How to control whitefly in cotton?",
+          "relevant_in_index": 21,
+          "first_relevant_rank": 1,
+          "top1_chunk": "ppqs_cotton_ipm:p48:c126",
+          "crops": [
+            "Cotton"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t11",
+          "language": "en",
+          "topic": "cotton_nutrient_management",
+          "query": "Fertilizer dose for Bt cotton in north India",
+          "relevant_in_index": 0,
+          "first_relevant_rank": null,
+          "top1_chunk": "pdkv_recommendations_2023_en:p4:c14",
+          "crops": [
+            "Cotton"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t12",
+          "language": "en",
+          "topic": "cotton_irrigation",
+          "query": "When should cotton be irrigated?",
+          "relevant_in_index": 0,
+          "first_relevant_rank": null,
+          "top1_chunk": "pdkv_recommendations_2025_en:p7:c13",
+          "crops": [
+            "Cotton"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t13",
+          "language": "en",
+          "topic": "cotton_weed_control",
+          "query": "Herbicides for weed control in cotton",
+          "relevant_in_index": 0,
+          "first_relevant_rank": null,
+          "top1_chunk": "ppqs_cotton_ipm:p77:c179",
+          "crops": [
+            "Cotton"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t14",
+          "language": "en",
+          "topic": "cotton_clean_picking",
+          "query": "Practices for clean cotton picking",
+          "relevant_in_index": 0,
+          "first_relevant_rank": null,
+          "top1_chunk": "mpkv_recommendations_2026_mr:p5:c19",
+          "crops": [
+            "Cotton"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t15",
+          "language": "en",
+          "topic": "pearl_millet_sowing",
+          "query": "Best sowing time and seed rate for pearl millet",
+          "relevant_in_index": 6,
+          "first_relevant_rank": 2,
+          "top1_chunk": "pdkv_recommendations_2023_en:p5:c23",
+          "crops": [
+            "Pearl millet"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t16",
+          "language": "en",
+          "topic": "sorghum_shoot_fly",
+          "query": "Shoot fly control in sorghum",
+          "relevant_in_index": 8,
+          "first_relevant_rank": 1,
+          "top1_chunk": "iimr_millets_gap_manual_en:p60:c154",
+          "crops": [
+            "Sorghum"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t17",
+          "language": "en",
+          "topic": "finger_millet_blast",
+          "query": "Blast disease management in finger millet (ragi)",
+          "relevant_in_index": 5,
+          "first_relevant_rank": 1,
+          "top1_chunk": "iimr_millets_gap_manual_en:p85:c232",
+          "crops": [
+            "Finger millet"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t18",
+          "language": "en",
+          "topic": "kodo_millet_fertilizer",
+          "query": "Fertilizer recommendation for kodo millet",
+          "relevant_in_index": 2,
+          "first_relevant_rank": 119,
+          "top1_chunk": "mpkv_recommendations_2025_en:p2:c13",
+          "crops": [
+            "Kodo millet"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t19",
+          "language": "en",
+          "topic": "millet_primary_processing",
+          "query": "Primary processing and dehulling of small millets",
+          "relevant_in_index": 1,
+          "first_relevant_rank": 2,
+          "top1_chunk": "pdkv_recommendations_2023_en:p8:c54",
+          "crops": [],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t20",
+          "language": "en",
+          "topic": "millet_bakery_products",
+          "query": "Bakery products such as cookies and muffins from millet flour",
+          "relevant_in_index": 5,
+          "first_relevant_rank": 1,
+          "top1_chunk": "mpkv_recommendations_2023_en:p6:c36",
+          "crops": [],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t21",
+          "language": "en",
+          "topic": "rabi_sorghum_variety",
+          "query": "New rabi sorghum variety released by PDKV Akola",
+          "relevant_in_index": 1,
+          "first_relevant_rank": 1,
+          "top1_chunk": "pdkv_recommendations_2025_en:p1:c1",
+          "crops": [
+            "Sorghum"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t22",
+          "language": "en",
+          "topic": "mango_fruit_bagging",
+          "query": "Fruit bagging of Kesar mango",
+          "relevant_in_index": 1,
+          "first_relevant_rank": 1,
+          "top1_chunk": "mpkv_recommendations_2023_en:p5:c24",
+          "crops": [],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t23",
+          "language": "en",
+          "topic": "onion_thrips",
+          "query": "How to control thrips in onion?",
+          "relevant_in_index": 1,
+          "first_relevant_rank": 1,
+          "top1_chunk": "pdkv_recommendations_2025_en:p11:c44",
+          "crops": [
+            "Onion"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t24",
+          "language": "en",
+          "topic": "linseed_broad_bed_furrow",
+          "query": "Sowing linseed on broad bed furrow",
+          "relevant_in_index": 1,
+          "first_relevant_rank": 1,
+          "top1_chunk": "pdkv_recommendations_2025_en:p7:c16",
+          "crops": [],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t25",
+          "language": "en",
+          "topic": "sugarcane_drip_irrigation",
+          "query": "Drip irrigation for suru sugarcane",
+          "relevant_in_index": 1,
+          "first_relevant_rank": 1,
+          "top1_chunk": "mpkv_recommendations_2023_en:p2:c4",
+          "crops": [
+            "Sugarcane"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t26",
+          "language": "en",
+          "topic": "cashew_yield_spray",
+          "query": "Spray to increase cashew nut yield",
+          "relevant_in_index": 2,
+          "first_relevant_rank": 1,
+          "top1_chunk": "dbskkv_recommendations_2018_en:p2:c5",
+          "crops": [],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t27",
+          "language": "hi",
+          "topic": "brinjal_shoot_fruit_borer",
+          "query": "बैंगन में तना एवं फल छेदक कीट का प्रबंधन कैसे करें?",
+          "relevant_in_index": 6,
+          "first_relevant_rank": 4,
+          "top1_chunk": "niphm_brinjal_ipm:p32:c49",
+          "crops": [
+            "Brinjal"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t28",
+          "language": "hi",
+          "topic": "chickpea_pod_borer",
+          "query": "चने में फली छेदक इल्ली का नियंत्रण",
+          "relevant_in_index": 15,
+          "first_relevant_rank": 24,
+          "top1_chunk": "mpkv_recommendations_2026_mr:p9:c43",
+          "crops": [
+            "Chickpea"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t29",
+          "language": "hi",
+          "topic": "groundnut_leaf_spot",
+          "query": "मूंगफली में टिक्का रोग का उपचार",
+          "relevant_in_index": 16,
+          "first_relevant_rank": 32,
+          "top1_chunk": "mpkv_recommendations_2026_mr:p10:c50",
+          "crops": [
+            "Groundnut"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t30",
+          "language": "hi",
+          "topic": "rice_blast",
+          "query": "धान में झोंका (ब्लास्ट) रोग का नियंत्रण",
+          "relevant_in_index": 10,
+          "first_relevant_rank": 21,
+          "top1_chunk": "mpkv_recommendations_2026_mr:p10:c45",
+          "crops": [
+            "Rice"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t31",
+          "language": "hi",
+          "topic": "cotton_pink_bollworm",
+          "query": "कपास में गुलाबी सुंडी का नियंत्रण कैसे करें?",
+          "relevant_in_index": 18,
+          "first_relevant_rank": 3,
+          "top1_chunk": "mpkv_recommendations_2025_en:p4:c31",
+          "crops": [
+            "Cotton"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t32",
+          "language": "hi",
+          "topic": "cotton_whitefly",
+          "query": "कपास में सफेद मक्खी का प्रबंधन",
+          "relevant_in_index": 21,
+          "first_relevant_rank": 1,
+          "top1_chunk": "ppqs_cotton_ipm:p48:c126",
+          "crops": [
+            "Cotton"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t33",
+          "language": "hi",
+          "topic": "pearl_millet_sowing",
+          "query": "बाजरे की बुआई का सही समय और बीज दर क्या है?",
+          "relevant_in_index": 6,
+          "first_relevant_rank": 112,
+          "top1_chunk": "mpkv_recommendations_2026_mr:p3:c14",
+          "crops": [
+            "Pearl millet"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t34",
+          "language": "hi",
+          "topic": "sorghum_shoot_fly",
+          "query": "ज्वार में तना मक्खी (शूट फ्लाई) का नियंत्रण",
+          "relevant_in_index": 8,
+          "first_relevant_rank": 9,
+          "top1_chunk": "mpkv_recommendations_2025_en:p4:c31",
+          "crops": [
+            "Sorghum"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t35",
+          "language": "hi",
+          "topic": "finger_millet_blast",
+          "query": "रागी (मंडुआ) में झुलसा रोग का प्रबंधन",
+          "relevant_in_index": 5,
+          "first_relevant_rank": 18,
+          "top1_chunk": "mpkv_recommendations_2026_mr:p16:c74",
+          "crops": [
+            "Finger millet"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t36",
+          "language": "hi",
+          "topic": "kodo_millet_fertilizer",
+          "query": "कोदो की फसल में खाद और उर्वरक की मात्रा",
+          "relevant_in_index": 2,
+          "first_relevant_rank": 171,
+          "top1_chunk": "mpkv_recommendations_2026_mr:p3:c13",
+          "crops": [
+            "Kodo millet"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t37",
+          "language": "hi",
+          "topic": "foxtail_millet_varieties",
+          "query": "कंगनी की उन्नत किस्में कौन सी हैं?",
+          "relevant_in_index": 6,
+          "first_relevant_rank": 3,
+          "top1_chunk": "dbskkv_recommendations_2018_en:p1:c1",
+          "crops": [
+            "Foxtail millet"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t38",
+          "language": "hi",
+          "topic": "barnyard_millet_weeds",
+          "query": "सावां में खरपतवार प्रबंधन",
+          "relevant_in_index": 4,
+          "first_relevant_rank": 8,
+          "top1_chunk": "pdkv_recommendations_2025_en:p11:c45",
+          "crops": [
+            "Barnyard millet"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t39",
+          "language": "hi",
+          "topic": "millet_primary_processing",
+          "query": "श्री अन्न का प्राथमिक प्रसंस्करण कैसे किया जाता है?",
+          "relevant_in_index": 1,
+          "first_relevant_rank": 18,
+          "top1_chunk": "pdkv_recommendations_2023_en:p8:c54",
+          "crops": [],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t40",
+          "language": "hi",
+          "topic": "millet_bakery_products",
+          "query": "श्री अन्न से कुकीज़ और केक कैसे बनाएं?",
+          "relevant_in_index": 5,
+          "first_relevant_rank": 5,
+          "top1_chunk": "mpkv_recommendations_2024_en:p8:c45",
+          "crops": [],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t41",
+          "language": "mr",
+          "topic": "brinjal_shoot_fruit_borer",
+          "query": "वांग्यावरील शेंडा व फळ पोखरणाऱ्या अळीचे व्यवस्थापन कसे करावे?",
+          "relevant_in_index": 6,
+          "first_relevant_rank": 7,
+          "top1_chunk": "niphm_brinjal_ipm:p32:c49",
+          "crops": [
+            "Brinjal"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t42",
+          "language": "mr",
+          "topic": "chickpea_wilt",
+          "query": "हरभरा पिकातील मर रोगाचे व्यवस्थापन",
+          "relevant_in_index": 11,
+          "first_relevant_rank": 10,
+          "top1_chunk": "mpkv_recommendations_2026_mr:p16:c73",
+          "crops": [
+            "Chickpea"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t43",
+          "language": "mr",
+          "topic": "rice_blast",
+          "query": "भातावरील करपा रोगाचे नियंत्रण",
+          "relevant_in_index": 10,
+          "first_relevant_rank": 52,
+          "top1_chunk": "mpkv_recommendations_2026_mr:p10:c45",
+          "crops": [
+            "Rice"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t44",
+          "language": "mr",
+          "topic": "cotton_pink_bollworm",
+          "query": "कपाशीवरील गुलाबी बोंडअळीचे व्यवस्थापन",
+          "relevant_in_index": 18,
+          "first_relevant_rank": 2,
+          "top1_chunk": "mpkv_recommendations_2026_mr:p9:c43",
+          "crops": [
+            "Cotton"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t45",
+          "language": "mr",
+          "topic": "finger_millet_blast",
+          "query": "नाचणीवरील करपा रोगाचे नियंत्रण",
+          "relevant_in_index": 5,
+          "first_relevant_rank": 43,
+          "top1_chunk": "mpkv_recommendations_2026_mr:p10:c49",
+          "crops": [
+            "Finger millet"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t46",
+          "language": "mr",
+          "topic": "millet_bakery_products",
+          "query": "ज्वारीच्या पिठापासून मफिन्स आणि बिस्किटे बनवणे",
+          "relevant_in_index": 5,
+          "first_relevant_rank": 2,
+          "top1_chunk": "mpkv_recommendations_2024_en:p8:c45",
+          "crops": [
+            "Sorghum"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t47",
+          "language": "mr",
+          "topic": "rice_stem_borer",
+          "query": "भातावरील खोडकिडीचे नियंत्रण",
+          "relevant_in_index": 20,
+          "first_relevant_rank": 6,
+          "top1_chunk": "mpkv_recommendations_2026_mr:p10:c45",
+          "crops": [
+            "Rice"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t48",
+          "language": "mr",
+          "topic": "mango_fruit_bagging",
+          "query": "केशर आंब्याच्या फळांना पिशवी लावणे",
+          "relevant_in_index": 1,
+          "first_relevant_rank": 1,
+          "top1_chunk": "mpkv_recommendations_2023_en:p5:c24",
+          "crops": [],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t49",
+          "language": "mr",
+          "topic": "sugarcane_drip_irrigation",
+          "query": "सुरू उसासाठी ठिबक सिंचन",
+          "relevant_in_index": 1,
+          "first_relevant_rank": 4,
+          "top1_chunk": "mpkv_recommendations_2026_mr:p16:c73",
+          "crops": [
+            "Sugarcane"
+          ],
+          "relevant_excluded": 0
+        }
+      ],
+      "summary": {
+        "all": {
+          "n": 49,
+          "hit@1": 0.347,
+          "hit@3": 0.51,
+          "hit@5": 0.571,
+          "mrr@10": 0.453
+        },
+        "en": {
+          "n": 26,
+          "hit@1": 0.577,
+          "hit@3": 0.731,
+          "hit@5": 0.731,
+          "mrr@10": 0.66
+        },
+        "hi": {
+          "n": 14,
+          "hit@1": 0.071,
+          "hit@3": 0.214,
+          "hit@5": 0.357,
+          "mrr@10": 0.168
+        },
+        "mr": {
+          "n": 9,
+          "hit@1": 0.111,
+          "hit@3": 0.333,
+          "hit@5": 0.444,
+          "mrr@10": 0.296
+        }
+      }
+    },
+    "hybrid": {
+      "mode": "hybrid",
+      "per_query": [
+        {
+          "id": "t01",
+          "language": "en",
+          "topic": "brinjal_shoot_fruit_borer",
+          "query": "How to manage shoot and fruit borer in brinjal?",
+          "relevant_in_index": 6,
+          "first_relevant_rank": 2,
+          "top1_chunk": "niphm_brinjal_ipm:p18:c23",
+          "crops": [
+            "Brinjal"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t02",
+          "language": "en",
+          "topic": "chickpea_pod_borer",
+          "query": "Integrated management of pod borer in chickpea",
+          "relevant_in_index": 15,
+          "first_relevant_rank": 3,
+          "top1_chunk": "mpkv_recommendations_2026_en:p9:c66",
+          "crops": [
+            "Chickpea"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t03",
+          "language": "en",
+          "topic": "chickpea_wilt",
+          "query": "How can wilt disease of chickpea be managed?",
+          "relevant_in_index": 11,
+          "first_relevant_rank": 2,
+          "top1_chunk": "mpkv_recommendations_2026_en:p6:c43",
+          "crops": [
+            "Chickpea"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t04",
+          "language": "en",
+          "topic": "groundnut_leaf_miner",
+          "query": "Control measures for leaf miner in groundnut",
+          "relevant_in_index": 19,
+          "first_relevant_rank": 1,
+          "top1_chunk": "ppqs_groundnut_ipm:p31:c52",
+          "crops": [
+            "Groundnut"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t05",
+          "language": "en",
+          "topic": "groundnut_leaf_spot",
+          "query": "Early and late leaf spot (tikka) disease of groundnut",
+          "relevant_in_index": 16,
+          "first_relevant_rank": 1,
+          "top1_chunk": "ppqs_groundnut_ipm:p57:c106",
+          "crops": [
+            "Groundnut"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t06",
+          "language": "en",
+          "topic": "rice_blast",
+          "query": "How to control blast disease in paddy?",
+          "relevant_in_index": 10,
+          "first_relevant_rank": 4,
+          "top1_chunk": "mpkv_recommendations_2025_en:p4:c33",
+          "crops": [
+            "Rice"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t07",
+          "language": "en",
+          "topic": "rice_brown_planthopper",
+          "query": "Brown planthopper management in rice",
+          "relevant_in_index": 9,
+          "first_relevant_rank": 1,
+          "top1_chunk": "ppqs_rice_ipm:p21:c33",
+          "crops": [
+            "Rice"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t08",
+          "language": "en",
+          "topic": "rice_stem_borer",
+          "query": "Granular insecticide for rice stem borer",
+          "relevant_in_index": 20,
+          "first_relevant_rank": 1,
+          "top1_chunk": "dbskkv_recommendations_2018_en:p7:c44",
+          "crops": [
+            "Rice"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t09",
+          "language": "en",
+          "topic": "cotton_pink_bollworm",
+          "query": "Pink bollworm management in Bt cotton",
+          "relevant_in_index": 18,
+          "first_relevant_rank": 1,
+          "top1_chunk": "ppqs_cotton_ipm:p38:c99",
+          "crops": [
+            "Cotton"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t10",
+          "language": "en",
+          "topic": "cotton_whitefly",
+          "query": "How to control whitefly in cotton?",
+          "relevant_in_index": 21,
+          "first_relevant_rank": 1,
+          "top1_chunk": "ppqs_cotton_ipm:p45:c115",
+          "crops": [
+            "Cotton"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t11",
+          "language": "en",
+          "topic": "cotton_nutrient_management",
+          "query": "Fertilizer dose for Bt cotton in north India",
+          "relevant_in_index": 0,
+          "first_relevant_rank": null,
+          "top1_chunk": "pdkv_recommendations_2023_en:p4:c14",
+          "crops": [
+            "Cotton"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t12",
+          "language": "en",
+          "topic": "cotton_irrigation",
+          "query": "When should cotton be irrigated?",
+          "relevant_in_index": 0,
+          "first_relevant_rank": null,
+          "top1_chunk": "ppqs_cotton_ipm:p36:c92",
+          "crops": [
+            "Cotton"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t13",
+          "language": "en",
+          "topic": "cotton_weed_control",
+          "query": "Herbicides for weed control in cotton",
+          "relevant_in_index": 0,
+          "first_relevant_rank": null,
+          "top1_chunk": "ppqs_cotton_ipm:p77:c179",
+          "crops": [
+            "Cotton"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t14",
+          "language": "en",
+          "topic": "cotton_clean_picking",
+          "query": "Practices for clean cotton picking",
+          "relevant_in_index": 0,
+          "first_relevant_rank": null,
+          "top1_chunk": "ppqs_cotton_ipm:p48:c124",
+          "crops": [
+            "Cotton"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t15",
+          "language": "en",
+          "topic": "pearl_millet_sowing",
+          "query": "Best sowing time and seed rate for pearl millet",
+          "relevant_in_index": 6,
+          "first_relevant_rank": 1,
+          "top1_chunk": "iimr_millets_gap_manual_en:p29:c40",
+          "crops": [
+            "Pearl millet"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t16",
+          "language": "en",
+          "topic": "sorghum_shoot_fly",
+          "query": "Shoot fly control in sorghum",
+          "relevant_in_index": 8,
+          "first_relevant_rank": 1,
+          "top1_chunk": "iimr_millets_gap_manual_en:p60:c154",
+          "crops": [
+            "Sorghum"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t17",
+          "language": "en",
+          "topic": "finger_millet_blast",
+          "query": "Blast disease management in finger millet (ragi)",
+          "relevant_in_index": 5,
+          "first_relevant_rank": 1,
+          "top1_chunk": "iimr_millets_gap_manual_en:p85:c232",
+          "crops": [
+            "Finger millet"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t18",
+          "language": "en",
+          "topic": "kodo_millet_fertilizer",
+          "query": "Fertilizer recommendation for kodo millet",
+          "relevant_in_index": 2,
+          "first_relevant_rank": 3,
+          "top1_chunk": "iimr_millets_gap_manual_en:p110:c310",
+          "crops": [
+            "Kodo millet"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t19",
+          "language": "en",
+          "topic": "millet_primary_processing",
+          "query": "Primary processing and dehulling of small millets",
+          "relevant_in_index": 1,
+          "first_relevant_rank": 1,
+          "top1_chunk": "iimr_millets_gap_manual_en:p122:c358",
+          "crops": [],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t20",
+          "language": "en",
+          "topic": "millet_bakery_products",
+          "query": "Bakery products such as cookies and muffins from millet flour",
+          "relevant_in_index": 5,
+          "first_relevant_rank": 2,
+          "top1_chunk": "mpkv_recommendations_2025_en:p5:c39",
+          "crops": [],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t21",
+          "language": "en",
+          "topic": "rabi_sorghum_variety",
+          "query": "New rabi sorghum variety released by PDKV Akola",
+          "relevant_in_index": 1,
+          "first_relevant_rank": 2,
+          "top1_chunk": "pdkv_recommendations_2025_en:p15:c75",
+          "crops": [
+            "Sorghum"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t22",
+          "language": "en",
+          "topic": "mango_fruit_bagging",
+          "query": "Fruit bagging of Kesar mango",
+          "relevant_in_index": 1,
+          "first_relevant_rank": 1,
+          "top1_chunk": "mpkv_recommendations_2023_en:p5:c24",
+          "crops": [],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t23",
+          "language": "en",
+          "topic": "onion_thrips",
+          "query": "How to control thrips in onion?",
+          "relevant_in_index": 1,
+          "first_relevant_rank": 2,
+          "top1_chunk": "mpkv_recommendations_2026_en:p5:c37",
+          "crops": [
+            "Onion"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t24",
+          "language": "en",
+          "topic": "linseed_broad_bed_furrow",
+          "query": "Sowing linseed on broad bed furrow",
+          "relevant_in_index": 1,
+          "first_relevant_rank": 1,
+          "top1_chunk": "pdkv_recommendations_2025_en:p7:c16",
+          "crops": [],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t25",
+          "language": "en",
+          "topic": "sugarcane_drip_irrigation",
+          "query": "Drip irrigation for suru sugarcane",
+          "relevant_in_index": 1,
+          "first_relevant_rank": 1,
+          "top1_chunk": "mpkv_recommendations_2023_en:p2:c4",
+          "crops": [
+            "Sugarcane"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t26",
+          "language": "en",
+          "topic": "cashew_yield_spray",
+          "query": "Spray to increase cashew nut yield",
+          "relevant_in_index": 2,
+          "first_relevant_rank": 1,
+          "top1_chunk": "dbskkv_recommendations_2018_en:p3:c14",
+          "crops": [],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t27",
+          "language": "hi",
+          "topic": "brinjal_shoot_fruit_borer",
+          "query": "बैंगन में तना एवं फल छेदक कीट का प्रबंधन कैसे करें?",
+          "relevant_in_index": 6,
+          "first_relevant_rank": 4,
+          "top1_chunk": "niphm_brinjal_ipm:p32:c49",
+          "crops": [
+            "Brinjal"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t28",
+          "language": "hi",
+          "topic": "chickpea_pod_borer",
+          "query": "चने में फली छेदक इल्ली का नियंत्रण",
+          "relevant_in_index": 15,
+          "first_relevant_rank": 24,
+          "top1_chunk": "mpkv_recommendations_2026_mr:p9:c43",
+          "crops": [
+            "Chickpea"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t29",
+          "language": "hi",
+          "topic": "groundnut_leaf_spot",
+          "query": "मूंगफली में टिक्का रोग का उपचार",
+          "relevant_in_index": 16,
+          "first_relevant_rank": 32,
+          "top1_chunk": "mpkv_recommendations_2026_mr:p10:c50",
+          "crops": [
+            "Groundnut"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t30",
+          "language": "hi",
+          "topic": "rice_blast",
+          "query": "धान में झोंका (ब्लास्ट) रोग का नियंत्रण",
+          "relevant_in_index": 10,
+          "first_relevant_rank": 21,
+          "top1_chunk": "mpkv_recommendations_2026_mr:p10:c45",
+          "crops": [
+            "Rice"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t31",
+          "language": "hi",
+          "topic": "cotton_pink_bollworm",
+          "query": "कपास में गुलाबी सुंडी का नियंत्रण कैसे करें?",
+          "relevant_in_index": 18,
+          "first_relevant_rank": 3,
+          "top1_chunk": "mpkv_recommendations_2025_en:p4:c31",
+          "crops": [
+            "Cotton"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t32",
+          "language": "hi",
+          "topic": "cotton_whitefly",
+          "query": "कपास में सफेद मक्खी का प्रबंधन",
+          "relevant_in_index": 21,
+          "first_relevant_rank": 1,
+          "top1_chunk": "ppqs_cotton_ipm:p48:c126",
+          "crops": [
+            "Cotton"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t33",
+          "language": "hi",
+          "topic": "pearl_millet_sowing",
+          "query": "बाजरे की बुआई का सही समय और बीज दर क्या है?",
+          "relevant_in_index": 6,
+          "first_relevant_rank": 112,
+          "top1_chunk": "mpkv_recommendations_2026_mr:p3:c14",
+          "crops": [
+            "Pearl millet"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t34",
+          "language": "hi",
+          "topic": "sorghum_shoot_fly",
+          "query": "ज्वार में तना मक्खी (शूट फ्लाई) का नियंत्रण",
+          "relevant_in_index": 8,
+          "first_relevant_rank": 9,
+          "top1_chunk": "mpkv_recommendations_2025_en:p4:c31",
+          "crops": [
+            "Sorghum"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t35",
+          "language": "hi",
+          "topic": "finger_millet_blast",
+          "query": "रागी (मंडुआ) में झुलसा रोग का प्रबंधन",
+          "relevant_in_index": 5,
+          "first_relevant_rank": 18,
+          "top1_chunk": "mpkv_recommendations_2026_mr:p16:c74",
+          "crops": [
+            "Finger millet"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t36",
+          "language": "hi",
+          "topic": "kodo_millet_fertilizer",
+          "query": "कोदो की फसल में खाद और उर्वरक की मात्रा",
+          "relevant_in_index": 2,
+          "first_relevant_rank": 171,
+          "top1_chunk": "mpkv_recommendations_2026_mr:p3:c13",
+          "crops": [
+            "Kodo millet"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t37",
+          "language": "hi",
+          "topic": "foxtail_millet_varieties",
+          "query": "कंगनी की उन्नत किस्में कौन सी हैं?",
+          "relevant_in_index": 6,
+          "first_relevant_rank": 3,
+          "top1_chunk": "dbskkv_recommendations_2018_en:p1:c1",
+          "crops": [
+            "Foxtail millet"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t38",
+          "language": "hi",
+          "topic": "barnyard_millet_weeds",
+          "query": "सावां में खरपतवार प्रबंधन",
+          "relevant_in_index": 4,
+          "first_relevant_rank": 8,
+          "top1_chunk": "pdkv_recommendations_2025_en:p11:c45",
+          "crops": [
+            "Barnyard millet"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t39",
+          "language": "hi",
+          "topic": "millet_primary_processing",
+          "query": "श्री अन्न का प्राथमिक प्रसंस्करण कैसे किया जाता है?",
+          "relevant_in_index": 1,
+          "first_relevant_rank": 18,
+          "top1_chunk": "pdkv_recommendations_2023_en:p8:c54",
+          "crops": [],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t40",
+          "language": "hi",
+          "topic": "millet_bakery_products",
+          "query": "श्री अन्न से कुकीज़ और केक कैसे बनाएं?",
+          "relevant_in_index": 5,
+          "first_relevant_rank": 5,
+          "top1_chunk": "mpkv_recommendations_2024_en:p8:c45",
+          "crops": [],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t41",
+          "language": "mr",
+          "topic": "brinjal_shoot_fruit_borer",
+          "query": "वांग्यावरील शेंडा व फळ पोखरणाऱ्या अळीचे व्यवस्थापन कसे करावे?",
+          "relevant_in_index": 6,
+          "first_relevant_rank": 11,
+          "top1_chunk": "mpkv_recommendations_2026_mr:p8:c35",
+          "crops": [
+            "Brinjal"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t42",
+          "language": "mr",
+          "topic": "chickpea_wilt",
+          "query": "हरभरा पिकातील मर रोगाचे व्यवस्थापन",
+          "relevant_in_index": 11,
+          "first_relevant_rank": 13,
+          "top1_chunk": "mpkv_recommendations_2026_mr:p10:c46",
+          "crops": [
+            "Chickpea"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t43",
+          "language": "mr",
+          "topic": "rice_blast",
+          "query": "भातावरील करपा रोगाचे नियंत्रण",
+          "relevant_in_index": 10,
+          "first_relevant_rank": 52,
+          "top1_chunk": "mpkv_recommendations_2026_mr:p10:c45",
+          "crops": [
+            "Rice"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t44",
+          "language": "mr",
+          "topic": "cotton_pink_bollworm",
+          "query": "कपाशीवरील गुलाबी बोंडअळीचे व्यवस्थापन",
+          "relevant_in_index": 18,
+          "first_relevant_rank": 3,
+          "top1_chunk": "mpkv_recommendations_2026_mr:p7:c30",
+          "crops": [
+            "Cotton"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t45",
+          "language": "mr",
+          "topic": "finger_millet_blast",
+          "query": "नाचणीवरील करपा रोगाचे नियंत्रण",
+          "relevant_in_index": 5,
+          "first_relevant_rank": 43,
+          "top1_chunk": "mpkv_recommendations_2026_mr:p10:c45",
+          "crops": [
+            "Finger millet"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t46",
+          "language": "mr",
+          "topic": "millet_bakery_products",
+          "query": "ज्वारीच्या पिठापासून मफिन्स आणि बिस्किटे बनवणे",
+          "relevant_in_index": 5,
+          "first_relevant_rank": 2,
+          "top1_chunk": "mpkv_recommendations_2024_en:p8:c45",
+          "crops": [
+            "Sorghum"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t47",
+          "language": "mr",
+          "topic": "rice_stem_borer",
+          "query": "भातावरील खोडकिडीचे नियंत्रण",
+          "relevant_in_index": 20,
+          "first_relevant_rank": 6,
+          "top1_chunk": "mpkv_recommendations_2026_mr:p10:c45",
+          "crops": [
+            "Rice"
+          ],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t48",
+          "language": "mr",
+          "topic": "mango_fruit_bagging",
+          "query": "केशर आंब्याच्या फळांना पिशवी लावणे",
+          "relevant_in_index": 1,
+          "first_relevant_rank": 1,
+          "top1_chunk": "mpkv_recommendations_2023_en:p5:c24",
+          "crops": [],
+          "relevant_excluded": 0
+        },
+        {
+          "id": "t49",
+          "language": "mr",
+          "topic": "sugarcane_drip_irrigation",
+          "query": "सुरू उसासाठी ठिबक सिंचन",
+          "relevant_in_index": 1,
+          "first_relevant_rank": 6,
+          "top1_chunk": "mpkv_recommendations_2026_mr:p5:c22",
+          "crops": [
+            "Sugarcane"
+          ],
+          "relevant_excluded": 0
+        }
+      ],
+      "summary": {
+        "all": {
+          "n": 49,
+          "hit@1": 0.327,
+          "hit@3": 0.551,
+          "hit@5": 0.612,
+          "mrr@10": 0.448
+        },
+        "en": {
+          "n": 26,
+          "hit@1": 0.538,
+          "hit@3": 0.808,
+          "hit@5": 0.846,
+          "mrr@10": 0.67
+        },
+        "hi": {
+          "n": 14,
+          "hit@1": 0.071,
+          "hit@3": 0.214,
+          "hit@5": 0.357,
+          "mrr@10": 0.168
+        },
+        "mr": {
+          "n": 9,
+          "hit@1": 0.111,
+          "hit@3": 0.333,
+          "hit@5": 0.333,
+          "mrr@10": 0.241
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,551 @@
+﻿set,query_id,query_language,query,rank,chunk_id,doc_id,pdf_page,passage_language,score,param2_similarity,keyword_score,relevant
+development,en03,en,Girdle beetle control in soybean,1,ppqs_soybean_ipm:p27:c44,ppqs_soybean_ipm,27,en,0.970926,0.7904,1.0,True
+development,en03,en,Girdle beetle control in soybean,2,ppqs_soybean_ipm:p28:c46,ppqs_soybean_ipm,28,en,0.93049,0.81176,0.826226,True
+development,en03,en,Girdle beetle control in soybean,3,ppqs_soybean_ipm:p22:c29,ppqs_soybean_ipm,22,en,0.860959,0.777306,0.769641,True
+development,en03,en,Girdle beetle control in soybean,4,ppqs_soybean_ipm:p23:c33,ppqs_soybean_ipm,23,en,0.844509,0.783692,0.706784,True
+development,en03,en,Girdle beetle control in soybean,5,ppqs_soybean_ipm:p50:c90,ppqs_soybean_ipm,50,en,0.798762,0.790064,0.570732,False
+development,en04,en,Which fungicide should I spray for soybean rust?,1,ppqs_soybean_ipm:p26:c40,ppqs_soybean_ipm,26,en,0.93369,0.77556,0.834226,True
+development,en04,en,Which fungicide should I spray for soybean rust?,2,mpkv_recommendations_2024_en:p8:c51,mpkv_recommendations_2024_en,8,en,0.880436,0.683305,1.0,False
+development,en04,en,Which fungicide should I spray for soybean rust?,3,mpkv_recommendations_2023_en:p8:c51,mpkv_recommendations_2023_en,8,en,0.846589,0.717539,0.804462,False
+development,en04,en,Which fungicide should I spray for soybean rust?,4,mpkv_recommendations_2026_en:p6:c44,mpkv_recommendations_2026_en,6,en,0.780734,0.698685,0.700914,False
+development,en04,en,Which fungicide should I spray for soybean rust?,5,mpkv_recommendations_2024_en:p9:c56,mpkv_recommendations_2024_en,9,en,0.770786,0.702007,0.66528,False
+development,en05,en,How to prevent yellow mosaic virus in soybean?,1,ppqs_soybean_ipm:p12:c5,ppqs_soybean_ipm,12,en,0.968311,0.704798,1.0,False
+development,en05,en,How to prevent yellow mosaic virus in soybean?,2,ppqs_soybean_ipm:p23:c33,ppqs_soybean_ipm,23,en,0.775446,0.724667,0.438616,True
+development,en05,en,How to prevent yellow mosaic virus in soybean?,3,ppqs_soybean_ipm:p51:c91,ppqs_soybean_ipm,51,en,0.769459,0.68513,0.581287,False
+development,en05,en,How to prevent yellow mosaic virus in soybean?,4,ppqs_soybean_ipm:p26:c40,ppqs_soybean_ipm,26,en,0.71725,0.677905,0.479573,True
+development,en05,en,How to prevent yellow mosaic virus in soybean?,5,pdkv_recommendations_2025_en:p2:c2,pdkv_recommendations_2025_en,2,en,0.696967,0.612791,0.688488,False
+development,en06,en,"Stem fly is killing my soybean seedlings, what should I do?",1,ppqs_soybean_ipm:p29:c51,ppqs_soybean_ipm,29,en,0.86684,0.758792,0.667099,True
+development,en06,en,"Stem fly is killing my soybean seedlings, what should I do?",2,ppqs_soybean_ipm:p27:c43,ppqs_soybean_ipm,27,en,0.834987,0.691547,0.808318,True
+development,en06,en,"Stem fly is killing my soybean seedlings, what should I do?",3,ppqs_soybean_ipm:p23:c33,ppqs_soybean_ipm,23,en,0.78065,0.709779,0.612596,False
+development,en06,en,"Stem fly is killing my soybean seedlings, what should I do?",4,ppqs_soybean_ipm:p50:c90,ppqs_soybean_ipm,50,en,0.778763,0.688371,0.67819,False
+development,en06,en,"Stem fly is killing my soybean seedlings, what should I do?",5,pdkv_recommendations_2023_en:p7:c48,pdkv_recommendations_2023_en,7,en,0.773074,0.681098,0.687856,False
+development,en07,en,How many pheromone traps per hectare in soybean?,1,ppqs_soybean_ipm:p16:c15,ppqs_soybean_ipm,16,en,0.877738,0.678394,0.891298,True
+development,en07,en,How many pheromone traps per hectare in soybean?,2,pdkv_recommendations_2023_en:p4:c6,pdkv_recommendations_2023_en,4,en,0.798105,0.687583,0.65727,False
+development,en07,en,How many pheromone traps per hectare in soybean?,3,ppqs_soybean_ipm:p28:c48,ppqs_soybean_ipm,28,en,0.777836,0.671457,0.667924,True
+development,en07,en,How many pheromone traps per hectare in soybean?,4,ppqs_soybean_ipm:p29:c50,ppqs_soybean_ipm,29,en,0.763643,0.672377,0.628943,True
+development,en07,en,How many pheromone traps per hectare in soybean?,5,ppqs_soybean_ipm:p23:c33,ppqs_soybean_ipm,23,en,0.747218,0.663358,0.622178,True
+development,en08,en,Herbicide for weed control in sugarcane after planting,1,mpkv_recommendations_2026_en:p1:c1,mpkv_recommendations_2026_en,1,en,1.0,0.797967,1.0,True
+development,en08,en,Herbicide for weed control in sugarcane after planting,2,mpkv_recommendations_2024_en:p8:c48,mpkv_recommendations_2024_en,8,en,0.835927,0.77067,0.672578,False
+development,en08,en,Herbicide for weed control in sugarcane after planting,3,mpkv_recommendations_2023_en:p2:c3,mpkv_recommendations_2023_en,2,en,0.810113,0.703914,0.810445,False
+development,en08,en,Herbicide for weed control in sugarcane after planting,4,mpkv_recommendations_2024_en:p7:c42,mpkv_recommendations_2024_en,7,en,0.796067,0.727592,0.703537,False
+development,en08,en,Herbicide for weed control in sugarcane after planting,5,mpkv_recommendations_2026_en:p1:c2,mpkv_recommendations_2026_en,1,en,0.792481,0.712237,0.741126,False
+development,en09,en,Fertilizer dose for kharif sesame,1,mpkv_recommendations_2026_en:p2:c7,mpkv_recommendations_2026_en,2,en,0.962505,0.80119,0.906262,True
+development,en09,en,Fertilizer dose for kharif sesame,2,mpkv_recommendations_2024_en:p3:c11,mpkv_recommendations_2024_en,3,en,0.863767,0.78847,0.699635,False
+development,en09,en,Fertilizer dose for kharif sesame,3,mpkv_recommendations_2024_en:p2:c10,mpkv_recommendations_2024_en,2,en,0.86154,0.691707,1.0,False
+development,en09,en,Fertilizer dose for kharif sesame,4,mpkv_recommendations_2026_en:p2:c10,mpkv_recommendations_2026_en,2,en,0.861426,0.765966,0.764931,False
+development,en09,en,Fertilizer dose for kharif sesame,5,mpkv_recommendations_2023_en:p4:c21,mpkv_recommendations_2023_en,4,en,0.853746,0.786184,0.681811,False
+development,en10,en,Spray schedule for aphids and fruit borer on okra,1,mpkv_recommendations_2026_en:p5:c32,mpkv_recommendations_2026_en,5,en,1.0,0.856328,1.0,True
+development,en10,en,Spray schedule for aphids and fruit borer on okra,2,dbskkv_recommendations_2018_en:p6:c42,dbskkv_recommendations_2018_en,6,en,0.648428,0.766315,0.380187,False
+development,en10,en,Spray schedule for aphids and fruit borer on okra,3,mpkv_recommendations_2023_en:p7:c41,mpkv_recommendations_2023_en,7,en,0.63992,0.766434,0.358574,False
+development,en10,en,Spray schedule for aphids and fruit borer on okra,4,niphm_brinjal_ipm:p30:c45,niphm_brinjal_ipm,30,en,0.635136,0.787157,0.28696,False
+development,en10,en,Spray schedule for aphids and fruit borer on okra,5,niphm_brinjal_ipm:p18:c23,niphm_brinjal_ipm,18,en,0.62602,0.731048,0.42569,False
+development,en11,en,Drone spraying to control pod borer in chickpea,1,mpkv_recommendations_2026_en:p9:c66,mpkv_recommendations_2026_en,9,en,1.0,0.898935,1.0,True
+development,en11,en,Drone spraying to control pod borer in chickpea,2,mpkv_recommendations_2026_en:p9:c65,mpkv_recommendations_2026_en,9,en,0.834736,0.829864,0.791475,True
+development,en11,en,Drone spraying to control pod borer in chickpea,3,mpkv_recommendations_2026_en:p5:c34,mpkv_recommendations_2026_en,5,en,0.832817,0.853392,0.716969,True
+development,en11,en,Drone spraying to control pod borer in chickpea,4,mpkv_recommendations_2026_en:p5:c35,mpkv_recommendations_2026_en,5,en,0.765522,0.838932,0.591574,True
+development,en11,en,Drone spraying to control pod borer in chickpea,5,mpkv_recommendations_2026_en:p10:c67,mpkv_recommendations_2026_en,10,en,0.754168,0.829897,0.589958,True
+development,en12,en,Water requirement of garlic crop,1,mpkv_recommendations_2026_en:p7:c54,mpkv_recommendations_2026_en,7,en,1.0,0.814105,1.0,True
+development,en12,en,Water requirement of garlic crop,2,iimr_millets_gap_manual_en:p20:c16,iimr_millets_gap_manual_en,20,en,0.683395,0.690033,0.578064,False
+development,en12,en,Water requirement of garlic crop,3,pdkv_recommendations_2025_en:p12:c56,pdkv_recommendations_2025_en,12,en,0.671025,0.710834,0.48518,False
+development,en12,en,Water requirement of garlic crop,4,iimr_millets_gap_manual_en:p35:c67,iimr_millets_gap_manual_en,35,en,0.664502,0.692932,0.522196,False
+development,en12,en,Water requirement of garlic crop,5,mpkv_recommendations_2025_en:p7:c52,mpkv_recommendations_2025_en,7,en,0.643934,0.687899,0.485771,False
+development,en13,en,Powdery mildew disease in wheat treatment,1,mpkv_recommendations_2026_en:p6:c42,mpkv_recommendations_2026_en,6,en,1.0,0.839318,1.0,True
+development,en13,en,Powdery mildew disease in wheat treatment,2,pdkv_recommendations_2023_en:p7:c44,pdkv_recommendations_2023_en,7,en,0.837788,0.762659,0.834741,False
+development,en13,en,Powdery mildew disease in wheat treatment,3,mpkv_recommendations_2026_en:p6:c46,mpkv_recommendations_2026_en,6,en,0.80734,0.76133,0.762788,True
+development,en13,en,Powdery mildew disease in wheat treatment,4,mpkv_recommendations_2023_en:p8:c49,mpkv_recommendations_2023_en,8,en,0.698327,0.788381,0.405469,False
+development,en13,en,Powdery mildew disease in wheat treatment,5,mpkv_recommendations_2024_en:p8:c51,mpkv_recommendations_2024_en,8,en,0.683385,0.778147,0.40019,False
+development,en14,en,How to make compost from banana stems after harvest?,1,mpkv_recommendations_2026_en:p3:c17,mpkv_recommendations_2026_en,3,en,1.0,0.810825,1.0,True
+development,en14,en,How to make compost from banana stems after harvest?,2,mpkv_recommendations_2024_en:p4:c24,mpkv_recommendations_2024_en,4,en,0.579125,0.640507,0.376506,False
+development,en14,en,How to make compost from banana stems after harvest?,3,mpkv_recommendations_2023_en:p4:c18,mpkv_recommendations_2023_en,4,en,0.565941,0.643222,0.336714,False
+development,en14,en,How to make compost from banana stems after harvest?,4,mpkv_recommendations_2024_en:p5:c25,mpkv_recommendations_2024_en,5,en,0.544355,0.650489,0.264458,False
+development,en14,en,How to make compost from banana stems after harvest?,5,mpkv_recommendations_2026_en:p12:c82,mpkv_recommendations_2026_en,12,en,0.526312,0.598937,0.349107,False
+development,en15,en,Spacing for high density planting of fig,1,mpkv_recommendations_2026_en:p4:c22,mpkv_recommendations_2026_en,4,en,1.0,0.795705,1.0,True
+development,en15,en,Spacing for high density planting of fig,2,mpkv_recommendations_2025_en:p1:c2,mpkv_recommendations_2025_en,1,en,0.822578,0.675017,0.935358,False
+development,en15,en,Spacing for high density planting of fig,3,mpkv_recommendations_2024_en:p7:c34,mpkv_recommendations_2024_en,7,en,0.752873,0.690712,0.711819,False
+development,en15,en,Spacing for high density planting of fig,4,pdkv_recommendations_2025_en:p15:c74,pdkv_recommendations_2025_en,15,en,0.669777,0.66132,0.596362,False
+development,en15,en,Spacing for high density planting of fig,5,pdkv_recommendations_2023_en:p6:c37,pdkv_recommendations_2023_en,6,en,0.637283,0.721891,0.324956,False
+development,hi01,hi,सोयाबीन में तना मक्खी का नियंत्रण कैसे करें?,1,ppqs_soybean_ipm:p29:c51,ppqs_soybean_ipm,29,en,0.747984,0.747984,,True
+development,hi01,hi,सोयाबीन में तना मक्खी का नियंत्रण कैसे करें?,2,ppqs_soybean_ipm:p23:c33,ppqs_soybean_ipm,23,en,0.746906,0.746906,,False
+development,hi01,hi,सोयाबीन में तना मक्खी का नियंत्रण कैसे करें?,3,mpkv_recommendations_2025_en:p4:c31,mpkv_recommendations_2025_en,4,en,0.743976,0.743976,,False
+development,hi01,hi,सोयाबीन में तना मक्खी का नियंत्रण कैसे करें?,4,ppqs_soybean_ipm:p23:c34,ppqs_soybean_ipm,23,en,0.739108,0.739108,,False
+development,hi01,hi,सोयाबीन में तना मक्खी का नियंत्रण कैसे करें?,5,pdkv_recommendations_2025_en:p11:c48,pdkv_recommendations_2025_en,11,en,0.737805,0.737805,,False
+development,hi03,hi,सोयाबीन में गेरुआ रोग के लिए कौन सी दवा छिड़कें?,1,mpkv_recommendations_2023_en:p8:c52,mpkv_recommendations_2023_en,8,en,0.733831,0.733831,,False
+development,hi03,hi,सोयाबीन में गेरुआ रोग के लिए कौन सी दवा छिड़कें?,2,mpkv_recommendations_2026_mr:p10:c45,mpkv_recommendations_2026_mr,10,mr,0.72841,0.72841,,False
+development,hi03,hi,सोयाबीन में गेरुआ रोग के लिए कौन सी दवा छिड़कें?,3,mpkv_recommendations_2026_mr:p10:c47,mpkv_recommendations_2026_mr,10,mr,0.727,0.727,,False
+development,hi03,hi,सोयाबीन में गेरुआ रोग के लिए कौन सी दवा छिड़कें?,4,ppqs_soybean_ipm:p26:c40,ppqs_soybean_ipm,26,en,0.726809,0.726809,,True
+development,hi03,hi,सोयाबीन में गेरुआ रोग के लिए कौन सी दवा छिड़कें?,5,mpkv_recommendations_2026_mr:p10:c46,mpkv_recommendations_2026_mr,10,mr,0.71871,0.71871,,False
+development,hi05,hi,गन्ने में खरपतवार नियंत्रण के लिए कौन सा खरपतवारनाशी डालें?,1,mpkv_recommendations_2023_en:p7:c42,mpkv_recommendations_2023_en,7,en,0.713926,0.713926,,False
+development,hi05,hi,गन्ने में खरपतवार नियंत्रण के लिए कौन सा खरपतवारनाशी डालें?,2,mpkv_recommendations_2026_en:p1:c1,mpkv_recommendations_2026_en,1,en,0.707422,0.707422,,True
+development,hi05,hi,गन्ने में खरपतवार नियंत्रण के लिए कौन सा खरपतवारनाशी डालें?,3,mpkv_recommendations_2024_en:p4:c24,mpkv_recommendations_2024_en,4,en,0.705328,0.705328,,False
+development,hi05,hi,गन्ने में खरपतवार नियंत्रण के लिए कौन सा खरपतवारनाशी डालें?,4,mpkv_recommendations_2024_en:p8:c48,mpkv_recommendations_2024_en,8,en,0.70369,0.70369,,False
+development,hi05,hi,गन्ने में खरपतवार नियंत्रण के लिए कौन सा खरपतवारनाशी डालें?,5,dbskkv_recommendations_2018_en:p6:c43,dbskkv_recommendations_2018_en,6,en,0.696581,0.696581,,False
+development,hi06,hi,चने में फली छेदक के लिए ड्रोन से छिड़काव,1,mpkv_recommendations_2026_en:p10:c67,mpkv_recommendations_2026_en,10,en,0.795878,0.795878,,True
+development,hi06,hi,चने में फली छेदक के लिए ड्रोन से छिड़काव,2,mpkv_recommendations_2026_en:p9:c66,mpkv_recommendations_2026_en,9,en,0.792156,0.792156,,True
+development,hi06,hi,चने में फली छेदक के लिए ड्रोन से छिड़काव,3,mpkv_recommendations_2026_en:p6:c39,mpkv_recommendations_2026_en,6,en,0.785019,0.785019,,False
+development,hi06,hi,चने में फली छेदक के लिए ड्रोन से छिड़काव,4,mpkv_recommendations_2025_en:p7:c53,mpkv_recommendations_2025_en,7,en,0.78017,0.78017,,False
+development,hi06,hi,चने में फली छेदक के लिए ड्रोन से छिड़काव,5,mpkv_recommendations_2024_en:p8:c53,mpkv_recommendations_2024_en,8,en,0.760386,0.760386,,False
+development,mr01,mr,ऊसातील तण नियंत्रणासाठी कोणते तणनाशक वापरावे?,1,mpkv_recommendations_2026_mr:p1:c1,mpkv_recommendations_2026_mr,1,mr,0.933642,0.686049,1.0,True
+development,mr01,mr,ऊसातील तण नियंत्रणासाठी कोणते तणनाशक वापरावे?,2,mpkv_recommendations_2026_mr:p10:c46,mpkv_recommendations_2026_mr,10,mr,0.566591,0.70812,0.0,False
+development,mr01,mr,ऊसातील तण नियंत्रणासाठी कोणते तणनाशक वापरावे?,3,mpkv_recommendations_2026_mr:p10:c47,mpkv_recommendations_2026_mr,10,mr,0.562435,0.705335,0.0,False
+development,mr01,mr,ऊसातील तण नियंत्रणासाठी कोणते तणनाशक वापरावे?,4,mpkv_recommendations_2026_mr:p10:c45,mpkv_recommendations_2026_mr,10,mr,0.550544,0.697371,0.0,False
+development,mr01,mr,ऊसातील तण नियंत्रणासाठी कोणते तणनाशक वापरावे?,5,mpkv_recommendations_2024_en:p8:c52,mpkv_recommendations_2024_en,8,en,0.550346,0.697238,0.0,False
+development,mr02,mr,सोयाबीनवरील खोडमाशीचे नियंत्रण कसे करावे?,1,ppqs_soybean_ipm:p22:c29,ppqs_soybean_ipm,22,en,0.564211,0.752243,0.0,False
+development,mr02,mr,सोयाबीनवरील खोडमाशीचे नियंत्रण कसे करावे?,2,mpkv_recommendations_2025_en:p4:c31,mpkv_recommendations_2025_en,4,en,0.563048,0.751464,0.0,False
+development,mr02,mr,सोयाबीनवरील खोडमाशीचे नियंत्रण कसे करावे?,3,ppqs_soybean_ipm:p23:c33,ppqs_soybean_ipm,23,en,0.55589,0.74667,0.0,False
+development,mr02,mr,सोयाबीनवरील खोडमाशीचे नियंत्रण कसे करावे?,4,pdkv_recommendations_2025_en:p11:c48,pdkv_recommendations_2025_en,11,en,0.536472,0.733665,0.0,False
+development,mr02,mr,सोयाबीनवरील खोडमाशीचे नियंत्रण कसे करावे?,5,ppqs_soybean_ipm:p26:c41,ppqs_soybean_ipm,26,en,0.532746,0.731169,0.0,False
+development,mr04,mr,"भेंडीवरील मावा, तुडतुडे आणि फळ पोखरणारी अळी यांचे नियंत्रण",1,mpkv_recommendations_2026_mr:p8:c35,mpkv_recommendations_2026_mr,8,mr,0.98386,0.801108,1.0,True
+development,mr04,mr,"भेंडीवरील मावा, तुडतुडे आणि फळ पोखरणारी अळी यांचे नियंत्रण",2,mpkv_recommendations_2026_mr:p9:c40,mpkv_recommendations_2026_mr,9,mr,0.818831,0.757871,0.734693,False
+development,mr04,mr,"भेंडीवरील मावा, तुडतुडे आणि फळ पोखरणारी अळी यांचे नियंत्रण",3,niphm_brinjal_ipm:p32:c49,niphm_brinjal_ipm,32,en,0.6,0.812955,0.0,False
+development,mr04,mr,"भेंडीवरील मावा, तुडतुडे आणि फळ पोखरणारी अळी यांचे नियंत्रण",4,niphm_brinjal_ipm:p29:c42,niphm_brinjal_ipm,29,en,0.59739,0.811039,0.0,False
+development,mr04,mr,"भेंडीवरील मावा, तुडतुडे आणि फळ पोखरणारी अळी यांचे नियंत्रण",5,mpkv_recommendations_2026_mr:p9:c43,mpkv_recommendations_2026_mr,9,mr,0.589027,0.804901,0.0,False
+development,mr05,mr,केळीच्या खोडापासून कंपोस्ट खत कसे तयार करावे?,1,mpkv_recommendations_2026_mr:p5:c19,mpkv_recommendations_2026_mr,5,mr,1.0,0.768936,1.0,True
+development,mr05,mr,केळीच्या खोडापासून कंपोस्ट खत कसे तयार करावे?,2,mpkv_recommendations_2026_mr:p4:c16,mpkv_recommendations_2026_mr,4,mr,0.584545,0.599312,0.466554,False
+development,mr05,mr,केळीच्या खोडापासून कंपोस्ट खत कसे तयार करावे?,3,mpkv_recommendations_2026_mr:p2:c10,mpkv_recommendations_2026_mr,2,mr,0.5816,0.624,0.385662,False
+development,mr05,mr,केळीच्या खोडापासून कंपोस्ट खत कसे तयार करावे?,4,mpkv_recommendations_2026_mr:p4:c17,mpkv_recommendations_2026_mr,4,mr,0.546983,0.586631,0.410417,False
+development,mr05,mr,केळीच्या खोडापासून कंपोस्ट खत कसे तयार करावे?,5,mpkv_recommendations_2026_mr:p1:c3,mpkv_recommendations_2026_mr,1,mr,0.544954,0.619038,0.308825,False
+development,mr06,mr,गव्हावरील भुरी रोगाचे नियंत्रण,1,mpkv_recommendations_2026_mr:p10:c45,mpkv_recommendations_2026_mr,10,mr,0.9822,0.745742,1.0,True
+development,mr06,mr,गव्हावरील भुरी रोगाचे नियंत्रण,2,mpkv_recommendations_2026_mr:p10:c49,mpkv_recommendations_2026_mr,10,mr,0.808023,0.75824,0.520059,True
+development,mr06,mr,गव्हावरील भुरी रोगाचे नियंत्रण,3,mpkv_recommendations_2026_mr:p10:c46,mpkv_recommendations_2026_mr,10,mr,0.739095,0.709844,0.520059,False
+development,mr06,mr,गव्हावरील भुरी रोगाचे नियंत्रण,4,ppqs_cotton_ipm:p44:c113,ppqs_cotton_ipm,44,en,0.575645,0.74114,0.0,False
+development,mr06,mr,गव्हावरील भुरी रोगाचे नियंत्रण,5,mpkv_recommendations_2026_mr:p10:c48,mpkv_recommendations_2026_mr,10,mr,0.550937,0.723792,0.0,False
+development,mr07,mr,हरभऱ्यावरील घाटेअळीचे नियंत्रण कसे करावे?,1,mpkv_recommendations_2026_mr:p9:c43,mpkv_recommendations_2026_mr,9,mr,0.590069,0.705446,0.0,False
+development,mr07,mr,हरभऱ्यावरील घाटेअळीचे नियंत्रण कसे करावे?,2,mpkv_recommendations_2026_mr:p15:c71,mpkv_recommendations_2026_mr,15,mr,0.586429,0.703114,0.0,True
+development,mr07,mr,हरभऱ्यावरील घाटेअळीचे नियंत्रण कसे करावे?,3,mpkv_recommendations_2026_mr:p16:c73,mpkv_recommendations_2026_mr,16,mr,0.56154,0.687165,0.0,False
+development,mr07,mr,हरभऱ्यावरील घाटेअळीचे नियंत्रण कसे करावे?,4,mpkv_recommendations_2026_mr:p8:c37,mpkv_recommendations_2026_mr,8,mr,0.531336,0.667811,0.0,True
+development,mr07,mr,हरभऱ्यावरील घाटेअळीचे नियंत्रण कसे करावे?,5,ppqs_chickpea_ipm:p27:c47,ppqs_chickpea_ipm,27,en,0.530038,0.666979,0.0,False
+tuning,t01,en,How to manage shoot and fruit borer in brinjal?,1,niphm_brinjal_ipm:p18:c23,niphm_brinjal_ipm,18,en,0.961682,0.79937,1.0,False
+tuning,t01,en,How to manage shoot and fruit borer in brinjal?,2,niphm_brinjal_ipm:p30:c45,niphm_brinjal_ipm,30,en,0.795904,0.807347,0.561311,True
+tuning,t01,en,How to manage shoot and fruit borer in brinjal?,3,niphm_brinjal_ipm:p32:c49,niphm_brinjal_ipm,32,en,0.705445,0.830892,0.263612,False
+tuning,t01,en,How to manage shoot and fruit borer in brinjal?,4,niphm_brinjal_ipm:p8:c0,niphm_brinjal_ipm,8,en,0.703095,0.749182,0.506055,True
+tuning,t01,en,How to manage shoot and fruit borer in brinjal?,5,niphm_brinjal_ipm:p31:c46,niphm_brinjal_ipm,31,en,0.696059,0.807446,0.311401,False
+tuning,t02,en,Integrated management of pod borer in chickpea,1,mpkv_recommendations_2026_en:p9:c66,mpkv_recommendations_2026_en,9,en,0.998799,0.808175,1.0,False
+tuning,t02,en,Integrated management of pod borer in chickpea,2,pdkv_recommendations_2025_en:p11:c46,pdkv_recommendations_2025_en,11,en,0.97149,0.804856,0.944207,False
+tuning,t02,en,Integrated management of pod borer in chickpea,3,ppqs_chickpea_ipm:p27:c45,ppqs_chickpea_ipm,27,en,0.881513,0.781799,0.805986,True
+tuning,t02,en,Integrated management of pod borer in chickpea,4,mpkv_recommendations_2026_en:p5:c36,mpkv_recommendations_2026_en,5,en,0.813118,0.766628,0.692059,False
+tuning,t02,en,Integrated management of pod borer in chickpea,5,mpkv_recommendations_2026_en:p5:c34,mpkv_recommendations_2026_en,5,en,0.804496,0.747076,0.744038,False
+tuning,t03,en,How can wilt disease of chickpea be managed?,1,mpkv_recommendations_2026_en:p6:c43,mpkv_recommendations_2026_en,6,en,0.962881,0.818529,0.907202,False
+tuning,t03,en,How can wilt disease of chickpea be managed?,2,ppqs_chickpea_ipm:p22:c30,ppqs_chickpea_ipm,22,en,0.857863,0.731097,0.920634,True
+tuning,t03,en,How can wilt disease of chickpea be managed?,3,mpkv_recommendations_2025_en:p8:c61,mpkv_recommendations_2025_en,8,en,0.826155,0.680841,1.0,False
+tuning,t03,en,How can wilt disease of chickpea be managed?,4,ppqs_chickpea_ipm:p27:c46,ppqs_chickpea_ipm,27,en,0.792435,0.74774,0.704533,True
+tuning,t03,en,How can wilt disease of chickpea be managed?,5,ppqs_chickpea_ipm:p11:c1,ppqs_chickpea_ipm,11,en,0.692841,0.696203,0.618225,True
+tuning,t04,en,Control measures for leaf miner in groundnut,1,ppqs_groundnut_ipm:p31:c52,ppqs_groundnut_ipm,31,en,0.998943,0.812101,1.0,True
+tuning,t04,en,Control measures for leaf miner in groundnut,2,ppqs_groundnut_ipm:p36:c67,ppqs_groundnut_ipm,36,en,0.955067,0.787463,0.977137,True
+tuning,t04,en,Control measures for leaf miner in groundnut,3,ppqs_groundnut_ipm:p35:c66,ppqs_groundnut_ipm,35,en,0.943308,0.789784,0.939559,True
+tuning,t04,en,Control measures for leaf miner in groundnut,4,ppqs_groundnut_ipm:p36:c68,ppqs_groundnut_ipm,36,en,0.898641,0.780025,0.862284,True
+tuning,t04,en,Control measures for leaf miner in groundnut,5,pdkv_recommendations_2023_en:p7:c47,pdkv_recommendations_2023_en,7,en,0.889222,0.803785,0.755005,False
+tuning,t05,en,Early and late leaf spot (tikka) disease of groundnut,1,ppqs_groundnut_ipm:p57:c106,ppqs_groundnut_ipm,57,en,0.966365,0.819186,0.915912,True
+tuning,t05,en,Early and late leaf spot (tikka) disease of groundnut,2,ppqs_groundnut_ipm:p28:c45,ppqs_groundnut_ipm,28,en,0.885149,0.731778,1.0,True
+tuning,t05,en,Early and late leaf spot (tikka) disease of groundnut,3,ppqs_groundnut_ipm:p26:c39,ppqs_groundnut_ipm,26,en,0.877647,0.740932,0.951174,True
+tuning,t05,en,Early and late leaf spot (tikka) disease of groundnut,4,ppqs_groundnut_ipm:p35:c66,ppqs_groundnut_ipm,35,en,0.767932,0.715452,0.760589,True
+tuning,t05,en,Early and late leaf spot (tikka) disease of groundnut,5,ppqs_groundnut_ipm:p19:c19,ppqs_groundnut_ipm,19,en,0.74662,0.738783,0.630669,True
+tuning,t06,en,How to control blast disease in paddy?,1,mpkv_recommendations_2025_en:p4:c33,mpkv_recommendations_2025_en,4,en,1.0,0.782106,1.0,False
+tuning,t06,en,How to control blast disease in paddy?,2,mpkv_recommendations_2023_en:p8:c50,mpkv_recommendations_2023_en,8,en,0.782957,0.737102,0.604148,False
+tuning,t06,en,How to control blast disease in paddy?,3,mpkv_recommendations_2024_en:p1:c4,mpkv_recommendations_2024_en,1,en,0.704679,0.67177,0.621495,False
+tuning,t06,en,How to control blast disease in paddy?,4,ppqs_rice_ipm:p18:c21,ppqs_rice_ipm,18,en,0.678554,0.682693,0.520565,True
+tuning,t06,en,How to control blast disease in paddy?,5,mpkv_recommendations_2025_en:p2:c14,mpkv_recommendations_2025_en,2,en,0.670002,0.64726,0.614726,False
+tuning,t07,en,Brown planthopper management in rice,1,ppqs_rice_ipm:p21:c33,ppqs_rice_ipm,21,en,0.997631,0.776737,1.0,True
+tuning,t07,en,Brown planthopper management in rice,2,ppqs_rice_ipm:p18:c20,ppqs_rice_ipm,18,en,0.874742,0.755807,0.774494,True
+tuning,t07,en,Brown planthopper management in rice,3,ppqs_rice_ipm:p23:c38,ppqs_rice_ipm,23,en,0.707743,0.770418,0.299955,False
+tuning,t07,en,Brown planthopper management in rice,4,dbskkv_recommendations_2018_en:p7:c44,dbskkv_recommendations_2018_en,7,en,0.690459,0.74511,0.355553,False
+tuning,t07,en,Brown planthopper management in rice,5,ppqs_rice_ipm:p50:c95,ppqs_rice_ipm,50,en,0.662751,0.688453,0.50749,False
+tuning,t08,en,Granular insecticide for rice stem borer,1,dbskkv_recommendations_2018_en:p7:c44,dbskkv_recommendations_2018_en,7,en,0.999615,0.766326,1.0,True
+tuning,t08,en,Granular insecticide for rice stem borer,2,mpkv_recommendations_2023_en:p7:c42,mpkv_recommendations_2023_en,7,en,0.851161,0.737856,0.735428,False
+tuning,t08,en,Granular insecticide for rice stem borer,3,ppqs_rice_ipm:p20:c30,ppqs_rice_ipm,20,en,0.787071,0.700321,0.715696,True
+tuning,t08,en,Granular insecticide for rice stem borer,4,ppqs_rice_ipm:p23:c38,ppqs_rice_ipm,23,en,0.769157,0.723349,0.584721,True
+tuning,t08,en,Granular insecticide for rice stem borer,5,ppqs_rice_ipm:p24:c40,ppqs_rice_ipm,24,en,0.747803,0.70556,0.597917,True
+tuning,t09,en,Pink bollworm management in Bt cotton,1,ppqs_cotton_ipm:p38:c99,ppqs_cotton_ipm,38,en,0.853959,0.705424,0.971038,True
+tuning,t09,en,Pink bollworm management in Bt cotton,2,mpkv_recommendations_2025_en:p1:c2,mpkv_recommendations_2025_en,1,en,0.814608,0.749458,0.705473,False
+tuning,t09,en,Pink bollworm management in Bt cotton,3,mpkv_recommendations_2024_en:p8:c50,mpkv_recommendations_2024_en,8,en,0.814282,0.793956,0.535706,True
+tuning,t09,en,Pink bollworm management in Bt cotton,4,ppqs_cotton_ipm:p10:c1,ppqs_cotton_ipm,10,en,0.802988,0.664234,1.0,True
+tuning,t09,en,Pink bollworm management in Bt cotton,5,ppqs_cotton_ipm:p37:c95,ppqs_cotton_ipm,37,en,0.793795,0.724771,0.747171,False
+tuning,t10,en,How to control whitefly in cotton?,1,ppqs_cotton_ipm:p45:c115,ppqs_cotton_ipm,45,en,0.959408,0.745381,0.99191,True
+tuning,t10,en,How to control whitefly in cotton?,2,ppqs_cotton_ipm:p39:c100,ppqs_cotton_ipm,39,en,0.897802,0.697014,1.0,True
+tuning,t10,en,How to control whitefly in cotton?,3,ppqs_cotton_ipm:p48:c126,ppqs_cotton_ipm,48,en,0.81012,0.773245,0.5253,True
+tuning,t10,en,How to control whitefly in cotton?,4,ppqs_cotton_ipm:p37:c95,ppqs_cotton_ipm,37,en,0.762252,0.7236,0.572021,False
+tuning,t10,en,How to control whitefly in cotton?,5,ppqs_cotton_ipm:p36:c92,ppqs_cotton_ipm,36,en,0.729533,0.681214,0.632283,False
+tuning,t11,en,Fertilizer dose for Bt cotton in north India,1,pdkv_recommendations_2023_en:p4:c14,pdkv_recommendations_2023_en,4,en,1.0,0.805014,1.0,False
+tuning,t11,en,Fertilizer dose for Bt cotton in north India,2,pdkv_recommendations_2025_en:p8:c19,pdkv_recommendations_2025_en,8,en,0.848153,0.769728,0.734499,False
+tuning,t11,en,Fertilizer dose for Bt cotton in north India,3,pdkv_recommendations_2025_en:p9:c24,pdkv_recommendations_2025_en,9,en,0.84559,0.774043,0.714136,False
+tuning,t11,en,Fertilizer dose for Bt cotton in north India,4,pdkv_recommendations_2025_en:p9:c25,pdkv_recommendations_2025_en,9,en,0.842957,0.773576,0.709064,False
+tuning,t11,en,Fertilizer dose for Bt cotton in north India,5,pdkv_recommendations_2023_en:p4:c13,pdkv_recommendations_2023_en,4,en,0.831755,0.775595,0.674529,False
+tuning,t12,en,When should cotton be irrigated?,1,ppqs_cotton_ipm:p36:c92,ppqs_cotton_ipm,36,en,0.849035,0.628297,0.879938,False
+tuning,t12,en,When should cotton be irrigated?,2,mpkv_recommendations_2025_en:p1:c2,mpkv_recommendations_2025_en,1,en,0.849,0.641672,0.837073,False
+tuning,t12,en,When should cotton be irrigated?,3,mpkv_recommendations_2026_en:p6:c39,mpkv_recommendations_2026_en,6,en,0.824666,0.629932,0.813783,False
+tuning,t12,en,When should cotton be irrigated?,4,ppqs_cotton_ipm:p35:c91,ppqs_cotton_ipm,35,en,0.819245,0.610232,0.863232,False
+tuning,t12,en,When should cotton be irrigated?,5,ppqs_cotton_ipm:p49:c129,ppqs_cotton_ipm,49,en,0.773065,0.623325,0.705909,False
+tuning,t13,en,Herbicides for weed control in cotton,1,ppqs_cotton_ipm:p77:c179,ppqs_cotton_ipm,77,en,0.806031,0.817245,0.515079,False
+tuning,t13,en,Herbicides for weed control in cotton,2,ppqs_cotton_ipm:p46:c119,ppqs_cotton_ipm,46,en,0.802771,0.759901,0.687627,False
+tuning,t13,en,Herbicides for weed control in cotton,3,mpkv_recommendations_2024_en:p3:c14,mpkv_recommendations_2024_en,3,en,0.70426,0.728281,0.540988,False
+tuning,t13,en,Herbicides for weed control in cotton,4,ppqs_cotton_ipm:p36:c92,ppqs_cotton_ipm,36,en,0.700279,0.692519,0.643725,False
+tuning,t13,en,Herbicides for weed control in cotton,5,ppqs_cotton_ipm:p65:c154,ppqs_cotton_ipm,65,en,0.692333,0.785262,0.331617,False
+tuning,t14,en,Practices for clean cotton picking,1,ppqs_cotton_ipm:p48:c124,ppqs_cotton_ipm,48,en,0.954345,0.696291,0.951224,False
+tuning,t14,en,Practices for clean cotton picking,2,ppqs_cotton_ipm:p49:c129,ppqs_cotton_ipm,49,en,0.941791,0.674386,1.0,False
+tuning,t14,en,Practices for clean cotton picking,3,ppqs_cotton_ipm:p36:c92,ppqs_cotton_ipm,36,en,0.878018,0.64165,0.960363,False
+tuning,t14,en,Practices for clean cotton picking,4,ppqs_cotton_ipm:p36:c93,ppqs_cotton_ipm,36,en,0.853541,0.668885,0.799504,False
+tuning,t14,en,Practices for clean cotton picking,5,ppqs_cotton_ipm:p10:c2,ppqs_cotton_ipm,10,en,0.814254,0.628424,0.84935,False
+tuning,t15,en,Best sowing time and seed rate for pearl millet,1,iimr_millets_gap_manual_en:p29:c40,iimr_millets_gap_manual_en,29,en,0.992435,0.789715,1.0,True
+tuning,t15,en,Best sowing time and seed rate for pearl millet,2,iimr_millets_gap_manual_en:p29:c39,iimr_millets_gap_manual_en,29,en,0.941473,0.790611,0.869675,True
+tuning,t15,en,Best sowing time and seed rate for pearl millet,3,iimr_millets_gap_manual_en:p32:c56,iimr_millets_gap_manual_en,32,en,0.84988,0.77022,0.707093,False
+tuning,t15,en,Best sowing time and seed rate for pearl millet,4,iimr_millets_gap_manual_en:p36:c74,iimr_millets_gap_manual_en,36,en,0.827721,0.753496,0.706153,True
+tuning,t15,en,Best sowing time and seed rate for pearl millet,5,iimr_millets_gap_manual_en:p30:c45,iimr_millets_gap_manual_en,30,en,0.754902,0.737177,0.577247,False
+tuning,t16,en,Shoot fly control in sorghum,1,iimr_millets_gap_manual_en:p60:c154,iimr_millets_gap_manual_en,60,en,1.0,0.813154,1.0,True
+tuning,t16,en,Shoot fly control in sorghum,2,iimr_millets_gap_manual_en:p62:c158,iimr_millets_gap_manual_en,62,en,0.828502,0.775629,0.696123,False
+tuning,t16,en,Shoot fly control in sorghum,3,iimr_millets_gap_manual_en:p61:c155,iimr_millets_gap_manual_en,61,en,0.803728,0.761084,0.682584,True
+tuning,t16,en,Shoot fly control in sorghum,4,iimr_millets_gap_manual_en:p61:c156,iimr_millets_gap_manual_en,61,en,0.786926,0.688077,0.883513,True
+tuning,t16,en,Shoot fly control in sorghum,5,iimr_millets_gap_manual_en:p60:c153,iimr_millets_gap_manual_en,60,en,0.753536,0.70197,0.753809,True
+tuning,t17,en,Blast disease management in finger millet (ragi),1,iimr_millets_gap_manual_en:p85:c232,iimr_millets_gap_manual_en,85,en,0.996454,0.830274,0.991136,True
+tuning,t17,en,Blast disease management in finger millet (ragi),2,iimr_millets_gap_manual_en:p84:c230,iimr_millets_gap_manual_en,84,en,0.91954,0.767352,1.0,True
+tuning,t17,en,Blast disease management in finger millet (ragi),3,iimr_millets_gap_manual_en:p86:c235,iimr_millets_gap_manual_en,86,en,0.878864,0.749163,0.956456,False
+tuning,t17,en,Blast disease management in finger millet (ragi),4,iimr_millets_gap_manual_en:p85:c231,iimr_millets_gap_manual_en,85,en,0.7837,0.700273,0.874837,True
+tuning,t17,en,Blast disease management in finger millet (ragi),5,mpkv_recommendations_2025_en:p4:c33,mpkv_recommendations_2025_en,4,en,0.729889,0.755767,0.562908,False
+tuning,t18,en,Fertilizer recommendation for kodo millet,1,iimr_millets_gap_manual_en:p110:c310,iimr_millets_gap_manual_en,110,en,0.806969,0.676264,0.91308,False
+tuning,t18,en,Fertilizer recommendation for kodo millet,2,mpkv_recommendations_2026_en:p3:c19,mpkv_recommendations_2026_en,3,en,0.80589,0.773615,0.585524,False
+tuning,t18,en,Fertilizer recommendation for kodo millet,3,iimr_millets_gap_manual_en:p112:c320,iimr_millets_gap_manual_en,112,en,0.78919,0.689693,0.823819,True
+tuning,t18,en,Fertilizer recommendation for kodo millet,4,iimr_millets_gap_manual_en:p113:c323,iimr_millets_gap_manual_en,113,en,0.788441,0.636335,1.0,False
+tuning,t18,en,Fertilizer recommendation for kodo millet,5,iimr_millets_gap_manual_en:p113:c325,iimr_millets_gap_manual_en,113,en,0.785322,0.657815,0.920525,False
+tuning,t19,en,Primary processing and dehulling of small millets,1,iimr_millets_gap_manual_en:p122:c358,iimr_millets_gap_manual_en,122,en,0.950297,0.733945,1.0,True
+tuning,t19,en,Primary processing and dehulling of small millets,2,pdkv_recommendations_2023_en:p8:c54,pdkv_recommendations_2023_en,8,en,0.752145,0.768326,0.380362,False
+tuning,t19,en,Primary processing and dehulling of small millets,3,iimr_millets_gap_manual_en:p16:c1,iimr_millets_gap_manual_en,16,en,0.70384,0.704049,0.491905,False
+tuning,t19,en,Primary processing and dehulling of small millets,4,iimr_millets_gap_manual_en:p16:c0,iimr_millets_gap_manual_en,16,en,0.690912,0.699206,0.477086,False
+tuning,t19,en,Primary processing and dehulling of small millets,5,iimr_millets_gap_manual_en:p22:c21,iimr_millets_gap_manual_en,22,en,0.632955,0.643259,0.534391,False
+tuning,t20,en,Bakery products such as cookies and muffins from millet flour,1,mpkv_recommendations_2025_en:p5:c39,mpkv_recommendations_2025_en,5,en,0.963592,0.732291,0.965403,False
+tuning,t20,en,Bakery products such as cookies and muffins from millet flour,2,mpkv_recommendations_2024_en:p7:c44,mpkv_recommendations_2024_en,7,en,0.878306,0.68029,0.940001,True
+tuning,t20,en,Bakery products such as cookies and muffins from millet flour,3,pdkv_recommendations_2025_en:p13:c61,pdkv_recommendations_2025_en,13,en,0.874513,0.677475,0.940687,True
+tuning,t20,en,Bakery products such as cookies and muffins from millet flour,4,mpkv_recommendations_2024_en:p8:c46,mpkv_recommendations_2024_en,8,en,0.858858,0.650215,1.0,False
+tuning,t20,en,Bakery products such as cookies and muffins from millet flour,5,mpkv_recommendations_2023_en:p6:c36,mpkv_recommendations_2023_en,6,en,0.833846,0.747914,0.584616,True
+tuning,t21,en,New rabi sorghum variety released by PDKV Akola,1,pdkv_recommendations_2025_en:p15:c75,pdkv_recommendations_2025_en,15,en,0.937186,0.752312,1.0,False
+tuning,t21,en,New rabi sorghum variety released by PDKV Akola,2,pdkv_recommendations_2025_en:p1:c1,pdkv_recommendations_2025_en,1,en,0.915849,0.801615,0.789622,True
+tuning,t21,en,New rabi sorghum variety released by PDKV Akola,3,pdkv_recommendations_2025_en:p4:c4,pdkv_recommendations_2025_en,4,en,0.782161,0.794154,0.479163,False
+tuning,t21,en,New rabi sorghum variety released by PDKV Akola,4,pdkv_recommendations_2023_en:p2:c2,pdkv_recommendations_2023_en,2,en,0.728359,0.762292,0.446144,False
+tuning,t21,en,New rabi sorghum variety released by PDKV Akola,5,pdkv_recommendations_2023_en:p1:c0,pdkv_recommendations_2023_en,1,en,0.723357,0.696382,0.643571,False
+tuning,t22,en,Fruit bagging of Kesar mango,1,mpkv_recommendations_2023_en:p5:c24,mpkv_recommendations_2023_en,5,en,1.0,0.817223,1.0,True
+tuning,t22,en,Fruit bagging of Kesar mango,2,mpkv_recommendations_2023_en:p7:c40,mpkv_recommendations_2023_en,7,en,0.728444,0.714539,0.636752,False
+tuning,t22,en,Fruit bagging of Kesar mango,3,mpkv_recommendations_2026_en:p6:c40,mpkv_recommendations_2026_en,6,en,0.70346,0.67412,0.698542,False
+tuning,t22,en,Fruit bagging of Kesar mango,4,dbskkv_recommendations_2018_en:p6:c37,dbskkv_recommendations_2018_en,6,en,0.697533,0.679784,0.666311,False
+tuning,t22,en,Fruit bagging of Kesar mango,5,mpkv_recommendations_2024_en:p7:c34,mpkv_recommendations_2024_en,7,en,0.677807,0.6659,0.659675,False
+tuning,t23,en,How to control thrips in onion?,1,mpkv_recommendations_2026_en:p5:c37,mpkv_recommendations_2026_en,5,en,0.847913,0.681304,0.886973,False
+tuning,t23,en,How to control thrips in onion?,2,pdkv_recommendations_2025_en:p11:c44,pdkv_recommendations_2025_en,11,en,0.843425,0.771572,0.608562,True
+tuning,t23,en,How to control thrips in onion?,3,mpkv_recommendations_2026_en:p5:c38,mpkv_recommendations_2026_en,5,en,0.80055,0.673261,0.792374,False
+tuning,t23,en,How to control thrips in onion?,4,mpkv_recommendations_2025_en:p5:c41,mpkv_recommendations_2025_en,5,en,0.721207,0.637079,0.701113,False
+tuning,t23,en,How to control thrips in onion?,5,pdkv_recommendations_2025_en:p15:c81,pdkv_recommendations_2025_en,15,en,0.718909,0.534162,1.0,False
+tuning,t24,en,Sowing linseed on broad bed furrow,1,pdkv_recommendations_2025_en:p7:c16,pdkv_recommendations_2025_en,7,en,1.0,0.75187,1.0,True
+tuning,t24,en,Sowing linseed on broad bed furrow,2,pdkv_recommendations_2025_en:p7:c13,pdkv_recommendations_2025_en,7,en,0.83297,0.707774,0.745098,False
+tuning,t24,en,Sowing linseed on broad bed furrow,3,iimr_millets_gap_manual_en:p29:c40,iimr_millets_gap_manual_en,29,en,0.7583,0.65908,0.738053,False
+tuning,t24,en,Sowing linseed on broad bed furrow,4,pdkv_recommendations_2023_en:p6:c37,pdkv_recommendations_2023_en,6,en,0.687099,0.712125,0.364367,False
+tuning,t24,en,Sowing linseed on broad bed furrow,5,pdkv_recommendations_2023_en:p7:c44,pdkv_recommendations_2023_en,7,en,0.604667,0.705294,0.183485,False
+tuning,t25,en,Drip irrigation for suru sugarcane,1,mpkv_recommendations_2023_en:p2:c4,mpkv_recommendations_2023_en,2,en,1.0,0.785392,1.0,True
+tuning,t25,en,Drip irrigation for suru sugarcane,2,mpkv_recommendations_2024_en:p6:c30,mpkv_recommendations_2024_en,6,en,0.73717,0.744988,0.46769,False
+tuning,t25,en,Drip irrigation for suru sugarcane,3,mpkv_recommendations_2023_en:p9:c55,mpkv_recommendations_2023_en,9,en,0.731691,0.715028,0.54651,False
+tuning,t25,en,Drip irrigation for suru sugarcane,4,mpkv_recommendations_2024_en:p6:c29,mpkv_recommendations_2024_en,6,en,0.729789,0.724147,0.513599,False
+tuning,t25,en,Drip irrigation for suru sugarcane,5,mpkv_recommendations_2024_en:p9:c58,mpkv_recommendations_2024_en,9,en,0.718774,0.723673,0.487522,False
+tuning,t26,en,Spray to increase cashew nut yield,1,dbskkv_recommendations_2018_en:p3:c14,dbskkv_recommendations_2018_en,3,en,0.97268,0.799269,0.986617,True
+tuning,t26,en,Spray to increase cashew nut yield,2,dbskkv_recommendations_2018_en:p6:c43,dbskkv_recommendations_2018_en,6,en,0.915778,0.74781,1.0,False
+tuning,t26,en,Spray to increase cashew nut yield,3,dbskkv_recommendations_2018_en:p2:c5,dbskkv_recommendations_2018_en,2,en,0.659031,0.817426,0.147577,True
+tuning,t26,en,Spray to increase cashew nut yield,4,mpkv_recommendations_2026_en:p10:c68,mpkv_recommendations_2026_en,10,en,0.633633,0.687482,0.477102,False
+tuning,t26,en,Spray to increase cashew nut yield,5,pdkv_recommendations_2025_en:p7:c13,pdkv_recommendations_2025_en,7,en,0.62869,0.751001,0.272631,False
+tuning,t27,hi,बैंगन में तना एवं फल छेदक कीट का प्रबंधन कैसे करें?,1,niphm_brinjal_ipm:p32:c49,niphm_brinjal_ipm,32,en,0.807289,0.807289,,False
+tuning,t27,hi,बैंगन में तना एवं फल छेदक कीट का प्रबंधन कैसे करें?,2,niphm_brinjal_ipm:p36:c57,niphm_brinjal_ipm,36,en,0.779429,0.779429,,False
+tuning,t27,hi,बैंगन में तना एवं फल छेदक कीट का प्रबंधन कैसे करें?,3,niphm_brinjal_ipm:p31:c46,niphm_brinjal_ipm,31,en,0.776849,0.776849,,False
+tuning,t27,hi,बैंगन में तना एवं फल छेदक कीट का प्रबंधन कैसे करें?,4,niphm_brinjal_ipm:p30:c45,niphm_brinjal_ipm,30,en,0.773269,0.773269,,True
+tuning,t27,hi,बैंगन में तना एवं फल छेदक कीट का प्रबंधन कैसे करें?,5,niphm_brinjal_ipm:p29:c42,niphm_brinjal_ipm,29,en,0.77296,0.77296,,False
+tuning,t28,hi,चने में फली छेदक इल्ली का नियंत्रण,1,mpkv_recommendations_2026_mr:p9:c43,mpkv_recommendations_2026_mr,9,mr,0.792427,0.792427,,False
+tuning,t28,hi,चने में फली छेदक इल्ली का नियंत्रण,2,mpkv_recommendations_2026_mr:p16:c73,mpkv_recommendations_2026_mr,16,mr,0.757256,0.757256,,False
+tuning,t28,hi,चने में फली छेदक इल्ली का नियंत्रण,3,mpkv_recommendations_2026_mr:p8:c35,mpkv_recommendations_2026_mr,8,mr,0.757134,0.757134,,False
+tuning,t28,hi,चने में फली छेदक इल्ली का नियंत्रण,4,mpkv_recommendations_2026_mr:p10:c45,mpkv_recommendations_2026_mr,10,mr,0.755542,0.755542,,False
+tuning,t28,hi,चने में फली छेदक इल्ली का नियंत्रण,5,mpkv_recommendations_2026_mr:p10:c46,mpkv_recommendations_2026_mr,10,mr,0.755435,0.755435,,False
+tuning,t29,hi,मूंगफली में टिक्का रोग का उपचार,1,mpkv_recommendations_2026_mr:p10:c50,mpkv_recommendations_2026_mr,10,mr,0.725572,0.725572,,False
+tuning,t29,hi,मूंगफली में टिक्का रोग का उपचार,2,mpkv_recommendations_2026_mr:p10:c46,mpkv_recommendations_2026_mr,10,mr,0.720033,0.720033,,False
+tuning,t29,hi,मूंगफली में टिक्का रोग का उपचार,3,mpkv_recommendations_2025_en:p4:c31,mpkv_recommendations_2025_en,4,en,0.719496,0.719496,,False
+tuning,t29,hi,मूंगफली में टिक्का रोग का उपचार,4,mpkv_recommendations_2026_mr:p10:c48,mpkv_recommendations_2026_mr,10,mr,0.718834,0.718834,,False
+tuning,t29,hi,मूंगफली में टिक्का रोग का उपचार,5,mpkv_recommendations_2026_mr:p8:c35,mpkv_recommendations_2026_mr,8,mr,0.716217,0.716217,,False
+tuning,t30,hi,धान में झोंका (ब्लास्ट) रोग का नियंत्रण,1,mpkv_recommendations_2026_mr:p10:c45,mpkv_recommendations_2026_mr,10,mr,0.82976,0.82976,,False
+tuning,t30,hi,धान में झोंका (ब्लास्ट) रोग का नियंत्रण,2,mpkv_recommendations_2023_en:p8:c50,mpkv_recommendations_2023_en,8,en,0.798163,0.798163,,False
+tuning,t30,hi,धान में झोंका (ब्लास्ट) रोग का नियंत्रण,3,mpkv_recommendations_2026_mr:p10:c46,mpkv_recommendations_2026_mr,10,mr,0.795139,0.795139,,False
+tuning,t30,hi,धान में झोंका (ब्लास्ट) रोग का नियंत्रण,4,mpkv_recommendations_2026_mr:p16:c73,mpkv_recommendations_2026_mr,16,mr,0.794527,0.794527,,False
+tuning,t30,hi,धान में झोंका (ब्लास्ट) रोग का नियंत्रण,5,mpkv_recommendations_2025_en:p4:c33,mpkv_recommendations_2025_en,4,en,0.789068,0.789068,,False
+tuning,t31,hi,कपास में गुलाबी सुंडी का नियंत्रण कैसे करें?,1,mpkv_recommendations_2025_en:p4:c31,mpkv_recommendations_2025_en,4,en,0.734485,0.734485,,False
+tuning,t31,hi,कपास में गुलाबी सुंडी का नियंत्रण कैसे करें?,2,ppqs_cotton_ipm:p48:c126,ppqs_cotton_ipm,48,en,0.723609,0.723609,,False
+tuning,t31,hi,कपास में गुलाबी सुंडी का नियंत्रण कैसे करें?,3,mpkv_recommendations_2024_en:p8:c50,mpkv_recommendations_2024_en,8,en,0.719937,0.719937,,True
+tuning,t31,hi,कपास में गुलाबी सुंडी का नियंत्रण कैसे करें?,4,ppqs_cotton_ipm:p45:c116,ppqs_cotton_ipm,45,en,0.704108,0.704108,,False
+tuning,t31,hi,कपास में गुलाबी सुंडी का नियंत्रण कैसे करें?,5,ppqs_cotton_ipm:p44:c114,ppqs_cotton_ipm,44,en,0.703354,0.703354,,False
+tuning,t32,hi,कपास में सफेद मक्खी का प्रबंधन,1,ppqs_cotton_ipm:p48:c126,ppqs_cotton_ipm,48,en,0.804168,0.804168,,True
+tuning,t32,hi,कपास में सफेद मक्खी का प्रबंधन,2,pdkv_recommendations_2025_en:p11:c50,pdkv_recommendations_2025_en,11,en,0.775234,0.775234,,False
+tuning,t32,hi,कपास में सफेद मक्खी का प्रबंधन,3,mpkv_recommendations_2024_en:p8:c50,mpkv_recommendations_2024_en,8,en,0.762372,0.762372,,False
+tuning,t32,hi,कपास में सफेद मक्खी का प्रबंधन,4,ppqs_cotton_ipm:p49:c127,ppqs_cotton_ipm,49,en,0.760115,0.760115,,True
+tuning,t32,hi,कपास में सफेद मक्खी का प्रबंधन,5,mpkv_recommendations_2023_en:p7:c42,mpkv_recommendations_2023_en,7,en,0.758167,0.758167,,False
+tuning,t33,hi,बाजरे की बुआई का सही समय और बीज दर क्या है?,1,mpkv_recommendations_2026_mr:p3:c14,mpkv_recommendations_2026_mr,3,mr,0.736138,0.736138,,False
+tuning,t33,hi,बाजरे की बुआई का सही समय और बीज दर क्या है?,2,pdkv_recommendations_2023_en:p5:c23,pdkv_recommendations_2023_en,5,en,0.735489,0.735489,,False
+tuning,t33,hi,बाजरे की बुआई का सही समय और बीज दर क्या है?,3,mpkv_recommendations_2026_en:p2:c7,mpkv_recommendations_2026_en,2,en,0.718026,0.718026,,False
+tuning,t33,hi,बाजरे की बुआई का सही समय और बीज दर क्या है?,4,pdkv_recommendations_2023_en:p4:c12,pdkv_recommendations_2023_en,4,en,0.716031,0.716031,,False
+tuning,t33,hi,बाजरे की बुआई का सही समय और बीज दर क्या है?,5,mpkv_recommendations_2026_mr:p1:c4,mpkv_recommendations_2026_mr,1,mr,0.712305,0.712305,,False
+tuning,t34,hi,ज्वार में तना मक्खी (शूट फ्लाई) का नियंत्रण,1,mpkv_recommendations_2025_en:p4:c31,mpkv_recommendations_2025_en,4,en,0.793634,0.793634,,False
+tuning,t34,hi,ज्वार में तना मक्खी (शूट फ्लाई) का नियंत्रण,2,pdkv_recommendations_2025_en:p11:c50,pdkv_recommendations_2025_en,11,en,0.779801,0.779801,,False
+tuning,t34,hi,ज्वार में तना मक्खी (शूट फ्लाई) का नियंत्रण,3,mpkv_recommendations_2026_en:p5:c38,mpkv_recommendations_2026_en,5,en,0.777707,0.777707,,False
+tuning,t34,hi,ज्वार में तना मक्खी (शूट फ्लाई) का नियंत्रण,4,mpkv_recommendations_2026_mr:p9:c43,mpkv_recommendations_2026_mr,9,mr,0.776776,0.776776,,False
+tuning,t34,hi,ज्वार में तना मक्खी (शूट फ्लाई) का नियंत्रण,5,pdkv_recommendations_2025_en:p11:c48,pdkv_recommendations_2025_en,11,en,0.773974,0.773974,,False
+tuning,t35,hi,रागी (मंडुआ) में झुलसा रोग का प्रबंधन,1,mpkv_recommendations_2026_mr:p16:c74,mpkv_recommendations_2026_mr,16,mr,0.720772,0.720772,,False
+tuning,t35,hi,रागी (मंडुआ) में झुलसा रोग का प्रबंधन,2,mpkv_recommendations_2026_mr:p10:c48,mpkv_recommendations_2026_mr,10,mr,0.71876,0.71876,,False
+tuning,t35,hi,रागी (मंडुआ) में झुलसा रोग का प्रबंधन,3,mpkv_recommendations_2026_mr:p10:c50,mpkv_recommendations_2026_mr,10,mr,0.714146,0.714146,,False
+tuning,t35,hi,रागी (मंडुआ) में झुलसा रोग का प्रबंधन,4,mpkv_recommendations_2026_mr:p10:c49,mpkv_recommendations_2026_mr,10,mr,0.694834,0.694834,,False
+tuning,t35,hi,रागी (मंडुआ) में झुलसा रोग का प्रबंधन,5,mpkv_recommendations_2026_mr:p10:c45,mpkv_recommendations_2026_mr,10,mr,0.675879,0.675879,,False
+tuning,t36,hi,कोदो की फसल में खाद और उर्वरक की मात्रा,1,mpkv_recommendations_2026_mr:p3:c13,mpkv_recommendations_2026_mr,3,mr,0.80726,0.80726,,False
+tuning,t36,hi,कोदो की फसल में खाद और उर्वरक की मात्रा,2,mpkv_recommendations_2026_mr:p3:c14,mpkv_recommendations_2026_mr,3,mr,0.805031,0.805031,,False
+tuning,t36,hi,कोदो की फसल में खाद और उर्वरक की मात्रा,3,mpkv_recommendations_2026_mr:p2:c10,mpkv_recommendations_2026_mr,2,mr,0.801175,0.801175,,False
+tuning,t36,hi,कोदो की फसल में खाद और उर्वरक की मात्रा,4,mpkv_recommendations_2026_mr:p3:c11,mpkv_recommendations_2026_mr,3,mr,0.800085,0.800085,,False
+tuning,t36,hi,कोदो की फसल में खाद और उर्वरक की मात्रा,5,mpkv_recommendations_2026_mr:p4:c16,mpkv_recommendations_2026_mr,4,mr,0.793591,0.793591,,False
+tuning,t37,hi,कंगनी की उन्नत किस्में कौन सी हैं?,1,dbskkv_recommendations_2018_en:p1:c1,dbskkv_recommendations_2018_en,1,en,0.60684,0.60684,,False
+tuning,t37,hi,कंगनी की उन्नत किस्में कौन सी हैं?,2,dbskkv_recommendations_2018_en:p5:c34,dbskkv_recommendations_2018_en,5,en,0.594967,0.594967,,False
+tuning,t37,hi,कंगनी की उन्नत किस्में कौन सी हैं?,3,iimr_millets_gap_manual_en:p90:c247,iimr_millets_gap_manual_en,90,en,0.592519,0.592519,,True
+tuning,t37,hi,कंगनी की उन्नत किस्में कौन सी हैं?,4,dbskkv_recommendations_2018_en:p1:c2,dbskkv_recommendations_2018_en,1,en,0.581793,0.581793,,False
+tuning,t37,hi,कंगनी की उन्नत किस्में कौन सी हैं?,5,pdkv_recommendations_2025_en:p7:c10,pdkv_recommendations_2025_en,7,en,0.577697,0.577697,,False
+tuning,t38,hi,सावां में खरपतवार प्रबंधन,1,pdkv_recommendations_2025_en:p11:c45,pdkv_recommendations_2025_en,11,en,0.731457,0.731457,,False
+tuning,t38,hi,सावां में खरपतवार प्रबंधन,2,dbskkv_recommendations_2018_en:p6:c40,dbskkv_recommendations_2018_en,6,en,0.729172,0.729172,,False
+tuning,t38,hi,सावां में खरपतवार प्रबंधन,3,mpkv_recommendations_2026_mr:p3:c14,mpkv_recommendations_2026_mr,3,mr,0.723632,0.723632,,False
+tuning,t38,hi,सावां में खरपतवार प्रबंधन,4,pdkv_recommendations_2023_en:p7:c47,pdkv_recommendations_2023_en,7,en,0.72171,0.72171,,False
+tuning,t38,hi,सावां में खरपतवार प्रबंधन,5,pdkv_recommendations_2025_en:p11:c50,pdkv_recommendations_2025_en,11,en,0.721674,0.721674,,False
+tuning,t39,hi,श्री अन्न का प्राथमिक प्रसंस्करण कैसे किया जाता है?,1,pdkv_recommendations_2023_en:p8:c54,pdkv_recommendations_2023_en,8,en,0.685688,0.685688,,False
+tuning,t39,hi,श्री अन्न का प्राथमिक प्रसंस्करण कैसे किया जाता है?,2,mpkv_recommendations_2026_mr:p8:c33,mpkv_recommendations_2026_mr,8,mr,0.684593,0.684593,,False
+tuning,t39,hi,श्री अन्न का प्राथमिक प्रसंस्करण कैसे किया जाता है?,3,mpkv_recommendations_2026_mr:p7:c29,mpkv_recommendations_2026_mr,7,mr,0.654559,0.654559,,False
+tuning,t39,hi,श्री अन्न का प्राथमिक प्रसंस्करण कैसे किया जाता है?,4,dbskkv_recommendations_2018_en:p7:c45,dbskkv_recommendations_2018_en,7,en,0.652164,0.652164,,False
+tuning,t39,hi,श्री अन्न का प्राथमिक प्रसंस्करण कैसे किया जाता है?,5,mpkv_recommendations_2026_mr:p7:c28,mpkv_recommendations_2026_mr,7,mr,0.64349,0.64349,,False
+tuning,t40,hi,श्री अन्न से कुकीज़ और केक कैसे बनाएं?,1,mpkv_recommendations_2024_en:p8:c45,mpkv_recommendations_2024_en,8,en,0.674079,0.674079,,False
+tuning,t40,hi,श्री अन्न से कुकीज़ और केक कैसे बनाएं?,2,pdkv_recommendations_2023_en:p6:c39,pdkv_recommendations_2023_en,6,en,0.627622,0.627622,,False
+tuning,t40,hi,श्री अन्न से कुकीज़ और केक कैसे बनाएं?,3,mpkv_recommendations_2026_mr:p12:c58,mpkv_recommendations_2026_mr,12,mr,0.622803,0.622803,,False
+tuning,t40,hi,श्री अन्न से कुकीज़ और केक कैसे बनाएं?,4,mpkv_recommendations_2026_mr:p12:c56,mpkv_recommendations_2026_mr,12,mr,0.583759,0.583759,,False
+tuning,t40,hi,श्री अन्न से कुकीज़ और केक कैसे बनाएं?,5,mpkv_recommendations_2023_en:p6:c36,mpkv_recommendations_2023_en,6,en,0.581671,0.581671,,True
+tuning,t41,mr,वांग्यावरील शेंडा व फळ पोखरणाऱ्या अळीचे व्यवस्थापन कसे करावे?,1,mpkv_recommendations_2026_mr:p8:c35,mpkv_recommendations_2026_mr,8,mr,0.943637,0.708823,1.0,False
+tuning,t41,mr,वांग्यावरील शेंडा व फळ पोखरणाऱ्या अळीचे व्यवस्थापन कसे करावे?,2,mpkv_recommendations_2026_mr:p11:c54,mpkv_recommendations_2026_mr,11,mr,0.83251,0.685322,0.807809,False
+tuning,t41,mr,वांग्यावरील शेंडा व फळ पोखरणाऱ्या अळीचे व्यवस्थापन कसे करावे?,3,mpkv_recommendations_2026_mr:p6:c25,mpkv_recommendations_2026_mr,6,mr,0.751782,0.730272,0.442208,False
+tuning,t41,mr,वांग्यावरील शेंडा व फळ पोखरणाऱ्या अळीचे व्यवस्थापन कसे करावे?,4,mpkv_recommendations_2026_mr:p7:c30,mpkv_recommendations_2026_mr,7,mr,0.698488,0.683231,0.480374,False
+tuning,t41,mr,वांग्यावरील शेंडा व फळ पोखरणाऱ्या अळीचे व्यवस्थापन कसे करावे?,5,niphm_brinjal_ipm:p32:c49,niphm_brinjal_ipm,32,en,0.6,0.747495,0.0,False
+tuning,t42,mr,हरभरा पिकातील मर रोगाचे व्यवस्थापन,1,mpkv_recommendations_2026_mr:p10:c46,mpkv_recommendations_2026_mr,10,mr,0.9762,0.807607,1.0,False
+tuning,t42,mr,हरभरा पिकातील मर रोगाचे व्यवस्थापन,2,mpkv_recommendations_2026_mr:p16:c73,mpkv_recommendations_2026_mr,16,mr,0.728233,0.82685,0.320582,False
+tuning,t42,mr,हरभरा पिकातील मर रोगाचे व्यवस्थापन,3,mpkv_recommendations_2026_mr:p10:c45,mpkv_recommendations_2026_mr,10,mr,0.659859,0.767127,0.334305,False
+tuning,t42,mr,हरभरा पिकातील मर रोगाचे व्यवस्थापन,4,mpkv_recommendations_2026_mr:p8:c37,mpkv_recommendations_2026_mr,8,mr,0.58285,0.733689,0.245166,False
+tuning,t42,mr,हरभरा पिकातील मर रोगाचे व्यवस्थापन,5,mpkv_recommendations_2026_mr:p15:c71,mpkv_recommendations_2026_mr,15,mr,0.538613,0.708518,0.212397,False
+tuning,t43,mr,भातावरील करपा रोगाचे नियंत्रण,1,mpkv_recommendations_2026_mr:p10:c45,mpkv_recommendations_2026_mr,10,mr,0.984572,0.807501,0.96143,False
+tuning,t43,mr,भातावरील करपा रोगाचे नियंत्रण,2,mpkv_recommendations_2026_mr:p10:c46,mpkv_recommendations_2026_mr,10,mr,0.943221,0.764814,1.0,False
+tuning,t43,mr,भातावरील करपा रोगाचे नियंत्रण,3,mpkv_recommendations_2026_mr:p16:c73,mpkv_recommendations_2026_mr,16,mr,0.572588,0.786892,0.0,False
+tuning,t43,mr,भातावरील करपा रोगाचे नियंत्रण,4,mpkv_recommendations_2026_mr:p16:c74,mpkv_recommendations_2026_mr,16,mr,0.516849,0.744988,0.0,False
+tuning,t43,mr,भातावरील करपा रोगाचे नियंत्रण,5,mpkv_recommendations_2026_mr:p10:c49,mpkv_recommendations_2026_mr,10,mr,0.513164,0.742218,0.0,False
+tuning,t44,mr,कपाशीवरील गुलाबी बोंडअळीचे व्यवस्थापन,1,mpkv_recommendations_2026_mr:p7:c30,mpkv_recommendations_2026_mr,7,mr,0.886569,0.646934,1.0,False
+tuning,t44,mr,कपाशीवरील गुलाबी बोंडअळीचे व्यवस्थापन,2,mpkv_recommendations_2026_mr:p9:c43,mpkv_recommendations_2026_mr,9,mr,0.6,0.708706,0.0,False
+tuning,t44,mr,कपाशीवरील गुलाबी बोंडअळीचे व्यवस्थापन,3,mpkv_recommendations_2024_en:p8:c50,mpkv_recommendations_2024_en,8,en,0.563766,0.688974,0.0,True
+tuning,t44,mr,कपाशीवरील गुलाबी बोंडअळीचे व्यवस्थापन,4,mpkv_recommendations_2026_mr:p6:c26,mpkv_recommendations_2026_mr,6,mr,0.561527,0.687755,0.0,False
+tuning,t44,mr,कपाशीवरील गुलाबी बोंडअळीचे व्यवस्थापन,5,mpkv_recommendations_2026_mr:p15:c69,mpkv_recommendations_2026_mr,15,mr,0.556059,0.684777,0.0,False
+tuning,t45,mr,नाचणीवरील करपा रोगाचे नियंत्रण,1,mpkv_recommendations_2026_mr:p10:c45,mpkv_recommendations_2026_mr,10,mr,0.949683,0.727175,0.96143,False
+tuning,t45,mr,नाचणीवरील करपा रोगाचे नियंत्रण,2,mpkv_recommendations_2026_mr:p10:c46,mpkv_recommendations_2026_mr,10,mr,0.942066,0.711574,1.0,False
+tuning,t45,mr,नाचणीवरील करपा रोगाचे नियंत्रण,3,mpkv_recommendations_2026_mr:p10:c49,mpkv_recommendations_2026_mr,10,mr,0.6,0.750794,0.0,False
+tuning,t45,mr,नाचणीवरील करपा रोगाचे नियंत्रण,4,mpkv_recommendations_2026_mr:p9:c43,mpkv_recommendations_2026_mr,9,mr,0.58062,0.737674,0.0,False
+tuning,t45,mr,नाचणीवरील करपा रोगाचे नियंत्रण,5,mpkv_recommendations_2026_mr:p10:c48,mpkv_recommendations_2026_mr,10,mr,0.575787,0.734402,0.0,False
+tuning,t46,mr,ज्वारीच्या पिठापासून मफिन्स आणि बिस्किटे बनवणे,1,mpkv_recommendations_2024_en:p8:c45,mpkv_recommendations_2024_en,8,en,0.6,0.730445,0.0,False
+tuning,t46,mr,ज्वारीच्या पिठापासून मफिन्स आणि बिस्किटे बनवणे,2,mpkv_recommendations_2023_en:p6:c36,mpkv_recommendations_2023_en,6,en,0.598276,0.729275,0.0,True
+tuning,t46,mr,ज्वारीच्या पिठापासून मफिन्स आणि बिस्किटे बनवणे,3,mpkv_recommendations_2025_en:p4:c29,mpkv_recommendations_2025_en,4,en,0.564277,0.706193,0.0,True
+tuning,t46,mr,ज्वारीच्या पिठापासून मफिन्स आणि बिस्किटे बनवणे,4,mpkv_recommendations_2026_mr:p12:c58,mpkv_recommendations_2026_mr,12,mr,0.551735,0.697679,0.0,False
+tuning,t46,mr,ज्वारीच्या पिठापासून मफिन्स आणि बिस्किटे बनवणे,5,pdkv_recommendations_2023_en:p6:c39,pdkv_recommendations_2023_en,6,en,0.532301,0.684485,0.0,False
+tuning,t47,mr,भातावरील खोडकिडीचे नियंत्रण,1,mpkv_recommendations_2026_mr:p10:c45,mpkv_recommendations_2026_mr,10,mr,0.5766,0.783406,0.0,False
+tuning,t47,mr,भातावरील खोडकिडीचे नियंत्रण,2,mpkv_recommendations_2026_mr:p16:c73,mpkv_recommendations_2026_mr,16,mr,0.560206,0.772651,0.0,False
+tuning,t47,mr,भातावरील खोडकिडीचे नियंत्रण,3,mpkv_recommendations_2025_en:p4:c31,mpkv_recommendations_2025_en,4,en,0.557834,0.771095,0.0,False
+tuning,t47,mr,भातावरील खोडकिडीचे नियंत्रण,4,mpkv_recommendations_2026_mr:p10:c46,mpkv_recommendations_2026_mr,10,mr,0.537665,0.757863,0.0,False
+tuning,t47,mr,भातावरील खोडकिडीचे नियंत्रण,5,mpkv_recommendations_2023_en:p8:c50,mpkv_recommendations_2023_en,8,en,0.529368,0.75242,0.0,False
+tuning,t48,mr,केशर आंब्याच्या फळांना पिशवी लावणे,1,mpkv_recommendations_2023_en:p5:c24,mpkv_recommendations_2023_en,5,en,0.6,0.746639,0.0,True
+tuning,t48,mr,केशर आंब्याच्या फळांना पिशवी लावणे,2,mpkv_recommendations_2026_mr:p7:c30,mpkv_recommendations_2026_mr,7,mr,0.579616,0.73328,0.0,False
+tuning,t48,mr,केशर आंब्याच्या फळांना पिशवी लावणे,3,mpkv_recommendations_2026_mr:p9:c43,mpkv_recommendations_2026_mr,9,mr,0.577897,0.732153,0.0,False
+tuning,t48,mr,केशर आंब्याच्या फळांना पिशवी लावणे,4,mpkv_recommendations_2026_mr:p11:c54,mpkv_recommendations_2026_mr,11,mr,0.567072,0.725058,0.0,False
+tuning,t48,mr,केशर आंब्याच्या फळांना पिशवी लावणे,5,mpkv_recommendations_2026_mr:p7:c29,mpkv_recommendations_2026_mr,7,mr,0.548728,0.713036,0.0,False
+tuning,t49,mr,सुरू उसासाठी ठिबक सिंचन,1,mpkv_recommendations_2026_mr:p5:c22,mpkv_recommendations_2026_mr,5,mr,0.869943,0.676176,0.905547,False
+tuning,t49,mr,सुरू उसासाठी ठिबक सिंचन,2,mpkv_recommendations_2026_mr:p10:c51,mpkv_recommendations_2026_mr,10,mr,0.86239,0.645051,1.0,False
+tuning,t49,mr,सुरू उसासाठी ठिबक सिंचन,3,mpkv_recommendations_2026_mr:p16:c73,mpkv_recommendations_2026_mr,16,mr,0.6,0.739528,0.0,False
+tuning,t49,mr,सुरू उसासाठी ठिबक सिंचन,4,mpkv_recommendations_2026_mr:p1:c4,mpkv_recommendations_2026_mr,1,mr,0.591398,0.733622,0.0,False
+tuning,t49,mr,सुरू उसासाठी ठिबक सिंचन,5,mpkv_recommendations_2026_mr:p3:c14,mpkv_recommendations_2026_mr,3,mr,0.588526,0.73165,0.0,False
+crop_stress,s01,en,Which rabi sorghum variety is recommended for irrigated deep soils in Maharashtra?,1,mpkv_recommendations_2024_en:p1:c1,mpkv_recommendations_2024_en,1,en,1.0,0.883325,1.0,True
+crop_stress,s01,en,Which rabi sorghum variety is recommended for irrigated deep soils in Maharashtra?,2,mpkv_recommendations_2024_en:p3:c13,mpkv_recommendations_2024_en,3,en,0.767804,0.752175,0.757265,False
+crop_stress,s01,en,Which rabi sorghum variety is recommended for irrigated deep soils in Maharashtra?,3,iimr_millets_gap_manual_en:p71:c180,iimr_millets_gap_manual_en,71,en,0.745817,0.71848,0.789072,False
+crop_stress,s01,en,Which rabi sorghum variety is recommended for irrigated deep soils in Maharashtra?,4,iimr_millets_gap_manual_en:p48:c108,iimr_millets_gap_manual_en,48,en,0.74419,0.739446,0.731012,False
+crop_stress,s01,en,Which rabi sorghum variety is recommended for irrigated deep soils in Maharashtra?,5,pdkv_recommendations_2023_en:p4:c10,pdkv_recommendations_2023_en,4,en,0.738961,0.729218,0.744278,False
+crop_stress,s02,mr,बागायती भारी जमिनीसाठी रब्बी ज्वारीचा कोणता वाण शिफारशीत आहे?,1,mpkv_recommendations_2026_mr:p18:c83,mpkv_recommendations_2026_mr,18,mr,0.714781,0.563249,1.0,False
+crop_stress,s02,mr,बागायती भारी जमिनीसाठी रब्बी ज्वारीचा कोणता वाण शिफारशीत आहे?,2,mpkv_recommendations_2024_en:p1:c1,mpkv_recommendations_2024_en,1,en,0.6,0.745412,0.0,True
+crop_stress,s02,mr,बागायती भारी जमिनीसाठी रब्बी ज्वारीचा कोणता वाण शिफारशीत आहे?,3,mpkv_recommendations_2026_mr:p2:c6,mpkv_recommendations_2026_mr,2,mr,0.581604,0.625807,0.422183,False
+crop_stress,s02,mr,बागायती भारी जमिनीसाठी रब्बी ज्वारीचा कोणता वाण शिफारशीत आहे?,4,mpkv_recommendations_2026_mr:p3:c14,mpkv_recommendations_2026_mr,3,mr,0.56912,0.718732,0.027233,False
+crop_stress,s02,mr,बागायती भारी जमिनीसाठी रब्बी ज्वारीचा कोणता वाण शिफारशीत आहे?,5,mpkv_recommendations_2026_en:p2:c8,mpkv_recommendations_2026_en,2,en,0.55009,0.713535,0.0,False
+crop_stress,s03,en,What spacing is recommended for high density planting of irrigated Bt cotton?,1,mpkv_recommendations_2025_en:p1:c2,mpkv_recommendations_2025_en,1,en,1.0,0.761739,1.0,True
+crop_stress,s03,en,What spacing is recommended for high density planting of irrigated Bt cotton?,2,mpkv_recommendations_2024_en:p2:c6,mpkv_recommendations_2024_en,2,en,0.73471,0.69794,0.536923,False
+crop_stress,s03,en,What spacing is recommended for high density planting of irrigated Bt cotton?,3,mpkv_recommendations_2026_en:p4:c22,mpkv_recommendations_2026_en,4,en,0.684591,0.671247,0.495366,False
+crop_stress,s03,en,What spacing is recommended for high density planting of irrigated Bt cotton?,4,pdkv_recommendations_2025_en:p9:c25,pdkv_recommendations_2025_en,9,en,0.660074,0.687836,0.382032,False
+crop_stress,s03,en,What spacing is recommended for high density planting of irrigated Bt cotton?,5,pdkv_recommendations_2023_en:p4:c14,pdkv_recommendations_2023_en,4,en,0.65648,0.680285,0.396737,False
+crop_stress,s04,hi,सिंचित बीटी कपास की सघन रोपण पद्धति में पौधों की दूरी कितनी रखें?,1,mpkv_recommendations_2025_en:p1:c2,mpkv_recommendations_2025_en,1,en,0.735523,0.735523,,True
+crop_stress,s04,hi,सिंचित बीटी कपास की सघन रोपण पद्धति में पौधों की दूरी कितनी रखें?,2,mpkv_recommendations_2024_en:p2:c6,mpkv_recommendations_2024_en,2,en,0.698926,0.698926,,False
+crop_stress,s04,hi,सिंचित बीटी कपास की सघन रोपण पद्धति में पौधों की दूरी कितनी रखें?,3,ppqs_cotton_ipm:p48:c125,ppqs_cotton_ipm,48,en,0.691945,0.691945,,False
+crop_stress,s04,hi,सिंचित बीटी कपास की सघन रोपण पद्धति में पौधों की दूरी कितनी रखें?,4,pdkv_recommendations_2023_en:p5:c22,pdkv_recommendations_2023_en,5,en,0.686873,0.686873,,False
+crop_stress,s04,hi,सिंचित बीटी कपास की सघन रोपण पद्धति में पौधों की दूरी कितनी रखें?,5,pdkv_recommendations_2025_en:p9:c25,pdkv_recommendations_2025_en,9,en,0.677416,0.677416,,False
+crop_stress,s05,en,Drone spraying parameters for managing pod blight in soybean,1,mpkv_recommendations_2024_en:p8:c53,mpkv_recommendations_2024_en,8,en,1.0,0.864787,1.0,True
+crop_stress,s05,en,Drone spraying parameters for managing pod blight in soybean,2,mpkv_recommendations_2025_en:p4:c34,mpkv_recommendations_2025_en,4,en,0.90363,0.849847,0.803863,False
+crop_stress,s05,en,Drone spraying parameters for managing pod blight in soybean,3,mpkv_recommendations_2025_en:p7:c53,mpkv_recommendations_2025_en,7,en,0.844825,0.856862,0.635819,False
+crop_stress,s05,en,Drone spraying parameters for managing pod blight in soybean,4,mpkv_recommendations_2026_en:p9:c66,mpkv_recommendations_2026_en,9,en,0.83134,0.817365,0.72051,False
+crop_stress,s05,en,Drone spraying parameters for managing pod blight in soybean,5,mpkv_recommendations_2026_en:p9:c65,mpkv_recommendations_2026_en,9,en,0.824284,0.813833,0.713459,False
+crop_stress,s06,hi,सोयाबीन में फली झुलसा रोग के लिए ड्रोन से छिड़काव कैसे करें?,1,mpkv_recommendations_2025_en:p7:c53,mpkv_recommendations_2025_en,7,en,0.805758,0.805758,,False
+crop_stress,s06,hi,सोयाबीन में फली झुलसा रोग के लिए ड्रोन से छिड़काव कैसे करें?,2,mpkv_recommendations_2024_en:p8:c53,mpkv_recommendations_2024_en,8,en,0.803646,0.803646,,True
+crop_stress,s06,hi,सोयाबीन में फली झुलसा रोग के लिए ड्रोन से छिड़काव कैसे करें?,3,mpkv_recommendations_2025_en:p4:c34,mpkv_recommendations_2025_en,4,en,0.792334,0.792334,,False
+crop_stress,s06,hi,सोयाबीन में फली झुलसा रोग के लिए ड्रोन से छिड़काव कैसे करें?,4,mpkv_recommendations_2026_en:p9:c66,mpkv_recommendations_2026_en,9,en,0.784304,0.784304,,False
+crop_stress,s06,hi,सोयाबीन में फली झुलसा रोग के लिए ड्रोन से छिड़काव कैसे करें?,5,mpkv_recommendations_2026_en:p10:c67,mpkv_recommendations_2026_en,10,en,0.778698,0.778698,,False
+crop_stress,s07,mr,भात पिकातील खोटी काजळी (फॉल्स स्मट) रोगाचे व्यवस्थापन कसे करावे?,1,mpkv_recommendations_2026_mr:p10:c45,mpkv_recommendations_2026_mr,10,mr,0.984572,0.775348,0.96143,False
+crop_stress,s07,mr,भात पिकातील खोटी काजळी (फॉल्स स्मट) रोगाचे व्यवस्थापन कसे करावे?,2,mpkv_recommendations_2026_mr:p10:c46,mpkv_recommendations_2026_mr,10,mr,0.929408,0.722243,1.0,False
+crop_stress,s07,mr,भात पिकातील खोटी काजळी (फॉल्स स्मट) रोगाचे व्यवस्थापन कसे करावे?,3,mpkv_recommendations_2026_mr:p3:c13,mpkv_recommendations_2026_mr,3,mr,0.836352,0.681319,0.903361,False
+crop_stress,s07,mr,भात पिकातील खोटी काजळी (फॉल्स स्मट) रोगाचे व्यवस्थापन कसे करावे?,4,mpkv_recommendations_2023_en:p8:c50,mpkv_recommendations_2023_en,8,en,0.582366,0.762082,0.0,True
+crop_stress,s07,mr,भात पिकातील खोटी काजळी (फॉल्स स्मट) रोगाचे व्यवस्थापन कसे करावे?,5,mpkv_recommendations_2026_mr:p16:c73,mpkv_recommendations_2026_mr,16,mr,0.561023,0.746026,0.0,False
+crop_stress,s08,en,Which pre-emergence herbicide controls weeds in kharif groundnut?,1,pdkv_recommendations_2025_en:p7:c17,pdkv_recommendations_2025_en,7,en,1.0,0.76817,1.0,True
+crop_stress,s08,en,Which pre-emergence herbicide controls weeds in kharif groundnut?,2,mpkv_recommendations_2024_en:p3:c14,mpkv_recommendations_2024_en,3,en,0.974044,0.762064,0.955452,False
+crop_stress,s08,en,Which pre-emergence herbicide controls weeds in kharif groundnut?,3,ppqs_groundnut_ipm:p40:c76,ppqs_groundnut_ipm,40,en,0.819365,0.708056,0.748696,True
+crop_stress,s08,en,Which pre-emergence herbicide controls weeds in kharif groundnut?,4,ppqs_groundnut_ipm:p31:c53,ppqs_groundnut_ipm,31,en,0.720159,0.720355,0.459705,False
+crop_stress,s08,en,Which pre-emergence herbicide controls weeds in kharif groundnut?,5,pdkv_recommendations_2023_en:p5:c24,pdkv_recommendations_2023_en,5,en,0.715897,0.62762,0.758019,False
+crop_stress,s09,hi,चने के बीज का राइजोबियम और पीएसबी से बीजोपचार कैसे करें?,1,mpkv_recommendations_2023_en:p7:c46,mpkv_recommendations_2023_en,7,en,0.774415,0.774415,,True
+crop_stress,s09,hi,चने के बीज का राइजोबियम और पीएसबी से बीजोपचार कैसे करें?,2,mpkv_recommendations_2023_en:p7:c45,mpkv_recommendations_2023_en,7,en,0.752169,0.752169,,False
+crop_stress,s09,hi,चने के बीज का राइजोबियम और पीएसबी से बीजोपचार कैसे करें?,3,mpkv_recommendations_2023_en:p8:c47,mpkv_recommendations_2023_en,8,en,0.748506,0.748506,,False
+crop_stress,s09,hi,चने के बीज का राइजोबियम और पीएसबी से बीजोपचार कैसे करें?,4,mpkv_recommendations_2023_en:p7:c43,mpkv_recommendations_2023_en,7,en,0.747635,0.747635,,True
+crop_stress,s09,hi,चने के बीज का राइजोबियम और पीएसबी से बीजोपचार कैसे करें?,5,mpkv_recommendations_2024_en:p4:c21,mpkv_recommendations_2024_en,4,en,0.744616,0.744616,,False
+crop_stress,s10,mr,हरभरा बियाण्याला रायझोबियम आणि पीएसबीची बीजप्रक्रिया कशी करावी?,1,mpkv_recommendations_2026_mr:p16:c73,mpkv_recommendations_2026_mr,16,mr,0.940353,0.667945,1.0,False
+crop_stress,s10,mr,हरभरा बियाण्याला रायझोबियम आणि पीएसबीची बीजप्रक्रिया कशी करावी?,2,mpkv_recommendations_2026_mr:p10:c46,mpkv_recommendations_2026_mr,10,mr,0.90705,0.698619,0.795431,False
+crop_stress,s10,mr,हरभरा बियाण्याला रायझोबियम आणि पीएसबीची बीजप्रक्रिया कशी करावी?,3,mpkv_recommendations_2026_mr:p15:c72,mpkv_recommendations_2026_mr,15,mr,0.741658,0.630965,0.649513,False
+crop_stress,s10,mr,हरभरा बियाण्याला रायझोबियम आणि पीएसबीची बीजप्रक्रिया कशी करावी?,4,mpkv_recommendations_2026_mr:p8:c37,mpkv_recommendations_2026_mr,8,mr,0.691763,0.570286,0.764751,False
+crop_stress,s10,mr,हरभरा बियाण्याला रायझोबियम आणि पीएसबीची बीजप्रक्रिया कशी करावी?,5,mpkv_recommendations_2026_mr:p15:c71,mpkv_recommendations_2026_mr,15,mr,0.654373,0.572496,0.662535,False
+crop_stress,s11,en,What row ratio is recommended for intercropping pigeonpea with soybean?,1,mpkv_recommendations_2023_en:p3:c11,mpkv_recommendations_2023_en,3,en,0.933818,0.805718,0.896115,True
+crop_stress,s11,en,What row ratio is recommended for intercropping pigeonpea with soybean?,2,pdkv_recommendations_2025_en:p7:c12,pdkv_recommendations_2025_en,7,en,0.885167,0.819478,0.736146,False
+crop_stress,s11,en,What row ratio is recommended for intercropping pigeonpea with soybean?,3,mpkv_recommendations_2026_en:p1:c4,mpkv_recommendations_2026_en,1,en,0.813429,0.827813,0.533574,True
+crop_stress,s11,en,What row ratio is recommended for intercropping pigeonpea with soybean?,4,mpkv_recommendations_2024_en:p2:c6,mpkv_recommendations_2024_en,2,en,0.744103,0.775329,0.506511,False
+crop_stress,s11,en,What row ratio is recommended for intercropping pigeonpea with soybean?,5,mpkv_recommendations_2024_en:p3:c12,mpkv_recommendations_2024_en,3,en,0.718336,0.743075,0.531974,False
+crop_stress,s12,mr,तूर आणि सोयाबीन आंतरपीक कोणत्या ओळ प्रमाणात घ्यावे?,1,mpkv_recommendations_2026_mr:p1:c4,mpkv_recommendations_2026_mr,1,mr,1.0,0.726826,1.0,False
+crop_stress,s12,mr,तूर आणि सोयाबीन आंतरपीक कोणत्या ओळ प्रमाणात घ्यावे?,2,mpkv_recommendations_2026_mr:p15:c70,mpkv_recommendations_2026_mr,15,mr,0.584131,0.597681,0.446431,False
+crop_stress,s12,mr,तूर आणि सोयाबीन आंतरपीक कोणत्या ओळ प्रमाणात घ्यावे?,3,mpkv_recommendations_2026_mr:p10:c45,mpkv_recommendations_2026_mr,10,mr,0.575397,0.653934,0.212858,False
+crop_stress,s12,mr,तूर आणि सोयाबीन आंतरपीक कोणत्या ओळ प्रमाणात घ्यावे?,4,mpkv_recommendations_2026_mr:p10:c47,mpkv_recommendations_2026_mr,10,mr,0.571083,0.657282,0.189473,False
+crop_stress,s12,mr,तूर आणि सोयाबीन आंतरपीक कोणत्या ओळ प्रमाणात घ्यावे?,5,mpkv_recommendations_2026_mr:p10:c46,mpkv_recommendations_2026_mr,10,mr,0.566665,0.645866,0.221398,False
+crop_stress,s13,en,Can green gram or soybean be grown as an intercrop in paired row Bt cotton?,1,mpkv_recommendations_2024_en:p2:c6,mpkv_recommendations_2024_en,2,en,1.0,0.828155,1.0,True
+crop_stress,s13,en,Can green gram or soybean be grown as an intercrop in paired row Bt cotton?,2,pdkv_recommendations_2023_en:p5:c21,pdkv_recommendations_2023_en,5,en,0.739705,0.811834,0.396917,True
+crop_stress,s13,en,Can green gram or soybean be grown as an intercrop in paired row Bt cotton?,3,mpkv_recommendations_2026_en:p1:c4,mpkv_recommendations_2026_en,1,en,0.668595,0.775818,0.324304,False
+crop_stress,s13,en,Can green gram or soybean be grown as an intercrop in paired row Bt cotton?,4,mpkv_recommendations_2024_en:p2:c8,mpkv_recommendations_2024_en,2,en,0.582563,0.685097,0.374114,False
+crop_stress,s13,en,Can green gram or soybean be grown as an intercrop in paired row Bt cotton?,5,mpkv_recommendations_2024_en:p3:c12,mpkv_recommendations_2024_en,3,en,0.566323,0.734435,0.189454,False
+crop_stress,s14,hi,बीटी कपास की जोड़ी पंक्ति में मूंग या सोयाबीन की अंतरफसल कैसे लें?,1,mpkv_recommendations_2024_en:p2:c6,mpkv_recommendations_2024_en,2,en,0.825749,0.825749,,True
+crop_stress,s14,hi,बीटी कपास की जोड़ी पंक्ति में मूंग या सोयाबीन की अंतरफसल कैसे लें?,2,mpkv_recommendations_2026_en:p1:c4,mpkv_recommendations_2026_en,1,en,0.784297,0.784297,,False
+crop_stress,s14,hi,बीटी कपास की जोड़ी पंक्ति में मूंग या सोयाबीन की अंतरफसल कैसे लें?,3,pdkv_recommendations_2023_en:p5:c21,pdkv_recommendations_2023_en,5,en,0.783125,0.783125,,True
+crop_stress,s14,hi,बीटी कपास की जोड़ी पंक्ति में मूंग या सोयाबीन की अंतरफसल कैसे लें?,4,mpkv_recommendations_2023_en:p3:c11,mpkv_recommendations_2023_en,3,en,0.771918,0.771918,,False
+crop_stress,s14,hi,बीटी कपास की जोड़ी पंक्ति में मूंग या सोयाबीन की अंतरफसल कैसे लें?,5,pdkv_recommendations_2023_en:p6:c26,pdkv_recommendations_2023_en,6,en,0.758295,0.758295,,False
+crop_stress,s15,mr,बीटी कापसाच्या जोड ओळीत मूग किंवा सोयाबीन आंतरपीक घेता येते का?,1,mpkv_recommendations_2026_mr:p1:c4,mpkv_recommendations_2026_mr,1,mr,0.909009,0.703981,1.0,False
+crop_stress,s15,mr,बीटी कापसाच्या जोड ओळीत मूग किंवा सोयाबीन आंतरपीक घेता येते का?,2,mpkv_recommendations_2024_en:p2:c6,mpkv_recommendations_2024_en,2,en,0.6,0.764699,0.0,True
+crop_stress,s15,mr,बीटी कापसाच्या जोड ओळीत मूग किंवा सोयाबीन आंतरपीक घेता येते का?,3,mpkv_recommendations_2026_en:p1:c4,mpkv_recommendations_2026_en,1,en,0.556621,0.735753,0.0,False
+crop_stress,s15,mr,बीटी कापसाच्या जोड ओळीत मूग किंवा सोयाबीन आंतरपीक घेता येते का?,4,pdkv_recommendations_2023_en:p5:c21,pdkv_recommendations_2023_en,5,en,0.538179,0.723447,0.0,True
+crop_stress,s15,mr,बीटी कापसाच्या जोड ओळीत मूग किंवा सोयाबीन आंतरपीक घेता येते का?,5,mpkv_recommendations_2023_en:p3:c11,mpkv_recommendations_2023_en,3,en,0.528871,0.717236,0.0,False
+crop_stress,s16,en,How to manage whitefly in cotton and brinjal?,1,mpkv_recommendations_2024_en:p1:c2,mpkv_recommendations_2024_en,1,en,0.830065,0.694174,1.0,False
+crop_stress,s16,en,How to manage whitefly in cotton and brinjal?,2,ppqs_cotton_ipm:p39:c100,ppqs_cotton_ipm,39,en,0.817599,0.727065,0.865462,True
+crop_stress,s16,en,How to manage whitefly in cotton and brinjal?,3,ppqs_cotton_ipm:p48:c126,ppqs_cotton_ipm,48,en,0.787303,0.829352,0.468256,True
+crop_stress,s16,en,How to manage whitefly in cotton and brinjal?,4,ppqs_cotton_ipm:p45:c115,ppqs_cotton_ipm,45,en,0.785884,0.755361,0.697248,True
+crop_stress,s16,en,How to manage whitefly in cotton and brinjal?,5,niphm_brinjal_ipm:p32:c49,niphm_brinjal_ipm,32,en,0.751771,0.797043,0.480968,False
+crop_stress,s17,hi,कपास और बैंगन में सफेद मक्खी का प्रबंधन कैसे करें?,1,ppqs_cotton_ipm:p48:c126,ppqs_cotton_ipm,48,en,0.812632,0.812632,,True
+crop_stress,s17,hi,कपास और बैंगन में सफेद मक्खी का प्रबंधन कैसे करें?,2,niphm_brinjal_ipm:p29:c42,niphm_brinjal_ipm,29,en,0.780956,0.780956,,False
+crop_stress,s17,hi,कपास और बैंगन में सफेद मक्खी का प्रबंधन कैसे करें?,3,niphm_brinjal_ipm:p32:c49,niphm_brinjal_ipm,32,en,0.771007,0.771007,,False
+crop_stress,s17,hi,कपास और बैंगन में सफेद मक्खी का प्रबंधन कैसे करें?,4,niphm_brinjal_ipm:p36:c57,niphm_brinjal_ipm,36,en,0.769149,0.769149,,False
+crop_stress,s17,hi,कपास और बैंगन में सफेद मक्खी का प्रबंधन कैसे करें?,5,niphm_brinjal_ipm:p30:c45,niphm_brinjal_ipm,30,en,0.768779,0.768779,,False
+crop_stress,s18,en,Is a soybean followed by chickpea cropping system recommended for soil health?,1,mpkv_recommendations_2024_en:p2:c8,mpkv_recommendations_2024_en,2,en,0.965579,0.770043,1.0,True
+crop_stress,s18,en,Is a soybean followed by chickpea cropping system recommended for soil health?,2,mpkv_recommendations_2024_en:p3:c15,mpkv_recommendations_2024_en,3,en,0.833128,0.734766,0.770353,False
+crop_stress,s18,en,Is a soybean followed by chickpea cropping system recommended for soil health?,3,mpkv_recommendations_2026_en:p1:c4,mpkv_recommendations_2026_en,1,en,0.80881,0.799956,0.522025,False
+crop_stress,s18,en,Is a soybean followed by chickpea cropping system recommended for soil health?,4,pdkv_recommendations_2023_en:p6:c26,pdkv_recommendations_2023_en,6,en,0.803559,0.756488,0.633945,False
+crop_stress,s18,en,Is a soybean followed by chickpea cropping system recommended for soil health?,5,pdkv_recommendations_2023_en:p5:c21,pdkv_recommendations_2023_en,5,en,0.73094,0.744945,0.485603,False
+crop_stress,s19,mr,जमिनीच्या आरोग्यासाठी सोयाबीन-हरभरा पीक पद्धती शिफारशीत आहे का?,1,mpkv_recommendations_2026_mr:p2:c9,mpkv_recommendations_2026_mr,2,mr,0.921477,0.743836,0.945249,False
+crop_stress,s19,mr,जमिनीच्या आरोग्यासाठी सोयाबीन-हरभरा पीक पद्धती शिफारशीत आहे का?,2,mpkv_recommendations_2026_mr:p2:c6,mpkv_recommendations_2026_mr,2,mr,0.868041,0.686482,1.0,False
+crop_stress,s19,mr,जमिनीच्या आरोग्यासाठी सोयाबीन-हरभरा पीक पद्धती शिफारशीत आहे का?,3,mpkv_recommendations_2026_mr:p16:c73,mpkv_recommendations_2026_mr,16,mr,0.853315,0.713149,0.875612,False
+crop_stress,s19,mr,जमिनीच्या आरोग्यासाठी सोयाबीन-हरभरा पीक पद्धती शिफारशीत आहे का?,4,mpkv_recommendations_2026_mr:p1:c0,mpkv_recommendations_2026_mr,1,mr,0.774825,0.681385,0.783697,False
+crop_stress,s19,mr,जमिनीच्या आरोग्यासाठी सोयाबीन-हरभरा पीक पद्धती शिफारशीत आहे का?,5,mpkv_recommendations_2026_mr:p16:c76,mpkv_recommendations_2026_mr,16,mr,0.770268,0.693918,0.731147,False
+crop_stress,s20,en,How many yellow sticky traps per hectare should I use for whitefly in soybean?,1,pdkv_recommendations_2023_en:p4:c6,pdkv_recommendations_2023_en,4,en,0.78505,0.679843,0.707014,False
+crop_stress,s20,en,How many yellow sticky traps per hectare should I use for whitefly in soybean?,2,pdkv_recommendations_2025_en:p11:c50,pdkv_recommendations_2025_en,11,en,0.713181,0.665776,0.576157,True
+crop_stress,s20,en,How many yellow sticky traps per hectare should I use for whitefly in soybean?,3,ppqs_soybean_ipm:p23:c33,ppqs_soybean_ipm,23,en,0.699886,0.680952,0.490257,False
+crop_stress,s20,en,How many yellow sticky traps per hectare should I use for whitefly in soybean?,4,ppqs_soybean_ipm:p16:c15,ppqs_soybean_ipm,16,en,0.692648,0.687659,0.448886,False
+crop_stress,s20,en,How many yellow sticky traps per hectare should I use for whitefly in soybean?,5,mpkv_recommendations_2024_en:p13:c87,mpkv_recommendations_2024_en,13,en,0.620546,0.577622,0.650495,False
+crop_stress,s21,hi,सोयाबीन में सफेद मक्खी के लिए प्रति हेक्टेयर कितने पीले चिपचिपे ट्रैप लगाएं?,1,mpkv_recommendations_2024_en:p8:c50,mpkv_recommendations_2024_en,8,en,0.756853,0.756853,,False
+crop_stress,s21,hi,सोयाबीन में सफेद मक्खी के लिए प्रति हेक्टेयर कितने पीले चिपचिपे ट्रैप लगाएं?,2,ppqs_soybean_ipm:p25:c39,ppqs_soybean_ipm,25,en,0.732693,0.732693,,False
+crop_stress,s21,hi,सोयाबीन में सफेद मक्खी के लिए प्रति हेक्टेयर कितने पीले चिपचिपे ट्रैप लगाएं?,3,mpkv_recommendations_2023_en:p7:c42,mpkv_recommendations_2023_en,7,en,0.721714,0.721714,,False
+crop_stress,s21,hi,सोयाबीन में सफेद मक्खी के लिए प्रति हेक्टेयर कितने पीले चिपचिपे ट्रैप लगाएं?,4,ppqs_soybean_ipm:p29:c50,ppqs_soybean_ipm,29,en,0.716872,0.716872,,False
+crop_stress,s21,hi,सोयाबीन में सफेद मक्खी के लिए प्रति हेक्टेयर कितने पीले चिपचिपे ट्रैप लगाएं?,5,mpkv_recommendations_2024_en:p8:c48,mpkv_recommendations_2024_en,8,en,0.712796,0.712796,,False
+crop_stress,s22,en,How many bird perches per hectare should I put up in my groundnut field?,1,ppqs_groundnut_ipm:p32:c56,ppqs_groundnut_ipm,32,en,0.754042,0.638068,0.579024,False
+crop_stress,s22,en,How many bird perches per hectare should I put up in my groundnut field?,2,ppqs_groundnut_ipm:p19:c20,ppqs_groundnut_ipm,19,en,0.738131,0.633756,0.556805,False
+crop_stress,s22,en,How many bird perches per hectare should I put up in my groundnut field?,3,pdkv_recommendations_2023_en:p4:c15,pdkv_recommendations_2023_en,4,en,0.725963,0.599554,0.665665,False
+crop_stress,s22,en,How many bird perches per hectare should I put up in my groundnut field?,4,ppqs_groundnut_ipm:p20:c21,ppqs_groundnut_ipm,20,en,0.698269,0.62428,0.49574,False
+crop_stress,s22,en,How many bird perches per hectare should I put up in my groundnut field?,5,ppqs_groundnut_ipm:p40:c75,ppqs_groundnut_ipm,40,en,0.68898,0.606083,0.546619,False
+crop_stress,s23,mr,भुईमूग शेतात हेक्टरी किती पक्षी थांबे उभारावेत?,1,mpkv_recommendations_2026_mr:p2:c9,mpkv_recommendations_2026_mr,2,mr,0.966683,0.67127,1.0,False
+crop_stress,s23,mr,भुईमूग शेतात हेक्टरी किती पक्षी थांबे उभारावेत?,2,mpkv_recommendations_2026_mr:p2:c6,mpkv_recommendations_2026_mr,2,mr,0.853062,0.69047,0.632655,False
+crop_stress,s23,mr,भुईमूग शेतात हेक्टरी किती पक्षी थांबे उभारावेत?,3,mpkv_recommendations_2026_mr:p1:c5,mpkv_recommendations_2026_mr,1,mr,0.793817,0.684828,0.509017,False
+crop_stress,s23,mr,भुईमूग शेतात हेक्टरी किती पक्षी थांबे उभारावेत?,4,mpkv_recommendations_2026_mr:p5:c20,mpkv_recommendations_2026_mr,5,mr,0.731537,0.623994,0.617221,False
+crop_stress,s23,mr,भुईमूग शेतात हेक्टरी किती पक्षी थांबे उभारावेत?,5,mpkv_recommendations_2026_mr:p1:c3,mpkv_recommendations_2026_mr,1,mr,0.725544,0.64198,0.524217,False
+crop_stress,s24,en,How many Trichogramma egg parasitoid cards should be released per hectare in soybean?,1,ppqs_soybean_ipm:p24:c35,ppqs_soybean_ipm,24,en,0.916981,0.678136,0.963096,False
+crop_stress,s24,en,How many Trichogramma egg parasitoid cards should be released per hectare in soybean?,2,ppqs_soybean_ipm:p22:c29,ppqs_soybean_ipm,22,en,0.716614,0.668124,0.502786,False
+crop_stress,s24,en,How many Trichogramma egg parasitoid cards should be released per hectare in soybean?,3,ppqs_soybean_ipm:p23:c33,ppqs_soybean_ipm,23,en,0.700928,0.667132,0.467594,False
+crop_stress,s24,en,How many Trichogramma egg parasitoid cards should be released per hectare in soybean?,4,mpkv_recommendations_2024_en:p13:c87,mpkv_recommendations_2024_en,13,en,0.683951,0.60628,0.67195,False
+crop_stress,s24,en,How many Trichogramma egg parasitoid cards should be released per hectare in soybean?,5,ppqs_soybean_ipm:p21:c25,ppqs_soybean_ipm,21,en,0.664847,0.631182,0.523194,False
+crop_stress,s25,en,"Sugarcane sett treatment with a slurry of cow dung, jaggery and chana flour",1,mpkv_recommendations_2024_en:p9:c58,mpkv_recommendations_2024_en,9,en,1.0,0.800524,1.0,True
+crop_stress,s25,en,"Sugarcane sett treatment with a slurry of cow dung, jaggery and chana flour",2,mpkv_recommendations_2025_en:p3:c22,mpkv_recommendations_2025_en,3,en,0.663602,0.723004,0.407415,False
+crop_stress,s25,en,"Sugarcane sett treatment with a slurry of cow dung, jaggery and chana flour",3,mpkv_recommendations_2023_en:p8:c48,mpkv_recommendations_2023_en,8,en,0.656417,0.720871,0.396289,False
+crop_stress,s25,en,"Sugarcane sett treatment with a slurry of cow dung, jaggery and chana flour",4,mpkv_recommendations_2023_en:p1:c2,mpkv_recommendations_2023_en,1,en,0.647765,0.755862,0.262531,False
+crop_stress,s25,en,"Sugarcane sett treatment with a slurry of cow dung, jaggery and chana flour",5,mpkv_recommendations_2023_en:p6:c32,mpkv_recommendations_2023_en,6,en,0.647486,0.702823,0.431797,False
+crop_stress,s26,en,Can sorghum be grown without tillage in rice fallows after the paddy harvest?,1,iimr_millets_gap_manual_en:p54:c128,iimr_millets_gap_manual_en,54,en,1.0,0.720086,1.0,True
+crop_stress,s26,en,Can sorghum be grown without tillage in rice fallows after the paddy harvest?,2,iimr_millets_gap_manual_en:p55:c133,iimr_millets_gap_manual_en,55,en,0.895695,0.667688,0.893079,True
+crop_stress,s26,en,Can sorghum be grown without tillage in rice fallows after the paddy harvest?,3,iimr_millets_gap_manual_en:p54:c130,iimr_millets_gap_manual_en,54,en,0.854116,0.622575,0.921581,True
+crop_stress,s26,en,Can sorghum be grown without tillage in rice fallows after the paddy harvest?,4,iimr_millets_gap_manual_en:p53:c127,iimr_millets_gap_manual_en,53,en,0.849253,0.709372,0.65459,False
+crop_stress,s26,en,Can sorghum be grown without tillage in rice fallows after the paddy harvest?,5,iimr_millets_gap_manual_en:p57:c144,iimr_millets_gap_manual_en,57,en,0.836319,0.630974,0.852427,True
+crop_stress,s27,hi,धान की कटाई के बाद बिना जुताई के ज्वार की खेती कैसे करें?,1,pdkv_recommendations_2025_en:p7:c14,pdkv_recommendations_2025_en,7,en,0.719627,0.719627,,False
+crop_stress,s27,hi,धान की कटाई के बाद बिना जुताई के ज्वार की खेती कैसे करें?,2,ppqs_rice_ipm:p19:c23,ppqs_rice_ipm,19,en,0.71339,0.71339,,False
+crop_stress,s27,hi,धान की कटाई के बाद बिना जुताई के ज्वार की खेती कैसे करें?,3,mpkv_recommendations_2026_mr:p1:c4,mpkv_recommendations_2026_mr,1,mr,0.701177,0.701177,,False
+crop_stress,s27,hi,धान की कटाई के बाद बिना जुताई के ज्वार की खेती कैसे करें?,4,ppqs_rice_ipm:p19:c24,ppqs_rice_ipm,19,en,0.695442,0.695442,,False
+crop_stress,s27,hi,धान की कटाई के बाद बिना जुताई के ज्वार की खेती कैसे करें?,5,mpkv_recommendations_2026_mr:p3:c14,mpkv_recommendations_2026_mr,3,mr,0.679141,0.679141,,False
+crop_stress,s28,en,How to control white grub in sugarcane?,1,mpkv_recommendations_2025_en:p4:c32,mpkv_recommendations_2025_en,4,en,1.0,0.827352,1.0,True
+crop_stress,s28,en,How to control white grub in sugarcane?,2,mpkv_recommendations_2023_en:p7:c42,mpkv_recommendations_2023_en,7,en,0.949343,0.813495,0.916744,True
+crop_stress,s28,en,How to control white grub in sugarcane?,3,mpkv_recommendations_2024_en:p8:c48,mpkv_recommendations_2024_en,8,en,0.936468,0.803615,0.915493,True
+crop_stress,s28,en,How to control white grub in sugarcane?,4,mpkv_recommendations_2026_en:p1:c1,mpkv_recommendations_2026_en,1,en,0.576711,0.69813,0.346391,False
+crop_stress,s28,en,How to control white grub in sugarcane?,5,mpkv_recommendations_2023_en:p8:c51,mpkv_recommendations_2023_en,8,en,0.572056,0.728015,0.24118,False
+crop_stress,s29,hi,गन्ने में सफेद लट (व्हाइट ग्रब) का नियंत्रण कैसे करें?,1,mpkv_recommendations_2025_en:p4:c32,mpkv_recommendations_2025_en,4,en,0.774009,0.774009,,True
+crop_stress,s29,hi,गन्ने में सफेद लट (व्हाइट ग्रब) का नियंत्रण कैसे करें?,2,mpkv_recommendations_2023_en:p7:c42,mpkv_recommendations_2023_en,7,en,0.76132,0.76132,,True
+crop_stress,s29,hi,गन्ने में सफेद लट (व्हाइट ग्रब) का नियंत्रण कैसे करें?,3,mpkv_recommendations_2024_en:p8:c48,mpkv_recommendations_2024_en,8,en,0.755773,0.755773,,True
+crop_stress,s29,hi,गन्ने में सफेद लट (व्हाइट ग्रब) का नियंत्रण कैसे करें?,4,dbskkv_recommendations_2018_en:p6:c42,dbskkv_recommendations_2018_en,6,en,0.703172,0.703172,,False
+crop_stress,s29,hi,गन्ने में सफेद लट (व्हाइट ग्रब) का नियंत्रण कैसे करें?,5,mpkv_recommendations_2026_en:p6:c46,mpkv_recommendations_2026_en,6,en,0.702323,0.702323,,False
+crop_stress,s30,mr,उसातील हुमणी किडीचे नियंत्रण कसे करावे?,1,dbskkv_recommendations_2018_en:p6:c43,dbskkv_recommendations_2018_en,6,en,0.565184,0.691303,0.0,False
+crop_stress,s30,mr,उसातील हुमणी किडीचे नियंत्रण कसे करावे?,2,mpkv_recommendations_2025_en:p4:c32,mpkv_recommendations_2025_en,4,en,0.553494,0.682975,0.0,True
+crop_stress,s30,mr,उसातील हुमणी किडीचे नियंत्रण कसे करावे?,3,mpkv_recommendations_2026_mr:p9:c43,mpkv_recommendations_2026_mr,9,mr,0.547686,0.678837,0.0,False
+crop_stress,s30,mr,उसातील हुमणी किडीचे नियंत्रण कसे करावे?,4,mpkv_recommendations_2024_en:p8:c48,mpkv_recommendations_2024_en,8,en,0.546624,0.678081,0.0,True
+crop_stress,s30,mr,उसातील हुमणी किडीचे नियंत्रण कसे करावे?,5,pdkv_recommendations_2025_en:p10:c41,pdkv_recommendations_2025_en,10,en,0.544173,0.676335,0.0,False
+crop_stress,s31,en,When should dry leaves be stripped in adsali sugarcane?,1,mpkv_recommendations_2026_en:p1:c2,mpkv_recommendations_2026_en,1,en,1.0,0.841898,1.0,True
+crop_stress,s31,en,When should dry leaves be stripped in adsali sugarcane?,2,mpkv_recommendations_2026_en:p3:c16,mpkv_recommendations_2026_en,3,en,0.653117,0.663054,0.647043,False
+crop_stress,s31,en,When should dry leaves be stripped in adsali sugarcane?,3,mpkv_recommendations_2026_en:p3:c15,mpkv_recommendations_2026_en,3,en,0.647015,0.652885,0.661028,False
+crop_stress,s31,en,When should dry leaves be stripped in adsali sugarcane?,4,mpkv_recommendations_2023_en:p2:c3,mpkv_recommendations_2023_en,2,en,0.518938,0.668975,0.29457,False
+crop_stress,s31,en,When should dry leaves be stripped in adsali sugarcane?,5,mpkv_recommendations_2024_en:p9:c57,mpkv_recommendations_2024_en,9,en,0.518482,0.631972,0.399828,False
+crop_stress,s32,mr,आडसाली उसाची वाळलेली पाने केव्हा काढावीत?,1,mpkv_recommendations_2026_mr:p4:c18,mpkv_recommendations_2026_mr,4,mr,0.849118,0.626383,0.965966,False
+crop_stress,s32,mr,आडसाली उसाची वाळलेली पाने केव्हा काढावीत?,2,mpkv_recommendations_2026_mr:p1:c2,mpkv_recommendations_2026_mr,1,mr,0.802583,0.58696,1.0,True
+crop_stress,s32,mr,आडसाली उसाची वाळलेली पाने केव्हा काढावीत?,3,mpkv_recommendations_2026_mr:p4:c17,mpkv_recommendations_2026_mr,4,mr,0.734088,0.565205,0.911742,False
+crop_stress,s32,mr,आडसाली उसाची वाळलेली पाने केव्हा काढावीत?,4,mpkv_recommendations_2026_en:p1:c2,mpkv_recommendations_2026_en,1,en,0.6,0.716353,0.0,True
+crop_stress,s32,mr,आडसाली उसाची वाळलेली पाने केव्हा काढावीत?,5,mpkv_recommendations_2023_en:p6:c38,mpkv_recommendations_2023_en,6,en,0.480515,0.638038,0.0,False
+crop_stress,s33,hi,गन्ने में पोक्का बोइंग रोग का प्रबंधन कैसे करें?,1,mpkv_recommendations_2026_en:p6:c45,mpkv_recommendations_2026_en,6,en,0.785036,0.785036,,True
+crop_stress,s33,hi,गन्ने में पोक्का बोइंग रोग का प्रबंधन कैसे करें?,2,mpkv_recommendations_2026_mr:p10:c46,mpkv_recommendations_2026_mr,10,mr,0.727319,0.727319,,False
+crop_stress,s33,hi,गन्ने में पोक्का बोइंग रोग का प्रबंधन कैसे करें?,3,dbskkv_recommendations_2018_en:p6:c40,dbskkv_recommendations_2018_en,6,en,0.725198,0.725198,,False
+crop_stress,s33,hi,गन्ने में पोक्का बोइंग रोग का प्रबंधन कैसे करें?,4,mpkv_recommendations_2026_mr:p10:c45,mpkv_recommendations_2026_mr,10,mr,0.719909,0.719909,,False
+crop_stress,s33,hi,गन्ने में पोक्का बोइंग रोग का प्रबंधन कैसे करें?,5,mpkv_recommendations_2025_en:p4:c31,mpkv_recommendations_2025_en,4,en,0.715596,0.715596,,False
+crop_stress,s34,en,Drone spraying in sugarcane: which nozzle and height are recommended?,1,mpkv_recommendations_2024_en:p11:c75,mpkv_recommendations_2024_en,11,en,0.991062,0.855026,0.977656,True
+crop_stress,s34,en,Drone spraying in sugarcane: which nozzle and height are recommended?,2,mpkv_recommendations_2026_en:p6:c39,mpkv_recommendations_2026_en,6,en,0.903461,0.823969,0.843679,False
+crop_stress,s34,en,Drone spraying in sugarcane: which nozzle and height are recommended?,3,mpkv_recommendations_2026_en:p5:c33,mpkv_recommendations_2026_en,5,en,0.837692,0.706814,1.0,False
+crop_stress,s34,en,Drone spraying in sugarcane: which nozzle and height are recommended?,4,mpkv_recommendations_2024_en:p8:c53,mpkv_recommendations_2024_en,8,en,0.832307,0.71511,0.963822,False
+crop_stress,s34,en,Drone spraying in sugarcane: which nozzle and height are recommended?,5,mpkv_recommendations_2025_en:p7:c53,mpkv_recommendations_2025_en,7,en,0.826417,0.770433,0.797637,False
+crop_stress,s35,en,How to manage leaf miner in groundnut?,1,ppqs_groundnut_ipm:p31:c52,ppqs_groundnut_ipm,31,en,1.0,0.784764,1.0,True
+crop_stress,s35,en,How to manage leaf miner in groundnut?,2,pdkv_recommendations_2023_en:p7:c47,pdkv_recommendations_2023_en,7,en,0.961745,0.777658,0.929327,False
+crop_stress,s35,en,How to manage leaf miner in groundnut?,3,ppqs_groundnut_ipm:p34:c62,ppqs_groundnut_ipm,34,en,0.95887,0.763849,0.970658,True
+crop_stress,s35,en,How to manage leaf miner in groundnut?,4,ppqs_groundnut_ipm:p36:c67,ppqs_groundnut_ipm,36,en,0.94508,0.75378,0.971559,True
+crop_stress,s35,en,How to manage leaf miner in groundnut?,5,ppqs_groundnut_ipm:p35:c66,ppqs_groundnut_ipm,35,en,0.933629,0.755591,0.936571,True
+crop_stress,s36,hi,धान में तना छेदक कीट का प्रबंधन कैसे करें?,1,ppqs_rice_ipm:p23:c38,ppqs_rice_ipm,23,en,0.782119,0.782119,,True
+crop_stress,s36,hi,धान में तना छेदक कीट का प्रबंधन कैसे करें?,2,ppqs_rice_ipm:p19:c24,ppqs_rice_ipm,19,en,0.752201,0.752201,,True
+crop_stress,s36,hi,धान में तना छेदक कीट का प्रबंधन कैसे करें?,3,dbskkv_recommendations_2018_en:p7:c44,dbskkv_recommendations_2018_en,7,en,0.748158,0.748158,,True
+crop_stress,s36,hi,धान में तना छेदक कीट का प्रबंधन कैसे करें?,4,ppqs_rice_ipm:p19:c25,ppqs_rice_ipm,19,en,0.743384,0.743384,,False
+crop_stress,s36,hi,धान में तना छेदक कीट का प्रबंधन कैसे करें?,5,ppqs_rice_ipm:p23:c39,ppqs_rice_ipm,23,en,0.740179,0.740179,,True
+crop_stress,s37,mr,कपाशीवरील गुलाबी बोंडअळीसाठी कामगंध सापळे कसे वापरावेत?,1,mpkv_recommendations_2026_mr:p7:c30,mpkv_recommendations_2026_mr,7,mr,0.891222,0.599981,1.0,False
+crop_stress,s37,mr,कपाशीवरील गुलाबी बोंडअळीसाठी कामगंध सापळे कसे वापरावेत?,2,mpkv_recommendations_2026_mr:p9:c43,mpkv_recommendations_2026_mr,9,mr,0.6,0.666814,0.0,False
+crop_stress,s37,mr,कपाशीवरील गुलाबी बोंडअळीसाठी कामगंध सापळे कसे वापरावेत?,3,mpkv_recommendations_2026_mr:p11:c55,mpkv_recommendations_2026_mr,11,mr,0.582987,0.656361,0.0,False
+crop_stress,s37,mr,कपाशीवरील गुलाबी बोंडअळीसाठी कामगंध सापळे कसे वापरावेत?,4,mpkv_recommendations_2026_mr:p15:c69,mpkv_recommendations_2026_mr,15,mr,0.533911,0.626209,0.0,False
+crop_stress,s37,mr,कपाशीवरील गुलाबी बोंडअळीसाठी कामगंध सापळे कसे वापरावेत?,5,ppqs_cotton_ipm:p79:c183,ppqs_cotton_ipm,79,en,0.519549,0.617385,0.0,False
+crop_stress,s38,hi,बाजरा में मृदुरोमिल आसिता (डाउनी मिल्ड्यू) रोग का नियंत्रण कैसे करें?,1,iimr_millets_gap_manual_en:p40:c86,iimr_millets_gap_manual_en,40,en,0.772629,0.772629,,True
+crop_stress,s38,hi,बाजरा में मृदुरोमिल आसिता (डाउनी मिल्ड्यू) रोग का नियंत्रण कैसे करें?,2,mpkv_recommendations_2026_mr:p10:c45,mpkv_recommendations_2026_mr,10,mr,0.769933,0.769933,,False
+crop_stress,s38,hi,बाजरा में मृदुरोमिल आसिता (डाउनी मिल्ड्यू) रोग का नियंत्रण कैसे करें?,3,iimr_millets_gap_manual_en:p42:c91,iimr_millets_gap_manual_en,42,en,0.764105,0.764105,,False
+crop_stress,s38,hi,बाजरा में मृदुरोमिल आसिता (डाउनी मिल्ड्यू) रोग का नियंत्रण कैसे करें?,4,iimr_millets_gap_manual_en:p30:c44,iimr_millets_gap_manual_en,30,en,0.762442,0.762442,,True
+crop_stress,s38,hi,बाजरा में मृदुरोमिल आसिता (डाउनी मिल्ड्यू) रोग का नियंत्रण कैसे करें?,5,iimr_millets_gap_manual_en:p41:c88,iimr_millets_gap_manual_en,41,en,0.757803,0.757803,,False
